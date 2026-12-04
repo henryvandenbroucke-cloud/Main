@@ -64,7 +64,7 @@ function rep4(base: THREE.MeshLambertMaterial, w: number, d: number, h: number) 
 export const TB = -1.1;
 export const TRAIN_NOSE = -4.0;
 export const SIGNAL: [number, number, number] = [-0.4, 4.6, 44];   // lamp centre (green), just past the platform end
-export const CLOCK: [number, number, number] = [9.0, 2.62, 2.0];
+export const CLOCK: [number, number, number] = [-2.6, 2.75, 3.0];   // on a pole on the near platform, facing the driver (-z)
 export function buildStation() {
   const g = new THREE.Group(), k = new Kit();
   const M = {
@@ -146,10 +146,11 @@ export function buildStation() {
   k.build(g);
   // unlit clock and signal lamps
   const clock = new THREE.Mesh(new THREE.CircleGeometry(0.42, 40), new THREE.MeshBasicMaterial({ map: clockTex() }));
-  clock.position.set(...CLOCK); clock.rotation.y = -2.16; g.add(clock);
+  const clockG = new THREE.Group(); g.add(clockG);
+  clock.position.set(...CLOCK); clock.rotation.y = Math.PI; clockG.add(clock);
   const cb = new THREE.Mesh(new THREE.CylinderGeometry(0.44, 0.44, 0.14, 40), M.iron);
-  cb.rotation.set(Math.PI / 2, -2.16, 0, "YXZ"); cb.position.set(CLOCK[0] + 0.06, CLOCK[1], CLOCK[2] + 0.04); cb.castShadow = true; g.add(cb);
-  const hang = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.4, 0.05), M.iron); hang.position.set(CLOCK[0] + 0.06, CLOCK[1] + 0.62, CLOCK[2] + 0.04); g.add(hang);
+  cb.rotation.set(Math.PI / 2, Math.PI, 0, "YXZ"); cb.position.set(CLOCK[0], CLOCK[1], CLOCK[2] + 0.075); cb.castShadow = true; clockG.add(cb);
+  const pole = new THREE.Mesh(new THREE.BoxGeometry(0.09, CLOCK[1] - 0.4, 0.09), M.iron); pole.position.set(CLOCK[0], (CLOCK[1] - 0.4) / 2, CLOCK[2] + 0.1); pole.castShadow = true; clockG.add(pole);
   const green = lampDisc(0.17, C(0.25, 3.4, 1.3), SIGNAL[0], SIGNAL[1], SIGNAL[2] - 0.005, Math.PI);
   g.add(green, lampDisc(0.17, C(0.16, 0.05, 0.05), SIGNAL[0], SIGNAL[1] - 0.52, SIGNAL[2] - 0.005, Math.PI));
   // the train (3 cars), nose at local z = 0 facing +z, parked at TRAIN_NOSE
@@ -178,7 +179,7 @@ export function buildStation() {
   tk.build(train);
   for (const x of [X0 + 2.94 * (66 / 512), X0 + 2.94 * (446 / 512)]) train.add(lampDisc(0.15, C(4.2, 3.6, 2.2), x, Y1 - 2.85 * (363 / 512), 0.012));
   train.position.z = TRAIN_NOSE; g.add(train);
-  return { g, train, green };
+  return { g, train, green, clock: clockG };
 }
 
 // ---------------- 2. the street at dusk ----------------

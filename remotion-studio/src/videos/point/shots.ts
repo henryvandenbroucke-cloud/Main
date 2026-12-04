@@ -136,7 +136,7 @@ const DRV: V3 = [-0.85, 0, -4.9];
 
 /** every moving part of every set back to its rest state */
 export function resetSets(S: Sets) {
-  S.station.train.position.z = TRAIN_NOSE;
+  S.station.train.position.z = TRAIN_NOSE; S.station.clock.visible = true;
   (S.station.green.material as THREE.MeshBasicMaterial).color.setRGB(0.25, 3.4, 1.3);
   S.street.key.rotation.z = 0; S.street.key.visible = false;
   S.test.cubes.forEach((m, i) => { m.visible = false; m.position.set(STACK[0] + ((i * 37) % 7 - 3) * 0.008, 0.06 + CUBE * (i + 0.5), STACK[2]); m.rotation.set(0, ((i * 53) % 9 - 4) * 0.03, 0); m.scale.setScalar(1); });
@@ -172,6 +172,7 @@ mk("hook", 0, "station", "day", (u, S, W) => {
 
 // ===== 2. "...and shout at nobody." wide: one man, one long empty platform, one tumbleweed =====
 mk("nobody", at("and shout") - LEAD, "station", "day", (u, S, W) => {
+  S.station.clock.visible = false;
   const cam = glide(u, { pos: [-7.2, 3.6, 13.5], look: [-1.0, 1.0, -4.0], fov: 40, roll: -3 }, { pos: [-6.4, 3.0, 11.6], look: [-1.0, 1.0, -4.2], fov: 38, roll: -1 }, 26, 0.0016);
   const sh = W("shout"), nb = W("nobody");
   const tx = lerp(-5.8, -0.5, span(u, 0, 55)), bounce = Math.abs(Math.sin(u * 0.32)) * 0.35;
@@ -185,8 +186,9 @@ mk("nobody", at("and shout") - LEAD, "station", "day", (u, S, W) => {
 
 // ===== 3. "Watch. He points at the signal: Green!" =====
 mk("signal", at("watch") - LEAD, "station", "day", (u, S, W) => {
+  S.station.clock.visible = false;
   const pts = W("points"), grn = W("green");
-  const cam = bump(glide(u, { pos: [-1.25, 0.9, -8.9], look: [-1.5, 2.2, 20], fov: 36, roll: 3 }, { pos: [-1.2, 0.95, -8.5], look: [-1.45, 2.3, 20], fov: 34, roll: 1 }, 24, 0.0012), 0.02 * kick(u, grn));
+  const cam = bump(glide(u, { pos: [-1.45, 0.95, -10.4], look: [-1.3, 1.36, -0.37], fov: 38, roll: 3 }, { pos: [-1.42, 0.97, -10.1], look: [-1.28, 1.39, -0.17], fov: 37, roll: 1 }, 24, 0.0012), 0.02 * kick(u, grn));
   const ang = snap(u, pts - 3, -50, 12), tip = tipOf(DRV, cam, ang);
   const lamp = 1 + 2.2 * Math.max(0, 1 - Math.abs(u - grn - 2) / 9);
   (S.station.green.material as THREE.MeshBasicMaterial).color.setRGB(0.25 * lamp, 3.4 * lamp, 1.3 * lamp);
@@ -202,33 +204,33 @@ mk("signal", at("watch") - LEAD, "station", "day", (u, S, W) => {
 // ===== 4. "At the clock: On time!" =====
 mk("clock", at("at the clock") - LEAD, "station", "day", (u, S, W) => {
   const ot = W("on time");
-  const cam = bump(glide(u, { pos: [-3.4, 1.3, -8.2], look: [6.0, 2.2, 1.2], fov: 40, roll: -3 }, { pos: [-3.25, 1.32, -7.85], look: [6.0, 2.25, 1.2], fov: 38, roll: -1 }, 20, 0.0013), 0.016 * kick(u, ot));
-  const ang = snap(u, 0, 70, 32), tip = tipOf(DRV, cam, ang, 1, true);
+  const cam = bump(glide(u, { pos: [-1.6, 1.3, -11.5], look: [-1.54, 1.72, -2.07], fov: 40, roll: -3 }, { pos: [-1.58, 1.32, -11.2], look: [-1.54, 1.74, -2.07], fov: 39, roll: -1 }, 20, 0.0013), 0.016 * kick(u, ot));
+  const ang = snap(u, 0, 70, 35), tip = tipOf(DRV, cam, ang);
   const fx: FxP[] = [];
   if (u < 7) fx.push(burst(fwd(tip, cam, 0.1), 0.55, u / 7));
-  if (u >= ot - 1 && u < ot + 11) { fx.push(burst(fwd(CLOCK, cam, 0.3), 1.6, (u - ot + 1) / 12)); fx.push(shoutAt(DRV, cam, 0.5, (u - ot) / 11, 0.1, true)); }
+  if (u >= ot - 1 && u < ot + 11) { fx.push(burst(fwd(CLOCK, cam, 0.3), 1.6, (u - ot + 1) / 12)); fx.push(shoutAt(DRV, cam, 0.5, (u - ot) / 11, -0.1)); }
   return {
     cam, cInf: 14, focus: [DRV[0], 1.5, DRV[2]], fx,
-    places: [who("drv", DRIVER_FIT, DRV, { mode: "stand", expr: u >= ot - 2 && u < ot + 14 ? "call" : "stern", point: [ang, 1], look: 1, facing: 1, seed: 3, tilt: 1 + 2 * kick(u, ot, 1, 8) }, { mirror: true })],
+    places: [who("drv", DRIVER_FIT, DRV, { mode: "stand", expr: u >= ot - 2 && u < ot + 14 ? "call" : "stern", point: [ang, 1], look: 1, facing: 1, seed: 3, tilt: 1 + 2 * kick(u, ot, 1, 8) })],
   };
 }, { az: 100 });
 
 // ===== 5. "At the empty track: Clear!" =====
 mk("track", at("at the empty") - LEAD, "station", "day", (u, S, W) => {
   const cl = W("clear");
-  const cam = bump(glide(u, { pos: [-1.6, 0.8, -9.4], look: [-0.9, 0.95, 30], fov: 40, roll: 4 }, { pos: [-1.5, 0.85, -9.0], look: [-0.85, 0.92, 30], fov: 38, roll: 2 }, 24, 0.0012), 0.02 * kick(u, cl));
-  const ang = snap(u, 0, 20, -30), tip = tipOf(DRV, cam, ang);
+  const cam = bump(glide(u, { pos: [-0.6, 0.9, -10.6], look: [-0.33, 0.95, 0.36], fov: 42, roll: 4 }, { pos: [-0.58, 0.91, -10.3], look: [-0.33, 0.95, 0.36], fov: 41, roll: 2 }, 24, 0.0012), 0.02 * kick(u, cl));
+  const ang = snap(u, 0, 20, -25), tip = tipOf(DRV, cam, ang, 1, true);
   const fx: FxP[] = [];
   if (u < 7) fx.push(burst(fwd(tip, cam, 0.1), 0.55, u / 7));
-  if (u >= cl - 1 && u < cl + 12) { fx.push(popfx(fwd(tip, cam, 0.15), 1.1, (u - cl + 1) / 12)); fx.push(shoutAt(DRV, cam, 0.55, (u - cl) / 12, 0.1)); }
+  if (u >= cl - 1 && u < cl + 12) { fx.push(popfx(fwd(tip, cam, 0.15), 1.1, (u - cl + 1) / 12)); fx.push(shoutAt(DRV, cam, 0.55, (u - cl) / 12, -0.1, true)); }
   return {
     cam, cInf: 12, focus: [DRV[0], 1.4, DRV[2]], fx,
-    places: [who("drv", DRIVER_FIT, DRV, { mode: "stand", expr: u >= cl - 2 && u < cl + 16 ? "call" : "stern", point: [ang, 1], look: 1, facing: 1, seed: 3, tilt: 1 + 2.5 * kick(u, cl, 1, 8) })],
+    places: [who("drv", DRIVER_FIT, DRV, { mode: "stand", expr: u >= cl - 2 && u < cl + 16 ? "call" : "stern", point: [ang, 1], look: 1, facing: 1, seed: 3, tilt: 1 + 2.5 * kick(u, cl, 1, 8) }, { mirror: true })],
   };
 }, { az: 130 });
 
 // ===== 6. "Tourists film it like it's a dance." =====
-const TOUR_AT: V3[] = [[-2.5, 0, -3.0], [-3.2, 0, -3.9], [-2.1, 0, -1.9]];
+const TOUR_AT: V3[] = [[-1.75, 0, -3.9], [-2.7, 0, -4.0], [-2.6, 0, -2.6]];
 mk("tourists", at("tourists") - LEAD, "station", "day", (u, S, W) => {
   const dance = W("dance");
   const cam = glide(u, { pos: [0.2, 1.5, 3.6], look: [-1.9, 1.2, -3.6], fov: 42, roll: -3 }, { pos: [0.1, 1.5, 3.1], look: [-1.85, 1.22, -3.6], fov: 40, roll: -1 }, 24, 0.0014);
@@ -369,7 +371,7 @@ const POINTER: V3 = [-0.75, 0.2, 0.95];
 mk("drag", at("pointing drags") - LEAD, "street", "dusk", (u, S, W) => {
   const dr = W("drags"), spot = W("spot");
   S.street.key.visible = true; S.street.key.rotation.z = -Math.PI / 2;
-  const cam = bump(glide(u, { pos: [0.6, 1.55, 5.4], look: [-0.25, 1.4, 0.5], fov: 38, roll: 2 }, { pos: [0.5, 1.55, 4.9], look: [-0.22, 1.4, 0.5], fov: 37, roll: 0 }, 22, 0.0013), 0.014 * kick(u, spot));
+  const cam = bump(glide(u, { pos: [0.5, 1.55, 5.5], look: [-0.35, 1.4, 0.5], fov: 38, roll: 2 }, { pos: [0.42, 1.55, 5.1], look: [-0.33, 1.4, 0.5], fov: 37, roll: 0 }, 22, 0.0013), 0.014 * kick(u, spot));
   const ang = snap(u, 1, -50, 2), tip = tipOf(POINTER, cam, ang);
   const head = onCard(POINTER, cam, 0, 830);
   const t = eo(span(u, dr - 2, spot - 2)), ep = l3(fwd(head, cam, 0.3), fwd(LOCK, cam, 0.18), t);
@@ -393,8 +395,8 @@ mk("say", at("saying it") - LEAD, "street", "dusk", (u, S, W) => {
   const call = (u >= loud - 3 && u < chk + 18);
   const fx: FxP[] = [];
   if (call) fx.push(shoutAt(POINTER, cam, 0.5, (u % 10) / 10, 0.05));
-  const m = popIn(u, mouth - 2, (k) => badge("mouth", fwd([POINTER[0] - 0.65, 2.05 + 0.03 * Math.sin(u * 0.2), POINTER[2]], cam, 0.3), 0.5 * k, u >= mouth + 6, -0.12));
-  const e = popIn(u, ears - 2, (k) => badge("ear", fwd([POINTER[0] + 0.8, 2.15 + 0.03 * Math.sin(u * 0.2 + 1), POINTER[2]], cam, 0.3), 0.5 * k, u >= ears + 6, 0.12));
+  const m = popIn(u, mouth - 2, (k) => badge("mouth", fwd([POINTER[0] - 0.42, 2.05 + 0.03 * Math.sin(u * 0.2), POINTER[2]], cam, 0.3), 0.5 * k, u >= mouth + 6, -0.12));
+  const e = popIn(u, ears - 2, (k) => badge("ear", fwd([POINTER[0] + 0.7, 2.15 + 0.03 * Math.sin(u * 0.2 + 1), POINTER[2]], cam, 0.3), 0.5 * k, u >= ears + 6, 0.12));
   if (m) fx.push(m); if (e) fx.push(e);
   const bp = fwd([POINTER[0] + 0.05, 2.78, POINTER[2]], cam, 0.2);
   fx.push(brain(u >= chk - 2 ? "awake" : "sleep", [bp[0], bp[1] + 0.04 * Math.sin(u * 0.2), bp[2]], 0.62 * (1 + 0.18 * kick(u, chk, 1, 6)), u, 0));
@@ -436,12 +438,12 @@ mk("cut", at("doing both") - LEAD, "test", "room", (u, S, W) => {
       if (t > 0) { m.position.y += 1.6 * t; m.position.x += (i % 2 ? 1 : -1) * 0.9 * t; m.rotation.z = 3 * t * (i % 2 ? 1 : -1); m.scale.setScalar(Math.max(0.01, 1 - t)); m.visible = t < 1; }
     }
   }
-  const cam = bump(glide(u, { pos: [2.9, 1.55, 5.4], look: [0.5, 1.15, -1.3], fov: 40, roll: -2 }, { pos: [2.75, 1.5, 5.0], look: [0.5, 1.12, -1.3], fov: 39, roll: 0 }, 22, 0.0013), 0.014 * kick(u, cut) + 0.012 * kick(u, alm));
-  const ang = snap(u, both - 4, -50, -22), tip = tipOf(WORKER_P, cam, ang);
+  const cam = bump(glide(u, { pos: [4.8, 1.3, 3.5], look: [0.5, 1.15, -1.6], fov: 44, roll: -2 }, { pos: [4.54, 1.29, 3.19], look: [0.5, 1.15, -1.6], fov: 43, roll: 0 }, 22, 0.0008), 0.014 * kick(u, cut) + 0.012 * kick(u, alm));
+  const ang = snap(u, both - 4, -50, -38), tip = tipOf(WORKER_P, cam, ang);
   const fx: FxP[] = [];
   if (u >= both - 4 && u < both + 4) fx.push(burst(fwd(tip, cam, 0.1), 0.45, (u - both + 4) / 8));
   if (u >= both - 3 && u < cut + 20) fx.push(shoutAt(WORKER_P, cam, 0.45, (u % 10) / 10, -0.1));
-  for (let i = 2; i < NCUBES; i++) { const ti = cut - 2 + (NCUBES - 1 - i) * 1.3, t = u - ti; if (t >= 0 && t < 5) fx.push(popfx([STACK[0], 0.06 + CUBE * (i + 0.5), STACK[2] + 0.4], 0.55, t / 5)); }
+  for (let i = 2; i < NCUBES; i++) { const ti = cut - 2 + (NCUBES - 1 - i) * 1.3, t = u - ti; if (t >= 0 && t < 5) fx.push(popfx(fwd([STACK[0], 0.06 + CUBE * (i + 0.5), STACK[2]], cam, 0.4), 0.55, t / 5)); }
   if (u >= alm - 2) fx.push(...[0, 1, 2].map((k) => spark([STACK[0] + 0.45 * Math.cos(k * 2.1 + u * 0.08), 0.75 + 0.25 * Math.sin(k * 2.1 + u * 0.08), STACK[2] + 0.3], 0.16 + 0.04 * Math.sin(u * 0.4 + k), u * 0.1)));
   return {
     cam, cInf: 11, focus: [0.4, 1.3, -1.2], fx,
@@ -463,10 +465,10 @@ mk("newyork", at("so new york") - LEAD, "subway", "subway", (u, S, W) => {
 
 // ===== 20. "Since 1996, subway conductors must point at a striped board at every stop." =====
 const COND_P: V3 = [0.02, 0.06, 0.0];
-const condPlace = (cam: Cam, opt: WhoOpt, id = "cond") => who(id, COND, COND_P, { mode: "stand", facing: 1, look: 1, seed: 41, clipY: 560, ...opt }, { shadow: 0, roll: -5, mirror: true });
+const condPlace = (cam: Cam, opt: WhoOpt, id = "cond") => who(id, COND, COND_P, { mode: "stand", facing: 1, look: 1, seed: 41, clipY: 548, ...opt }, { shadow: 0, roll: -5, mirror: true });
 mk("conductor", at("since") - LEAD, "subway", "subway", (u, S, W) => {
   const pt = W("must |point"), board = W("striped |board"), stop = W("stop");
-  const cam = bump(glide(u, { pos: [-3.6, 1.6, 3.3], look: [-0.45, 1.85, -0.45], fov: 40, roll: 3 }, { pos: [-3.4, 1.62, 3.0], look: [-0.45, 1.88, -0.45], fov: 39, roll: 1 }, 24, 0.0013), 0.014 * kick(u, board) + 0.014 * kick(u, stop));
+  const cam = bump(glide(u, { pos: [-4.2, 1.6, 3.9], look: [-0.35, 1.75, -0.45], fov: 40, roll: 3 }, { pos: [-3.97, 1.61, 3.64], look: [-0.35, 1.78, -0.45], fov: 39, roll: 1 }, 24, 0.0006), 0.014 * kick(u, board) + 0.014 * kick(u, stop));
   const ang = u < pt - 3 ? -60 : snap(u, pt - 3, -60, 50), tip = tipOf(COND_P, cam, ang, 1, true);
   const fx: FxP[] = [];
   if (u >= pt - 3 && u < pt + 5) fx.push(burst(fwd(tip, cam, 0.1), 0.42, (u - pt + 3) / 8));
@@ -478,21 +480,21 @@ mk("conductor", at("since") - LEAD, "subway", "subway", (u, S, W) => {
 }, { az: 150, el: 70, shadowAt: [-1.0, 0, 0] });
 
 // ===== 21. "Then two New Yorkers hung signs above the board: Point here if you're dead sexy." =====
-const PR_A: V3 = [-1.7, 0, 0.9], PR_B: V3 = [-1.95, 0, -0.55];
+const PR_A: V3 = [-0.9, 0, 0.85], PR_B: V3 = [-1.75, 0, -0.5];
 mk("prank", at("then two") - LEAD, "subway", "subway", (u, S, W) => {
   const hung = W("hung"), here = W("point here"), sexy = W("sexy");
   const k = pop(u, hung - 2, 8);
   S.subway.sign.visible = k > 0.01; S.subway.sign.scale.setScalar(Math.max(0.01, k * (1 + 0.08 * Math.max(0, Math.sin((u - here) * 0.5)) * (u > here ? 1 : 0))));
-  const cam = bump(glide(u, { pos: [-4.4, 1.6, 4.6], look: [-1.5, 2.0, 0], fov: 40, roll: -3 }, { pos: [-4.2, 1.6, 4.3], look: [-1.48, 2.05, 0], fov: 39, roll: -1 }, 26, 0.0013), 0.012 * kick(u, hung) + 0.016 * kick(u, sexy));
+  const cam = bump(glide(u, { pos: [-1.6, 1.55, 5.8], look: [-1.4, 2.1, 0], fov: 40, roll: -3 }, { pos: [-1.59, 1.58, 5.45], look: [-1.4, 2.12, 0], fov: 39, roll: -1 }, 26, 0.0006), 0.012 * kick(u, hung) + 0.016 * kick(u, sexy));
   const pose = u >= sexy - 2;
   const fx: FxP[] = [];
   if (u >= hung - 2 && u < hung + 8) fx.push(popfx(fwd([BOARD[0], BOARD[1] + 0.66, BOARD[2]], cam, 0.2), 1.3, (u - hung + 2) / 10));
   if (pose) for (let i = 0; i < 4; i++) { const ph = ((u - sexy) * 0.04 + i * 0.25) % 1; fx.push(spark([BOARD[0] - 0.9 + 0.45 * i, 1.4 + ph * 1.4, 0.4 + 0.3 * Math.sin(i)], 0.16 * (1 - ph) + 0.04, u * 0.2 + i)); }
   return {
-    cam, cInf: 12, focus: [-1.9, 1.6, 0], fx,
+    cam, cInf: 12, focus: [-1.3, 1.6, 0.2], fx,
     places: [
       who("prA", PRANK_A, PR_A, { mode: "stand", expr: pose ? "grin" : "laugh", wave: pose ? 1 : 0.6 + 0.3 * Math.sin(u * 0.3), facing: 1, look: 1, seed: 51, tilt: pose ? -6 : 2 * Math.sin(u * 0.2), headTilt: pose ? 10 : 0 }),
-      who("prB", PRANK_B, PR_B, { mode: "stand", expr: pose ? "smile_closed" : "grin", point: pose ? [60, 1] : [snap(u, hung - 2, -40, 55), 1], facing: 1, look: 1, seed: 52, tilt: pose ? 6 : 0, headTilt: pose ? -8 : 0 }),
+      who("prB", PRANK_B, PR_B, { mode: "stand", expr: pose ? "smile_closed" : "grin", point: pose ? [72, 1] : [snap(u, hung - 2, -40, 66), 1], facing: 1, look: 1, seed: 52, tilt: pose ? 6 : 0, headTilt: pose ? -8 : 0 }),
     ],
   };
 }, { az: 150, el: 70, shadowAt: [-1.5, 0, 0] });
@@ -501,7 +503,7 @@ mk("prank", at("then two") - LEAD, "subway", "subway", (u, S, W) => {
 mk("pointed", at("and the conductors") - LEAD, "subway", "subway", (u, S, W) => {
   const pd = W("pointed", 1);
   S.subway.sign.visible = true;
-  const cam = bump(glide(u, { pos: [-3.1, 1.6, 3.3], look: [-0.6, 2.25, -0.3], fov: 42, roll: 2 }, { pos: [-2.95, 1.62, 3.05], look: [-0.6, 2.28, -0.3], fov: 41, roll: 0 }, 24, 0.0014), 0.02 * kick(u, pd));
+  const cam = bump(glide(u, { pos: [-4.6, 1.7, 4.2], look: [-0.5, 2.1, -0.4], fov: 44, roll: 2 }, { pos: [-4.35, 1.72, 3.92], look: [-0.5, 2.12, -0.4], fov: 43, roll: 0 }, 24, 0.0008), 0.02 * kick(u, pd));
   const ang = u < pd - 3 ? -60 : snap(u, pd - 3, -60, 60), tip = tipOf(COND_P, cam, ang, 1, true);
   const fx: FxP[] = [];
   if (u >= pd - 3 && u < pd + 9) fx.push(burst(fwd(tip, cam, 0.1), 0.6, (u - pd + 3) / 12, "#ffb3c6"));
@@ -515,11 +517,11 @@ mk("pointed", at("and the conductors") - LEAD, "subway", "subway", (u, S, W) => 
 // ===== 23. "So in Japan, they point at nothing to stay safe." =====
 mk("japan", at("so in japan") - LEAD, "station", "day", (u, S, W) => {
   const pt = W("they |point"), safe = W("safe");
-  const cam = bump(glide(u, { pos: [-4.6, 1.15, -7.0], look: [0.6, 1.45, -3.6], fov: 40, roll: -3 }, { pos: [-4.35, 1.17, -6.8], look: [0.6, 1.47, -3.6], fov: 39, roll: -1 }, 24, 0.0014), 0.012 * kick(u, pt));
+  const cam = bump(glide(u, { pos: [-4.6, 1.15, -7.0], look: [-0.6, 1.4, -4.5], fov: 40, roll: -3 }, { pos: [-4.45, 1.16, -6.88], look: [-0.6, 1.42, -4.5], fov: 39, roll: -1 }, 24, 0.0008), 0.012 * kick(u, pt));
   const ang = snap(u, pt - 3, -40, 6), tip = tipOf(DRV, cam, ang);
   const fx: FxP[] = [];
   if (u >= pt - 3 && u < pt + 5) fx.push(burst(fwd(tip, cam, 0.1), 0.5, (u - pt + 3) / 8));
-  if (u >= safe - 3) fx.push(glow(fwd(onCard(DRV, cam, 0, 560), cam, 0.3), 2.2 * eo(span(u, safe - 3, safe + 6)), "200,255,215", 0.55));
+  if (u >= safe - 3) fx.push(glow(fwd(onCard(DRV, cam, 0, 620), cam, -0.6), 2.6 * eo(span(u, safe - 3, safe + 6)), "200,255,215", 0.6));   // a halo behind him
   if (u >= safe - 2 && u < safe + 10) fx.push(spark(fwd(onCard(DRV, cam, 260, 900), cam, 0.3), 0.3 * (1 - (u - safe + 2) / 12), u * 0.3, "#ffffff"));
   return {
     cam, cInf: 12, focus: [DRV[0], 1.5, DRV[2]], fx,
@@ -531,16 +533,16 @@ mk("japan", at("so in japan") - LEAD, "station", "day", (u, S, W) => {
 mk("beg", at("in new york") - LEAD, "subway", "subway", (u, S, W) => {
   const beg = W("beg"), pd = W("pointed", 2);
   S.subway.sign.visible = true;
-  const cam = bump(glide(u, { pos: [-3.9, 1.3, 3.6], look: [-1.5, 2.0, 0.1], fov: 42, roll: 3 }, { pos: [-3.75, 1.32, 3.35], look: [-1.5, 2.02, 0.1], fov: 41, roll: 1 }, 22, 0.0014), 0.014 * kick(u, beg) + 0.014 * kick(u, pd));
+  const cam = bump(glide(u, { pos: [-1.3, 1.05, 5.2], look: [-1.1, 1.9, 0], fov: 42, roll: 3 }, { pos: [-1.29, 1.1, 4.89], look: [-1.1, 1.92, 0], fov: 41, roll: 1 }, 22, 0.0008), 0.014 * kick(u, beg) + 0.014 * kick(u, pd));
   const fx: FxP[] = [];
-  for (let i = 0; i < 3; i++) { const ph = (u * 0.03 + i * 0.33) % 1; fx.push(heartF([-1.65 + 0.6 * Math.sin(i * 2 + u * 0.04), 1.9 + ph * 1.3, 0.3], 0.18 * (1 - ph * 0.5), 0.3 * Math.sin(i + u * 0.1))); }
-  if (u >= pd - 2 && u < pd + 9) fx.push(burst([-1.6, 1.9, 0.4], 1.4, (u - pd + 2) / 11, "#ffb3c6"));
+  for (let i = 0; i < 3; i++) { const ph = (u * 0.03 + i * 0.33) % 1; fx.push(heartF([-1.25 + 0.6 * Math.sin(i * 2 + u * 0.04), 1.9 + ph * 1.3, 0.3], 0.18 * (1 - ph * 0.5), 0.3 * Math.sin(i + u * 0.1))); }
+  if (u >= pd - 2 && u < pd + 9) fx.push(burst([-1.25, 1.9, 0.4], 1.4, (u - pd + 2) / 11, "#ffb3c6"));
   const bob = Math.sin(u * 0.35);
   return {
-    cam, cInf: 12, focus: [-1.7, 1.6, 0.1], fx,
+    cam, cInf: 12, focus: [-1.25, 1.6, 0.0], fx,
     places: [
-      who("prA", PRANK_A, [-1.45, 0, 0.75], { mode: "stand", expr: u >= beg - 2 ? "smile_closed" : "grin", wave: 0.8 + 0.2 * bob, facing: -1, look: 1, seed: 51, tilt: -4 + 3 * bob, headTilt: 12 }),
-      who("prB", PRANK_B, [-1.9, 0, -0.55], { mode: "stand", expr: u >= pd - 2 ? "laugh" : "grin", point: [snap(u, beg - 2, -30, 60), 1], facing: -1, look: 1, seed: 52, tilt: 4 - 3 * bob, headTilt: -10 }),
+      who("prA", PRANK_A, [-0.8, 0, 0.6], { mode: "stand", expr: u >= beg - 2 ? "smile_closed" : "grin", wave: 0.8 + 0.2 * bob, facing: -1, look: 1, seed: 51, tilt: -4 + 3 * bob, headTilt: 12 }),
+      who("prB", PRANK_B, [-1.7, 0, -0.6], { mode: "stand", expr: u >= pd - 2 ? "laugh" : "grin", point: [snap(u, beg - 2, -30, 70), 1], facing: -1, look: 1, seed: 52, tilt: 4 - 3 * bob, headTilt: -10 }),
     ],
   };
 }, { az: 150, el: 70, shadowAt: [-2.0, 0, 0] });
