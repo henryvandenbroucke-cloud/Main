@@ -63,7 +63,7 @@ function rep4(base: THREE.MeshLambertMaterial, w: number, d: number, h: number) 
 // ---------------- 1. the Japanese station ----------------
 export const TB = -1.1;
 export const TRAIN_NOSE = -4.0;
-export const SIGNAL: [number, number, number] = [3.5, 4.55, 24];   // lamp centre (green)
+export const SIGNAL: [number, number, number] = [-0.4, 4.6, 44];   // lamp centre (green), just past the platform end
 export const CLOCK: [number, number, number] = [9.0, 2.62, 2.0];
 export function buildStation() {
   const g = new THREE.Group(), k = new Kit();
@@ -103,9 +103,10 @@ export function buildStation() {
   }
   for (const cx of [1.75, 5.25]) box(cx - 0.02, 5.56, -220, cx + 0.02, 5.6, 280, M.iron);
   // the signal for the near track, past the platform end: post between the tracks, head facing the train (-z)
-  box(3.42, TB, SIGNAL[2] + 0.05, 3.58, SIGNAL[1] - 0.45, SIGNAL[2] + 0.21, M.iron);
-  box(3.18, SIGNAL[1] - 0.95, SIGNAL[2] + 0.02, 3.82, SIGNAL[1] + 0.42, SIGNAL[2] + 0.2, M.iron);
-  box(3.12, SIGNAL[1] + 0.36, SIGNAL[2] - 0.12, 3.88, SIGNAL[1] + 0.44, SIGNAL[2] + 0.2, M.iron);
+  const SX = SIGNAL[0];
+  box(SX - 0.08, TB, SIGNAL[2] + 0.05, SX + 0.08, SIGNAL[1] - 0.45, SIGNAL[2] + 0.21, M.iron);
+  box(SX - 0.32, SIGNAL[1] - 0.95, SIGNAL[2] + 0.02, SX + 0.32, SIGNAL[1] + 0.42, SIGNAL[2] + 0.2, M.iron);
+  box(SX - 0.38, SIGNAL[1] + 0.36, SIGNAL[2] - 0.12, SX + 0.38, SIGNAL[1] + 0.44, SIGNAL[2] + 0.2, M.iron);
   // far platform: wall, canopy, benches, vending machines
   box(12.3, 0, -120, 12.5, 2.7, 40, M.wall, 4);
   box(7.6, 3.25, -90, 12.9, 3.45, 18, M.roof); box(7.5, 3.1, -90, 7.7, 3.25, 18, M.post);
@@ -149,8 +150,8 @@ export function buildStation() {
   const cb = new THREE.Mesh(new THREE.CylinderGeometry(0.44, 0.44, 0.14, 40), M.iron);
   cb.rotation.set(Math.PI / 2, -2.16, 0, "YXZ"); cb.position.set(CLOCK[0] + 0.06, CLOCK[1], CLOCK[2] + 0.04); cb.castShadow = true; g.add(cb);
   const hang = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.4, 0.05), M.iron); hang.position.set(CLOCK[0] + 0.06, CLOCK[1] + 0.62, CLOCK[2] + 0.04); g.add(hang);
-  const green = lampDisc(0.17, C(0.25, 3.4, 1.3), 3.5, SIGNAL[1], SIGNAL[2] - 0.005, Math.PI);
-  g.add(green, lampDisc(0.17, C(0.16, 0.05, 0.05), 3.5, SIGNAL[1] - 0.52, SIGNAL[2] - 0.005, Math.PI));
+  const green = lampDisc(0.17, C(0.25, 3.4, 1.3), SIGNAL[0], SIGNAL[1], SIGNAL[2] - 0.005, Math.PI);
+  g.add(green, lampDisc(0.17, C(0.16, 0.05, 0.05), SIGNAL[0], SIGNAL[1] - 0.52, SIGNAL[2] - 0.005, Math.PI));
   // the train (3 cars), nose at local z = 0 facing +z, parked at TRAIN_NOSE
   const train = new THREE.Group(), tk = new Kit(), X0 = 0.28, X1 = 3.22, Y0 = -0.1, Y1 = 2.75;
   const side = lam("stTrainSide", () => ({ map: trainSideTex() })), front = lam("stTrainFront", () => ({ map: trainFrontTex() }));
@@ -213,7 +214,7 @@ export function buildStreet() {
   k.floor(-0.6, 0.6, 1.4, 5.0, 0.01, tex("stPath", () => concreteTex()), 1, 3);
   k.floor(3.6, 7.6, 0, 5.0, 0.012, tex("stDrive", () => concreteTex()), 2, 3);
   k.box(-5.2, 0, 0.4, -1.4, 0.7, 1.0, LEAF2()); k.box(-7.5, 0, 4.2, -1.0, 0.55, 4.7, LEAF());
-  k.box(1.3, 0, 4.4, 1.38, 1.0, 4.48, DARK()); k.box(1.18, 1.0, 4.3, 1.5, 1.25, 4.62, col("stMail", "#3f73b8"));
+  k.box(-0.99, 0, 4.96, -0.91, 1.0, 5.04, DARK()); k.box(-1.11, 1.0, 4.84, -0.79, 1.25, 5.16, col("stMail", "#3f73b8"));
   k.tree(-7.5, -1.5, 5.6, LEAF()); k.tree(9.5, -2, 6.2, LEAF2()); k.tree(-13, 3.5, 5.0, LEAF2()); k.tree(14, 3.8, 5.4, LEAF());
   k.box(-2.06, 0, 5.3, -1.94, 4.6, 5.42, DARK()); k.box(-2.06, 4.5, 5.3, -1.1, 4.6, 5.42, DARK()); k.box(-1.3, 4.25, 5.22, -0.9, 4.5, 5.5, DARK());
   // neighbours on both sides and across the street
@@ -257,7 +258,7 @@ export function buildTest() {
   k.floor(-200, 200, -200, 200, -0.03, col("tsGround", "#b9c9b0"));
   k.floor(-6, 6, -4, 7, 0, tex("tsFloor", () => tileTex("#efe9dc", "#dfe4e8", "ts")), 6, 5.5);
   const wall = tex("tsWall", () => T.labWallTex());
-  k.wallZ(-6, 6, 0, 4.6, -4, wall, 2, 1); k.wallX(-4, 7, 0, 4.6, -6, wall, 2, 1); k.wallXn(-4, 7, 0, 4.6, 6, wall, 2, 1);
+  k.wallZ(-6, 6, 0, 7.5, -4, wall, 2, 1.6); k.wallX(-4, 7, 0, 7.5, -6, wall, 2, 1.6); k.wallXn(-4, 7, 0, 7.5, 6, wall, 2, 1.6);
   k.box(-6, 0, -4, 6, 0.16, -3.92, WHITE()); k.box(-6, 1.0, -4, 6, 1.06, -3.94, col("tsRail", "#8fb8a6"));
   // desk + angled button panel, stool, wall clock-free shelf with binders, a pot plant, a ceiling-free lamp arm
   k.box(-2.4, 0, -1.25, 0.6, 0.76, -0.35, col("tsDesk", "#e9dcc6")); k.box(-2.55, 0.76, -1.35, 0.75, 0.84, -0.25, col("tsTop", "#b07a4c"));
