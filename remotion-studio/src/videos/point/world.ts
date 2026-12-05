@@ -2,6 +2,7 @@
 // set, applies its light preset (camera-relative sun frozen per shot, two-tone uniforms, sky, fog) exactly as the
 // skill's world.ts does, then places the lit character cards, ground shadows and effect sprites the shot asks for.
 import * as THREE from "three";
+import { getInputProps } from "remotion";
 import { cloudHD, ctex } from "../pointing/paint";
 import { TONE, CHAR, untone } from "../pointing/shade";
 import { CARD_K } from "../pointing/cardshade";
@@ -51,7 +52,8 @@ export class PointWorld {
     R.add(this.sky);
     this.hemi = new THREE.HemisphereLight("#dcecff", "#b49a78", 0.55);
     this.sun = new THREE.DirectionalLight("#fff3e0", 2.8);
-    this.sun.castShadow = true; this.sun.shadow.mapSize.set(4096, 4096);
+    const sm = (getInputProps() as { post?: { shadowMap?: number } }).post?.shadowMap ?? 4096;
+    this.sun.castShadow = true; this.sun.shadow.mapSize.set(sm, sm);
     R.add(this.hemi, this.sun, this.sun.target);
     const cm = [0, 1, 2, 3].map((k) => cloudHD(k, PRE.day.K.cloud));
     for (let i = 0; i < 9; i++) {
