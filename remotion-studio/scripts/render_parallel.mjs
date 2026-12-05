@@ -28,7 +28,7 @@ const work = async (w) => {
     const tmp = name(j) + ".part.mp4", t0 = Date.now();
     for (let attempt = 1; attempt <= 3; attempt++) {
       try {
-        await renderMedia({ composition, serveUrl, codec: "h264", crf: 16, outputLocation: tmp, concurrency: 1, frameRange: [j.a, j.b],
+        await renderMedia({ composition, serveUrl, codec: "h264", crf: 16, scale: Number(process.env.SCALE || 1), outputLocation: tmp, concurrency: 1, frameRange: [j.a, j.b],
           browserExecutable, chromiumOptions, timeoutInMilliseconds: 900000, imageFormat: "jpeg", jpegQuality: 95, muted: true });
         fs.renameSync(tmp, name(j));
         done++;

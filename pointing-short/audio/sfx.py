@@ -79,9 +79,11 @@ def rumble(d=2.0):
     t = t_(d); return (lp(rng.standard_normal(len(t)), 180) * 3 + 0.4 * np.sin(2 * np.pi * 46 * t)) * (1 - t / d) ** 0.6 * env(len(t), 0.3, 0.3)
 def squeal(d=0.7):
     t = t_(d); return (np.sin(2 * np.pi * np.cumsum(3100 - 500 * t / d) / SR) * (0.6 + 0.4 * np.sin(2 * np.pi * 9 * t))) * env(len(t), 0.05, 0.25)
-def step(): return thud(0.12) * 0.7 + 0.3 * click(0.03)
+def step():
+    c = np.zeros(int(0.12 * SR)); k = click(0.03); c[: len(k)] = k
+    return thud(0.12) * 0.7 + 0.3 * c
 def sparkle(d=0.6):
-    out = np.zeros(int(d * SR))
+    out = np.zeros(int((d + 0.3) * SR))
     for k in range(6):
         s = ting(2400 + 380 * k, 0.25); a = int(k * d / 7 * SR); out[a:a + len(s)] += s * (1 - k * 0.1)
     return out
