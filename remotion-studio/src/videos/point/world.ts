@@ -52,8 +52,8 @@ export class PointWorld {
     R.add(this.sky);
     this.hemi = new THREE.HemisphereLight("#dcecff", "#b49a78", 0.55);
     this.sun = new THREE.DirectionalLight("#fff3e0", 2.8);
-    const sm = (getInputProps() as { post?: { shadowMap?: number } }).post?.shadowMap ?? 4096;
-    this.sun.castShadow = true; this.sun.shadow.mapSize.set(sm, sm);
+    const po = (getInputProps() as { post?: { shadowMap?: number; noShadow?: boolean } }).post ?? {}, sm = po.shadowMap ?? 4096;
+    this.sun.castShadow = !po.noShadow; this.sun.shadow.mapSize.set(sm, sm);
     R.add(this.hemi, this.sun, this.sun.target);
     const cm = [0, 1, 2, 3].map((k) => cloudHD(k, PRE.day.K.cloud));
     for (let i = 0; i < 9; i++) {

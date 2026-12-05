@@ -22,6 +22,8 @@ const makeBloom = () => {
   mip.setSize = (w: number, h: number) => setSize(Math.round((1920 * w) / Math.max(h, 1)), 1920);
   return b;
 };
+/** render-time switches for speed tests (input prop post.*) */
+const postOpt = () => ((getInputProps() as { post?: { msaa?: number; noPost?: boolean } }).post ?? {});
 const fwd = new THREE.Vector3(), fpt = new THREE.Vector3();
 const flashRef = { v: 0 };
 
@@ -38,7 +40,7 @@ const Inner: React.FC = () => {
   }), [camera, scene]);
   useEffect(() => () => fx.ink.dispose(), [fx]);
   const post = useMemo(() => (
-    <EffectComposer multisampling={4}>
+    <EffectComposer multisampling={postOpt().msaa ?? 4}>
       <primitive object={fx.ink} dispose={null} />
       <primitive object={fx.lens.pre} dispose={null} />
       <primitive object={fx.lens.main} dispose={null} />
@@ -48,6 +50,7 @@ const Inner: React.FC = () => {
     </EffectComposer>
   ), [fx]);
   const cam = camera as THREE.PerspectiveCamera;
+  const noPost = postOpt().noPost;
   const o = world.update(f, cam, scene);
   noInkFallback(world.root);
   cam.getWorldDirection(fwd);
@@ -59,7 +62,7 @@ const Inner: React.FC = () => {
   return (
     <>
       <primitive object={world.root} dispose={null} />
-      {post}
+      {noPost ? null : post}
     </>
   );
 };
