@@ -531,7 +531,7 @@ mk("japan", at("so in japan") - LEAD, "station", "day", (u, S, W) => {
 
 // ===== 24. "In New York, people beg to get pointed at." =====
 mk("beg", at("in new york") - LEAD, "subway", "subway", (u, S, W) => {
-  const beg = W("beg"), pd = W("pointed", 2);
+  const beg = W("begged"), pd = W("pointed", 2);
   S.subway.sign.visible = true;
   const cam = bump(glide(u, { pos: [-1.3, 1.05, 5.2], look: [-1.1, 1.9, 0], fov: 42, roll: 3 }, { pos: [-1.29, 1.1, 4.89], look: [-1.1, 1.92, 0], fov: 41, roll: 1 }, 22, 0.0008), 0.014 * kick(u, beg) + 0.014 * kick(u, pd));
   const fx: FxP[] = [];

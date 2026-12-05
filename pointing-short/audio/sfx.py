@@ -135,7 +135,7 @@ put(at("hung") - 0.06, pop(560), HIT, "sign goes up"); put(at("sexy") - 0.03, sp
 put(at("pointed") - 0.06, pop(760), HIT, "conductor points at the sign"); put(at("pointed") + 0.02, ding(1046, 0.8), SOFT, "pointed")
 put(at("so in japan") - 0.1, chime((659.3, 523.3)), BED + 8, "chime callback")
 put(at("they |point") - 0.06, pop(620), SOFT, "driver points"); put(at("safe") - 0.03, ting(1318, 0.6), SOFT, "safe")
-put(at("beg") - 0.05, boing(330, 660, 0.3), SOFT, "beg"); put(at("pointed", 2) - 0.03, sparkle(), SOFT, "pointed at")
+put(at("begged") - 0.05, boing(330, 660, 0.3), SOFT, "beg"); put(at("pointed", 2) - 0.03, sparkle(), SOFT, "pointed at")
 # the ask
 for k, w in enumerate(("door", "stove", "car")): put(at(w, 2 if w != "stove" else 1) - 0.05, pop(520 + 120 * k), HIT, w + " badge")
 put(at("what do |you") - 0.08, whoosh(0.3, 500, 3500), SOFT, "push in"); put(at("what do |you") - 0.02, thud(0.2), SOFT, "you")

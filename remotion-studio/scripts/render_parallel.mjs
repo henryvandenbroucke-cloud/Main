@@ -10,10 +10,11 @@ const [outDir, total, chunk = "60", workers = "4"] = process.argv.slice(2);
 const browserExecutable = process.env.CHROME || "/opt/pw-browsers/chromium-1243/chrome-linux64/chrome";
 const chromiumOptions = { gl: process.env.GL || "vulkan" };
 const id = process.env.COMP || "WaterShort";
+const inputProps = JSON.parse(process.env.PROPS || "{}");
 fs.mkdirSync(outDir, { recursive: true });
 const log = (...a) => console.log(`[${new Date().toISOString().slice(11, 19)}]`, ...a);
 const serveUrl = await bundle({ entryPoint: path.resolve("src/index.tsx") });
-const composition = await selectComposition({ serveUrl, id, browserExecutable, chromiumOptions });
+const composition = await selectComposition({ serveUrl, id, browserExecutable, chromiumOptions, inputProps });
 const jobs = [];
 const START = Number(process.env.START || 0);
 for (let a = START, i = 0; a < Number(total); a += Number(chunk), i++) jobs.push({ i, a, b: Math.min(Number(total), a + Number(chunk)) - 1 });
@@ -28,7 +29,7 @@ const work = async (w) => {
     const tmp = name(j) + ".part.mp4", t0 = Date.now();
     for (let attempt = 1; attempt <= 3; attempt++) {
       try {
-        await renderMedia({ composition, serveUrl, codec: "h264", crf: 16, scale: Number(process.env.SCALE || 1), outputLocation: tmp, concurrency: 1, frameRange: [j.a, j.b],
+        await renderMedia({ composition, serveUrl, inputProps, codec: "h264", crf: 16, scale: Number(process.env.SCALE || 1), outputLocation: tmp, concurrency: 1, frameRange: [j.a, j.b],
           browserExecutable, chromiumOptions, timeoutInMilliseconds: 900000, imageFormat: "jpeg", jpegQuality: 95, muted: true });
         fs.renameSync(tmp, name(j));
         done++;

@@ -2,7 +2,7 @@
 // InkPass -> lens blur pre + main -> bloom (HDR emissives only) -> NEUTRAL tone map -> colour grade, MSAA 4.
 import React, { useEffect, useMemo } from "react";
 import * as THREE from "three";
-import { AbsoluteFill, useCurrentFrame } from "remotion";
+import { AbsoluteFill, getInputProps, useCurrentFrame } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
 import { EffectComposer } from "@react-three/postprocessing";
@@ -64,13 +64,16 @@ const Inner: React.FC = () => {
   );
 };
 
+/** render-time override of the 3D resolution (input prop post.dpr); the page stays 1080 x 1920 */
+const dprOverride = () => (getInputProps() as { post?: { dpr?: number } }).post?.dpr;
+
 export const PointShort: React.FC = () => {
   const f = useCurrentFrame();
   const s = SHOTS[shotAt(f)], u = f - s.a;
   const flash = (s.name === "autopilot" || s.name === "test" || s.name === "newyork") && u < 3 ? [0.6, 0.35, 0.15][u] : 0;
   return (
     <AbsoluteFill style={{ background: "#cfe3f2" }}>
-      <ThreeCanvas width={1080} height={1920} shadows gl={{ antialias: false, stencil: false, powerPreference: "high-performance", toneMappingExposure: 1.0 }} camera={{ fov: 40, near: 0.2, far: 1500 }}>
+      <ThreeCanvas width={1080} height={1920} {...(dprOverride() ? { dpr: dprOverride() } : {})} shadows gl={{ antialias: false, stencil: false, powerPreference: "high-performance", toneMappingExposure: 1.0 }} camera={{ fov: 40, near: 0.2, far: 1500 }}>
         <Inner />
       </ThreeCanvas>
       {flash > 0 && <AbsoluteFill style={{ background: "#ffffff", opacity: flash }} />}
