@@ -105,11 +105,26 @@ def crackle(d=0.5):
 def firework(): return np.concatenate([thud(0.18) * 0.8 + 0.5 * pop(420, 0.18), np.zeros(int(0.02 * SR))])
 def coin(f=2600.0): return ting(f, 0.35) + 0.5 * ting(f * 1.34, 0.35)
 TWIN = (523.3, 659.3, 784.0, 1046.5)
+def boom(d=1.8):
+    """cinematic hit: a pitch-dropping sub, a low noise body and a short crack on top"""
+    t = t_(d); sub = np.sin(2 * np.pi * np.cumsum(32 + 85 * np.exp(-t * 3.2)) / SR) * np.exp(-t * 2.2)
+    body = lp(rng.standard_normal(len(t)), 350) * np.exp(-t * 7) * 0.9
+    crack = hp(rng.standard_normal(len(t)), 1800) * np.exp(-t * 45) * 0.4
+    return np.tanh(1.6 * (sub + body + crack)) * env(len(t), 0.001, 0.4)
+imp = np.zeros(len(bus))   # impacts skip the bus's soft clip so the boom keeps its punch
+def hit(t, sound, level, name):
+    s = sound / (np.max(np.abs(sound)) + 1e-9) * db(level); i = max(0, int(t * SR)); j = min(len(imp), i + len(s))
+    imp[i:j] += s[: j - i]; cues.append((t, name, level))
+
+# the hook slam (shots.ts: the camera crashes in and lands on frame 6 with a shake)
+SLAM = 6 * FR
+put(0.0, whoosh(SLAM + 0.05, 250, 4500), SOFT + 4, "crash push-in")
+hit(SLAM - 0.01, boom(), -7, "BOOM")
 
 # street at dusk: crickets under the street scenes
 for a, b in ((0.0, at("so does")), (at("and this year"), at("a stranger")), (at("so spotify"), TOTAL)):
     put(a, crickets(b - a), BED - 2, "crickets")
-put(0.02, pop(620), HIT, "crowd pops in"); put(0.05, sparkle(), SOFT - 2, "phones glow")
+put(SLAM + 0.03, pop(620), SOFT, "crowd pops in"); put(0.05, sparkle(), SOFT - 2, "phones glow")
 put(at("advertise") - 0.03, pop(760, 0.08), SOFT, "boss sips")
 for k in range(4): put(at("for free") + 0.05 + k * 0.17, coin(2400 + 200 * k), SOFT - 2, "coins into the piggy bank")
 put(at("free") + 0.05, ding(1318, 0.7), HIT, "cha-ching")
@@ -174,11 +189,11 @@ w = wave.open(voice_p); assert w.getframerate() == SR and w.getnchannels() == 1
 voice = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float64) / 32768
 v = np.zeros(len(bus)); v[: min(len(voice), len(bus))] = voice[: len(bus)]
 e = np.convolve(np.abs(v), np.ones(int(0.05 * SR)) / int(0.05 * SR), mode="same")
-mix = v + bus * (1 - 0.35 * np.clip(e / 0.08, 0, 1))
+mix = v + bus * (1 - 0.35 * np.clip(e / 0.08, 0, 1)) + imp
 def save(name, x):
     o = wave.open(name, "w"); o.setnchannels(1); o.setsampwidth(2); o.setframerate(SR)
     o.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes()); o.close()
-save(f"{outdir}/sfx.wav", bus); save(f"{outdir}/mix_raw.wav", mix)
+save(f"{outdir}/sfx.wav", bus + imp); save(f"{outdir}/mix_raw.wav", mix)
 with open(f"{outdir}/cues.md", "w") as f:
     f.write("# Sound effect cues (seconds, name, level in dBFS peak)\n\n| time | effect | level |\n|---|---|---|\n")
     for t, name, lv in sorted(cues): f.write(f"| {t:.2f} | {name} | {lv} |\n")

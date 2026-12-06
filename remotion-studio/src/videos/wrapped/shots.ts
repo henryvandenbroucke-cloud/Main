@@ -199,10 +199,15 @@ const KID_P: V3 = [-2.05, 0, -1.0], MUM_P: V3 = [-1.4, 0, -1.9], JP_P: V3 = [-2.
 // ===== 1. HOOK "Every December, over 200 million people advertise for Spotify..." (frame 0 = thumbnail) =====
 mk("hook", 0, "street", "dusk", (u, S, W) => {
   const adv = W("advertise");
-  const cam = bump(glide(u, { pos: [0.75, 1.5, 9.4], look: [0.2, 1.55, 3.6], fov: 40, roll: 2 }, { pos: [0.7, 1.52, 9.0], look: [0.2, 1.57, 3.6], fov: 39, roll: 0.5 }, 40, 0.0008), 0.01 * kick(u, 0) + 0.012 * kick(u, adv));
+  // the hook slam: a crash push-in from wide that lands on frame SLAM with a boom (sfx.py) and a hard shake
+  const SLAM = 6, base = glide(u, { pos: [0.75, 1.5, 9.4], look: [0.2, 1.55, 3.6], fov: 40, roll: 2 }, { pos: [0.7, 1.52, 9.0], look: [0.2, 1.57, 3.6], fov: 39, roll: 0.5 }, 40, 0.0008);
+  const far: Cam = { pos: [0.95, 2.0, 12.0], look: [0.2, 1.9, 3.6], fov: 54, roll: -9 };
+  const moved = u < SLAM ? lc(far, base, eo(u / SLAM)) : base, sh = kick(u, SLAM, 1, 12);
+  const punch = u >= SLAM && u < SLAM + 5 ? 2.5 * (1 - (u - SLAM) / 5) : 0;
+  const cam: Cam = { ...bump(moved, 0.05 * sh + 0.012 * kick(u, adv)), roll: (moved.roll ?? 0) + 2.2 * sh, fov: moved.fov - punch };
   const fx: FxP[] = [];
   CROWD_AT.forEach((p, i) => { const fl = (u + i * 9) % 26; if (fl < 3) fx.push(spark(fwd(onCard(p, cam, 130, 700), cam, 0.15), 0.2 * (1 - fl / 3) + 0.06, u * 0.3, "#ffffff")); });
-  if (u < 10) fx.push(burst(fwd(onCard(FR_HOOK, cam, 120, 690), cam, 0.2), 0.7, (u + 2) / 12, "#ffffff"));
+  if (u >= SLAM - 1 && u < SLAM + 11) fx.push(burst(fwd(onCard(FR_HOOK, cam, 190, 790), cam, 0.2), 0.8, (u - SLAM + 1) / 12, "#ffffff"));
   if (u >= adv - 2 && u < adv + 8) fx.push(popfx(fwd(onCard(FR_HOOK, cam, 120, 690), cam, 0.2), 0.7, (u - adv + 2) / 10, "#ffe27a"));
   return {
     cam, cInf: 11, focus: [FR_HOOK[0], 1.5, FR_HOOK[2]], fx,
