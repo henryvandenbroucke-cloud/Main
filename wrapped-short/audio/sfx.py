@@ -83,10 +83,19 @@ def step():
     c = np.zeros(int(0.12 * SR)); k = click(0.03); c[: len(k)] = k
     return thud(0.12) * 0.7 + 0.3 * c
 def sparkle(d=0.6):
-    out = np.zeros(int((d + 0.3) * SR))
-    for k in range(6):
-        s = ting(2400 + 380 * k, 0.25); a = int(k * d / 7 * SR); out[a:a + len(s)] += s * (1 - k * 0.1)
-    return out
+    """a soft, low shimmer (the old one was six fast high tings and sounded like birds)"""
+    out = np.zeros(int((d + 0.6) * SR))
+    for k, f in enumerate((1046.5, 1318.5, 1568.0, 2093.0)):
+        t = t_(0.6); s = np.sin(2 * np.pi * f * t) * np.exp(-t * 7) * env(len(t), 0.01, 0.1); a = int(k * d / 5 * SR); out[a:a + len(s)] += s * (1 - k * 0.15)
+    return lp(out, 3500)
+def swish(d=0.3, lo=250.0, hi=5000.0):
+    """a transition swoosh: air that builds and is cut off at the cut, with a low body"""
+    n = int(d * SR); k = np.arange(n) / n; x = rng.standard_normal(n); out = np.zeros(n); steps = 16
+    for i in range(steps):
+        a, b = i * n // steps, (i + 1) * n // steps; c = lo * (hi / lo) ** (i / (steps - 1)); out[a:b] = bp(x, c * 0.6, c * 1.6)[a:b]
+    body = lp(rng.standard_normal(n), 400) * 1.5
+    e = k ** 2.2 * np.clip((1 - k) / 0.12, 0, 1)
+    return (out + body) * e
 def db(x): return 10 ** (x / 20)
 
 
@@ -121,9 +130,13 @@ SLAM = 6 * FR
 put(0.0, whoosh(SLAM + 0.05, 250, 4500), SOFT + 4, "crash push-in")
 hit(SLAM - 0.01, boom(), -7, "BOOM")
 
-# street at dusk: crickets under the street scenes
-for a, b in ((0.0, at("so does")), (at("and this year"), at("a stranger")), (at("so spotify"), TOTAL)):
-    put(a, crickets(b - a), BED - 2, "crickets")
+# the hook's post camera (post/fx.py): punch-in on "200", pull-back on "advertise", zoom-through into the boss
+P1, P2, CUT1 = 37 * FR, 87 * FR, 137 * FR
+put(P1 - 0.2, swish(0.2, 400, 6000), SOFT + 2, "punch-in"); put(P1, thud(0.3), SOFT + 1, "punch-in thump")
+put(P2 - 0.2, swish(0.2, 6000 / 2, 300), SOFT + 1, "pull-back")
+put(CUT1 - 0.27, swish(0.3), SOFT + 2, "zoom-through to the boss")
+# the other zoom-throughs at changes of set (post/fx.py CUTS)
+for c in (658, 694, 1130, 1202, 1309): put(c * FR - 0.27, swish(0.3), SOFT - 1, "zoom-through")
 put(SLAM + 0.03, pop(620), SOFT, "crowd pops in"); put(0.05, sparkle(), SOFT - 2, "phones glow")
 put(at("advertise") - 0.03, pop(760, 0.08), SOFT, "boss sips")
 for k in range(4): put(at("for free") + 0.05 + k * 0.17, coin(2400 + 200 * k), SOFT - 2, "coins into the piggy bank")
