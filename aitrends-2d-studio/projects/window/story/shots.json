@@ -215,5 +215,1053 @@
    "intensity": 0.45
   }
  ],
- "sfx": []
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "whoosh",
+   "gain": -24,
+   "dur": 0.6,
+   "pitch": 0.8
+  },
+  {
+   "t": 0.55,
+   "name": "impact",
+   "gain": 5
+  },
+  {
+   "t": 0.56,
+   "name": "hit",
+   "gain": -3
+  },
+  {
+   "t": 2.3,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.45,
+   "pitch": 1.2
+  },
+  {
+   "t": 2.32,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 2.58,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 3.36,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.4,
+   "pitch": 1.1
+  },
+  {
+   "t": 3.66,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 3.76,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.5
+  },
+  {
+   "t": 4.76,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.9,
+   "pitch": 0.7
+  },
+  {
+   "t": 4.81,
+   "name": "clock",
+   "gain": -24,
+   "dur": 1.0,
+   "rate": 6
+  },
+  {
+   "t": 5.81,
+   "name": "hit",
+   "gain": -12
+  },
+  {
+   "t": 5.83,
+   "name": "pop",
+   "gain": -13
+  },
+  {
+   "t": 6.35,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 6.75,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 0.8
+  },
+  {
+   "t": 7.02,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 0.86
+  },
+  {
+   "t": 7.29,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 0.92
+  },
+  {
+   "t": 7.56,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 0.98
+  },
+  {
+   "t": 7.83,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.04
+  },
+  {
+   "t": 8.1,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.1
+  },
+  {
+   "t": 8.37,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.16
+  },
+  {
+   "t": 8.64,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.22
+  },
+  {
+   "t": 9.7,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 10.0,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 0.85
+  },
+  {
+   "t": 10.25,
+   "name": "swish",
+   "gain": -28,
+   "dur": 0.9,
+   "pitch": 0.7
+  },
+  {
+   "t": 11.15,
+   "name": "hit",
+   "gain": -8
+  },
+  {
+   "t": 11.17,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 11.5,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 12.5,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 12.65,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.3
+  },
+  {
+   "t": 13.4,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.4
+  },
+  {
+   "t": 13.7,
+   "name": "hit",
+   "gain": -12,
+   "pitch": 0.9
+  },
+  {
+   "t": 13.82,
+   "name": "hit",
+   "gain": -12,
+   "pitch": 0.94
+  },
+  {
+   "t": 13.94,
+   "name": "hit",
+   "gain": -12,
+   "pitch": 0.98
+  },
+  {
+   "t": 14.06,
+   "name": "hit",
+   "gain": -12,
+   "pitch": 1.02
+  },
+  {
+   "t": 14.18,
+   "name": "hit",
+   "gain": -12,
+   "pitch": 1.06
+  },
+  {
+   "t": 14.3,
+   "name": "hit",
+   "gain": -12,
+   "pitch": 1.1
+  },
+  {
+   "t": 14.5,
+   "name": "swish",
+   "gain": -28,
+   "dur": 0.25
+  },
+  {
+   "t": 14.68,
+   "name": "hit",
+   "gain": -5,
+   "pitch": 0.75
+  },
+  {
+   "t": 14.95,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 15.25,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 16.0,
+   "name": "whoosh",
+   "gain": -27
+  },
+  {
+   "t": 16.15,
+   "name": "pop",
+   "gain": -13
+  },
+  {
+   "t": 16.4,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 16.73,
+   "name": "pop",
+   "gain": -10,
+   "pitch": 0.9
+  },
+  {
+   "t": 16.75,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 17.25,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 0.85
+  },
+  {
+   "t": 17.28,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 17.34,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 0.92
+  },
+  {
+   "t": 17.43,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 0.99
+  },
+  {
+   "t": 17.52,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.06
+  },
+  {
+   "t": 17.61,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.13
+  },
+  {
+   "t": 17.98,
+   "name": "hit",
+   "gain": -10
+  },
+  {
+   "t": 18.05,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 19.5,
+   "name": "whoosh",
+   "gain": -27,
+   "dur": 0.6,
+   "pitch": 1.3
+  },
+  {
+   "t": 20.05,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 20.3,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 0.8
+  },
+  {
+   "t": 20.85,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 20.9,
+   "name": "pop",
+   "gain": -13
+  },
+  {
+   "t": 21.05,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.2
+  },
+  {
+   "t": 21.15,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 21.95,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.3,
+   "pitch": 0.9
+  },
+  {
+   "t": 22.2,
+   "name": "hit",
+   "gain": -5
+  },
+  {
+   "t": 22.22,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 22.75,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 22.9,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.3
+  },
+  {
+   "t": 23.45,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.8,
+   "pitch": 1.3
+  },
+  {
+   "t": 23.5,
+   "name": "clock",
+   "gain": -24,
+   "dur": 0.85,
+   "rate": 8
+  },
+  {
+   "t": 24.3,
+   "name": "hit",
+   "gain": -12
+  },
+  {
+   "t": 24.32,
+   "name": "pop",
+   "gain": -13
+  },
+  {
+   "t": 25.05,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 25.28,
+   "name": "impact",
+   "gain": 1
+  },
+  {
+   "t": 25.28,
+   "name": "hit",
+   "gain": -3
+  },
+  {
+   "t": 25.3,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 1.3
+  },
+  {
+   "t": 25.38,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 1.35
+  },
+  {
+   "t": 25.46,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 1.4
+  },
+  {
+   "t": 25.54,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 1.45
+  },
+  {
+   "t": 25.62,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 1.5
+  },
+  {
+   "t": 25.9,
+   "name": "whoosh",
+   "gain": -27
+  },
+  {
+   "t": 25.9,
+   "name": "wind",
+   "gain": -27,
+   "dur": 1.7
+  },
+  {
+   "t": 26.45,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.4
+  },
+  {
+   "t": 26.47,
+   "name": "hit",
+   "gain": -6,
+   "pitch": 0.6
+  },
+  {
+   "t": 26.48,
+   "name": "impact",
+   "gain": -10,
+   "pitch": 0.8
+  },
+  {
+   "t": 26.58,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.4
+  },
+  {
+   "t": 26.68,
+   "name": "hit",
+   "gain": -10,
+   "pitch": 0.65
+  },
+  {
+   "t": 26.71,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.4
+  },
+  {
+   "t": 26.84,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.4
+  },
+  {
+   "t": 26.85,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 27.6,
+   "name": "roomtone",
+   "gain": -26,
+   "dur": 3.4
+  },
+  {
+   "t": 31.0,
+   "name": "whoosh",
+   "gain": -25,
+   "dur": 0.5
+  },
+  {
+   "t": 31.45,
+   "name": "hit",
+   "gain": -10,
+   "pitch": 0.9
+  },
+  {
+   "t": 32.38,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 32.4,
+   "name": "pop",
+   "gain": -13
+  },
+  {
+   "t": 32.92,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 32.95,
+   "name": "pop",
+   "gain": -13
+  },
+  {
+   "t": 33.65,
+   "name": "murmur",
+   "gain": -30,
+   "dur": 2.35
+  },
+  {
+   "t": 34.15,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 34.65,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 34.9,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 35.01,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 36.1,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 36.25,
+   "name": "clock",
+   "gain": -24,
+   "dur": 2.05,
+   "rate": 5
+  },
+  {
+   "t": 37.9,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 38.88,
+   "name": "impact",
+   "gain": 2
+  },
+  {
+   "t": 38.88,
+   "name": "hit",
+   "gain": -3
+  },
+  {
+   "t": 39.32,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 39.72,
+   "name": "impact",
+   "gain": 3
+  },
+  {
+   "t": 39.72,
+   "name": "hit",
+   "gain": -2
+  },
+  {
+   "t": 39.72,
+   "name": "whoosh",
+   "gain": -24,
+   "dur": 0.8
+  },
+  {
+   "t": 39.85,
+   "name": "cheer",
+   "gain": -20,
+   "dur": 1.0
+  },
+  {
+   "t": 40.8,
+   "name": "whoosh",
+   "gain": -24,
+   "dur": 0.5,
+   "pitch": 0.8
+  },
+  {
+   "t": 40.95,
+   "name": "hit",
+   "gain": -6
+  },
+  {
+   "t": 41.25,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 41.3,
+   "name": "hit",
+   "gain": -5,
+   "pitch": 1.1
+  },
+  {
+   "t": 41.9,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 41.95,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 42.45,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 0.95
+  },
+  {
+   "t": 42.57,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.03
+  },
+  {
+   "t": 42.69,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.11
+  },
+  {
+   "t": 43.55,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 43.65,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 43.75,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 43.85,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 1.15
+  },
+  {
+   "t": 44.3,
+   "name": "whoosh",
+   "gain": -27
+  },
+  {
+   "t": 44.35,
+   "name": "swish",
+   "gain": -30,
+   "dur": 0.9,
+   "pitch": 0.6
+  },
+  {
+   "t": 44.4,
+   "name": "pop",
+   "gain": -13
+  },
+  {
+   "t": 45.3,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 45.85,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 45.9,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 46.5,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 47.15,
+   "name": "footstep",
+   "gain": -22
+  },
+  {
+   "t": 47.28,
+   "name": "footstep",
+   "gain": -22
+  },
+  {
+   "t": 47.4,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 47.41,
+   "name": "footstep",
+   "gain": -22
+  },
+  {
+   "t": 47.45,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.4,
+   "pitch": 1.4
+  },
+  {
+   "t": 47.85,
+   "name": "pop",
+   "gain": -10,
+   "pitch": 0.7
+  },
+  {
+   "t": 47.95,
+   "name": "footstep",
+   "gain": -23
+  },
+  {
+   "t": 48.1,
+   "name": "footstep",
+   "gain": -23
+  },
+  {
+   "t": 48.25,
+   "name": "footstep",
+   "gain": -23
+  },
+  {
+   "t": 48.4,
+   "name": "footstep",
+   "gain": -23
+  },
+  {
+   "t": 48.6,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 48.85,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.0
+  },
+  {
+   "t": 49.1,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.1
+  },
+  {
+   "t": 49.35,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.2
+  },
+  {
+   "t": 49.35,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 49.8,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 50.91,
+   "name": "impact",
+   "gain": 2
+  },
+  {
+   "t": 50.91,
+   "name": "hit",
+   "gain": -3
+  },
+  {
+   "t": 51.1,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.1
+  },
+  {
+   "t": 51.18,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.18
+  },
+  {
+   "t": 51.26,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.26
+  },
+  {
+   "t": 51.95,
+   "name": "whoosh",
+   "gain": -25,
+   "dur": 0.3
+  },
+  {
+   "t": 52.07,
+   "name": "hit",
+   "gain": -8
+  },
+  {
+   "t": 52.85,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 53.22,
+   "name": "hit",
+   "gain": -8,
+   "pitch": 0.9
+  },
+  {
+   "t": 54.08,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.3
+  },
+  {
+   "t": 54.17,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.35
+  },
+  {
+   "t": 54.26,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.4
+  },
+  {
+   "t": 54.35,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.45
+  },
+  {
+   "t": 54.44,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.5
+  },
+  {
+   "t": 54.75,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 54.85,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 55.1,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 55.43,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.3
+  },
+  {
+   "t": 55.75,
+   "name": "pop",
+   "gain": -10,
+   "pitch": 0.9
+  },
+  {
+   "t": 55.95,
+   "name": "whoosh",
+   "gain": -27
+  },
+  {
+   "t": 56.0,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 56.5,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.85
+  },
+  {
+   "t": 56.585,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.92
+  },
+  {
+   "t": 56.67,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.99
+  },
+  {
+   "t": 56.755,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.06
+  },
+  {
+   "t": 56.84,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.13
+  },
+  {
+   "t": 56.925,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.2
+  },
+  {
+   "t": 57.01,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.85
+  },
+  {
+   "t": 57.095,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.92
+  },
+  {
+   "t": 57.18,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.99
+  },
+  {
+   "t": 57.265,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.06
+  },
+  {
+   "t": 57.35,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.13
+  },
+  {
+   "t": 57.435,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.2
+  },
+  {
+   "t": 57.52,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.85
+  },
+  {
+   "t": 57.605,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.92
+  },
+  {
+   "t": 57.69,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.99
+  },
+  {
+   "t": 57.775,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.06
+  },
+  {
+   "t": 57.86,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.13
+  },
+  {
+   "t": 57.945,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.2
+  },
+  {
+   "t": 58.05,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.7,
+   "pitch": 0.8
+  }
+ ]
 }
