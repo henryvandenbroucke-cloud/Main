@@ -6,7 +6,7 @@ words = json.load(open(sys.argv[1])); words = words["words"] if isinstance(words
 words = [{"w": x.get("w", x.get("word")), "s": x.get("s", x.get("start")), "e": x.get("e", x.get("end"))} for x in words]; out = sys.argv[2]; Y = int(sys.argv[3]) if len(sys.argv) > 3 else 1180
 MAXW, MAXC = 3, 15
 def clean(w):
-    w = w.replace("...", "").replace("…", "")
+    w = w.replace("...", "").replace("…", "").replace("\"", "")
     w = re.sub(r"[.,;:]+$", "", w)
     return w.upper()
 groups, cur = [], []

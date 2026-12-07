@@ -45,17 +45,17 @@ registerShot('s17', { draw(g, t, info) {
   g.fillStyle = alpha('#ffe9b8', 0.9); g.fillRect(gx - 40, wy + 4, 80, 32);
   FX.dust(g, t, { seed: 6, count: 28, color: '#ffe8b8', area: [gx, gy, 500, 1300], size: 2.4, speed: 10, a: 0.55 * (1 - dark * 0.4) });
   // table + candle
-  g.fillStyle = '#5a3a26'; rr(g, 120, 1440, 300, 30, 8); g.fill(); g.strokeStyle = INK; g.lineWidth = 5; g.stroke(); g.fillRect(150, 1470, 22, 210); g.fillRect(368, 1470, 22, 210);
-  candle(g, 270, 1440, 90, 1, t, 2);
+  g.fillStyle = '#5a3a26'; rr(g, 120, 1250, 300, 30, 8); g.fill(); g.strokeStyle = INK; g.lineWidth = 5; g.stroke(); g.fillRect(150, 1280, 22, 220); g.fillRect(368, 1280, 22, 220);
+  candle(g, 270, 1250, 90, 1, t, 2);
   // Sam on a chair, gloomy, fanning himself as the air gets stuffy
   const stuffy = prog(t, 2.1, 2.6);
-  g.fillStyle = '#4a3020'; rr(g, 600, 1100, 220, 320, 16); g.fill(); g.strokeStyle = INK; g.lineWidth = 6; g.stroke();
+  g.fillStyle = '#4a3020'; rr(g, 600, 910, 220, 320, 16); g.fill(); g.strokeStyle = INK; g.lineWidth = 6; g.stroke();
   const fan = stuffy > 0 ? Math.sin(t * 16) : 0;
-  drawBean(g, { x: 710, y: 1690, s: 2.3, char: SAM, front: true, pose: stuffy > 0 ? { ...BP.sitFront, eF: [44, -150], hF: [40 + fan * 14, -196], eB: [-22, -110], hB: [-16, -86] } : BP.sitFront, expr: 'worried', look: [-0.5, -0.4], blink: blinkAt(t, 2.0), t,
+  drawBean(g, { x: 710, y: 1500, s: 2.3, char: SAM, front: true, pose: stuffy > 0 ? { ...BP.sitFront, eF: [44, -150], hF: [40 + fan * 14, -196], eB: [-22, -110], hB: [-16, -86] } : BP.sitFront, expr: 'worried', look: [-0.5, -0.4], blink: blinkAt(t, 2.0), t,
     prop: stuffy > 0 ? (g, hF) => { g.save(); g.translate(hF[0], hF[1]); g.rotate(-0.5 + fan * 0.3); g.fillStyle = '#f3e2bc'; rr(g, -8, -60, 46, 64, 6); g.fill(); g.strokeStyle = INK; g.lineWidth = 3; g.stroke(); g.restore(); } : null });
   // stale air: slow grey-green wavy lines rising
   if (stuffy > 0) { g.save(); g.strokeStyle = alpha('#b8c8a0', 0.4 * stuffy); g.lineWidth = 8; g.lineCap = 'round';
-    for (let i = 0; i < 5; i++) { const x0 = 520 + i * 110, y0 = 1100 - ((t * 80 + i * 90) % 400); g.beginPath(); for (let k = 0; k <= 12; k++) { const yy = y0 - k * 18, xx = x0 + Math.sin(k * 0.8 + t * 3 + i) * 16; k ? g.lineTo(xx, yy) : g.moveTo(xx, yy); } g.stroke(); } g.restore(); }
+    for (let i = 0; i < 5; i++) { const x0 = 520 + i * 110, y0 = 880 - ((t * 80 + i * 90) % 400); g.beginPath(); for (let k = 0; k <= 12; k++) { const yy = y0 - k * 18, xx = x0 + Math.sin(k * 0.8 + t * 3 + i) * 16; k ? g.lineTo(xx, yy) : g.moveTo(xx, yy); } g.stroke(); } g.restore(); }
   g.restore();
   // darkness grade + vignette
   g.fillStyle = alpha('#0a0c14', lerp(0.18, 0.42, dark)); g.fillRect(0, 0, E.W, E.H);

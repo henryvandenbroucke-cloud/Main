@@ -37,7 +37,7 @@ registerShot('s10', { draw(g, t, info) {
   const ws = ROW.map(h => h.c * 1.75 * ppm + 0.6 * ppm), tot = ws.reduce((a, b) => a + b, 0) + gap * (ROW.length - 1);
   let x = (E.W - tot) / 2; const zoom = 1 + 0.06 * ease.inOut(prog(t, 0, info.dur));
   g.save(); g.translate(E.W / 2, base); g.scale(zoom, zoom); g.translate(-E.W / 2, -base);
-  ROW.forEach((h, i) => { const H = h.f * 2.9 * ppm + 0.8 * ppm, w = ws[i], k = popK(t, 0.05 + i * 0.09, 0.3), hx = x + w / 2;
+  ROW.forEach((h, i) => { const H = h.f * 2.9 * ppm + 0.8 * ppm, w = ws[i], k = popK(t, i * 0.07, 0.28), hx = x + w / 2;
     const s = h.star ? 1 + 0.28 * hi : 1;
     if (k > 0) { g.save(); g.translate(hx, base); g.scale(k * s, k * s); g.translate(-hx, -base);
       if (h.star && hi > 0) glow(g, hx, base - H / 2, H * 0.9, '#ffe27a', 0.6 * clamp(hi));

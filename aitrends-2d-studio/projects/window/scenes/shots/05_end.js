@@ -61,7 +61,7 @@ function rumour(g, t, o) {
   // gossiping townsfolk with whisper bubbles
   const folk = [[200, TOWNS[0]], [540, TOWNS[2]], [880, TOWNS[3]]];
   folk.forEach(([x, ch], i) => { const up = ease.outBack(prog(t, o.t0 + i * 0.08, o.t0 + i * 0.08 + 0.35)); if (up <= 0) return;
-    bigBean(g, x, lerp(E.H + 300, 1560, up), 150, { char: ch, expr: o.expr(i), look: [i === 0 ? 0.6 : i === 2 ? -0.6 : 0, -0.1], t: t + i, blink: blinkAt(t + i * 0.7, 1.3) });
+    bigBean(g, x, lerp(E.H + 300, 1665, up), 150, { char: ch, expr: o.expr(i), look: [i === 0 ? 0.6 : i === 2 ? -0.6 : 0, -0.1], t: t + i, blink: blinkAt(t + i * 0.7, 1.3) });
     const bk = o.bubble(i); if (bk > 0) popAt(g, x + (i === 2 ? -60 : 60), 1180, bk, (g) => { const bx = x + (i === 2 ? -60 : 60); card(g, bx - 95, 1130, 190, 95, { r: 47, fill: '#ffffff' }); outlinedText(g, o.word(i), bx, 1178, { size: 44, color: INK, sw: 0.01, shadow: false, stroke: '#fff' }); });
   });
 }
@@ -83,7 +83,7 @@ registerShot('s28', { draw(g, t, info) {
   sunburst(g, t, '#ff9a3a', '#ffb050', E.W / 2, E.H * 0.42, 18);
   focusLines(g, E.W / 2, E.H * 0.45, 0.5 * (1 - prog(t, 0.2, 0.7)), 5, 600);
   const R = lerp(250, 340, ease.outBack(prog(t, 0, 0.25)));
-  bigBean(g, E.W / 2, 1120, R, { char: SAM, expr: 'smirk', look: [0, 0], blink: false, t, pose: { ...BP.stand, eF: [36, -130], hF: [60, -150], eB: [-30, -110], hB: [-10, -96] } });
+  bigBean(g, E.W / 2, 960, R, { char: SAM, expr: 'smirk', look: [0, 0], blink: false, t, pose: { ...BP.stand, eF: [36, -130], hF: [60, -150], eB: [-30, -110], hB: [-10, -96] } });
 } });
 
 // ---------------------------------------------------------------- s29 "Would you brick up a window to save money?" — light vs money on a balance
