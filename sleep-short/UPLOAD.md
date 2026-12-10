@@ -2,7 +2,7 @@
 
 **Files**
 - Video: `sleep-short/final/why_japanese_workers_sleep_in_meetings.mp4` (64 s, 1080×1920, 30 fps, -14 LUFS)
-- Thumbnail: `sleep-short/thumbnail.jpg` (2160×3840, made from the medal frame at 0:04.3)
+- Thumbnail: `sleep-short/thumbnail.jpg` (2160×3840, 0.6 MB): a close-up of Tanaka asleep with the HARD WORKER medal, Sam shocked beside him
 - Captions (optional): `sleep-short/subs/sleep.srt`
 
 ---
@@ -47,6 +47,8 @@ inemuri, sleeping at work, japan, japanese work culture, sleeping in meetings, j
 **Upload `thumbnail.jpg`** (2160×3840, 9:16). Same steps as before: studio.youtube.com → **Content** → **Shorts** tab → click the Short → **Thumbnail** → **Upload file** → **Save**. Your account must be verified to upload custom thumbnails.
 
 **If you can only pick a frame (phone app):** pick **0:04.3**. Tanaka is asleep with the gold HARD WORKER medal on his chest.
+
+The thumbnail is rebuilt with `node sleep-short/post/thumb.mjs <still.png> <out.png>` from the frame drawn in `scenes/shots/09_thumb.js` (add a `thumb` shot from 63.713 to 64.5 to shots.json, render `--stills 64 --scale 2`, then remove it).
 
 Source: [Add custom thumbnails, YouTube Help](https://support.google.com/youtube/answer/72431?hl=en)
 
