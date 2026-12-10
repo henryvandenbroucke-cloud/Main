@@ -1,0 +1,66 @@
+{
+  "colorGroups": [
+    {
+      "query": "tag:#video",
+      "color": {
+        "a": 1,
+        "rgb": 16742954
+      }
+    },
+    {
+      "query": "tag:#chat",
+      "color": {
+        "a": 1,
+        "rgb": 4029408
+      }
+    },
+    {
+      "query": "tag:#rules OR tag:#workflow",
+      "color": {
+        "a": 1,
+        "rgb": 15217722
+      }
+    },
+    {
+      "query": "tag:#topic",
+      "color": {
+        "a": 1,
+        "rgb": 3842922
+      }
+    },
+    {
+      "query": "tag:#recipe",
+      "color": {
+        "a": 1,
+        "rgb": 16765503
+      }
+    },
+    {
+      "query": "tag:#character",
+      "color": {
+        "a": 1,
+        "rgb": 11561686
+      }
+    },
+    {
+      "query": "tag:#tool",
+      "color": {
+        "a": 1,
+        "rgb": 9081766
+      }
+    },
+    {
+      "query": "tag:#channel OR tag:#index",
+      "color": {
+        "a": 1,
+        "rgb": 16777215
+      }
+    }
+  ],
+  "showTags": false,
+  "showAttachments": false,
+  "lineSizeMultiplier": 1,
+  "nodeSizeMultiplier": 1.1,
+  "repelStrength": 12,
+  "linkDistance": 220
+}
