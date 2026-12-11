@@ -1,0 +1,845 @@
+{
+ "source": "whisper:small.en+script",
+ "words": [
+  {
+   "word": "Try",
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "word": "finding",
+   "start": 0.26,
+   "end": 0.56
+  },
+  {
+   "word": "a",
+   "start": 0.56,
+   "end": 0.78
+  },
+  {
+   "word": "trash",
+   "start": 0.78,
+   "end": 1.08
+  },
+  {
+   "word": "can",
+   "start": 1.08,
+   "end": 1.36
+  },
+  {
+   "word": "in",
+   "start": 1.36,
+   "end": 1.56
+  },
+  {
+   "word": "Tokyo.",
+   "start": 1.56,
+   "end": 1.96
+  },
+  {
+   "word": "Good",
+   "start": 2.52,
+   "end": 2.72
+  },
+  {
+   "word": "luck.",
+   "start": 2.72,
+   "end": 3.0
+  },
+  {
+   "word": "Japan",
+   "start": 3.78,
+   "end": 3.8
+  },
+  {
+   "word": "is",
+   "start": 3.8,
+   "end": 4.0
+  },
+  {
+   "word": "one",
+   "start": 4.0,
+   "end": 4.14
+  },
+  {
+   "word": "of",
+   "start": 4.14,
+   "end": 4.26
+  },
+  {
+   "word": "the",
+   "start": 4.26,
+   "end": 4.38
+  },
+  {
+   "word": "cleanest",
+   "start": 4.38,
+   "end": 4.86
+  },
+  {
+   "word": "countries",
+   "start": 4.86,
+   "end": 5.2
+  },
+  {
+   "word": "on",
+   "start": 5.2,
+   "end": 5.52
+  },
+  {
+   "word": "Earth,",
+   "start": 5.52,
+   "end": 5.82
+  },
+  {
+   "word": "and",
+   "start": 6.1,
+   "end": 6.2
+  },
+  {
+   "word": "it",
+   "start": 6.2,
+   "end": 6.3
+  },
+  {
+   "word": "has",
+   "start": 6.3,
+   "end": 6.5
+  },
+  {
+   "word": "almost",
+   "start": 6.5,
+   "end": 6.84
+  },
+  {
+   "word": "no",
+   "start": 6.84,
+   "end": 7.32
+  },
+  {
+   "word": "public",
+   "start": 7.32,
+   "end": 7.74
+  },
+  {
+   "word": "bins.",
+   "start": 7.74,
+   "end": 7.98
+  },
+  {
+   "word": "In",
+   "start": 8.54,
+   "end": 8.66
+  },
+  {
+   "word": "a",
+   "start": 8.66,
+   "end": 8.76
+  },
+  {
+   "word": "government",
+   "start": 8.76,
+   "end": 9.0
+  },
+  {
+   "word": "survey,",
+   "start": 9.0,
+   "end": 9.54
+  },
+  {
+   "word": "tourists",
+   "start": 9.86,
+   "end": 10.1
+  },
+  {
+   "word": "named",
+   "start": 10.1,
+   "end": 10.42
+  },
+  {
+   "word": "it",
+   "start": 10.42,
+   "end": 10.6
+  },
+  {
+   "word": "their",
+   "start": 10.6,
+   "end": 10.74
+  },
+  {
+   "word": "number",
+   "start": 10.74,
+   "end": 11.06
+  },
+  {
+   "word": "one",
+   "start": 11.06,
+   "end": 11.38
+  },
+  {
+   "word": "problem.",
+   "start": 11.38,
+   "end": 11.82
+  },
+  {
+   "word": "So",
+   "start": 12.2,
+   "end": 12.5
+  },
+  {
+   "word": "where",
+   "start": 12.5,
+   "end": 12.76
+  },
+  {
+   "word": "did",
+   "start": 12.76,
+   "end": 12.88
+  },
+  {
+   "word": "they",
+   "start": 12.88,
+   "end": 13.02
+  },
+  {
+   "word": "all",
+   "start": 13.02,
+   "end": 13.18
+  },
+  {
+   "word": "go?",
+   "start": 13.18,
+   "end": 13.44
+  },
+  {
+   "word": "It",
+   "start": 13.92,
+   "end": 14.1
+  },
+  {
+   "word": "started",
+   "start": 14.1,
+   "end": 14.42
+  },
+  {
+   "word": "in",
+   "start": 14.42,
+   "end": 14.76
+  },
+  {
+   "word": "1995.",
+   "start": 14.76,
+   "end": 15.54
+  },
+  {
+   "word": "A",
+   "start": 16.3,
+   "end": 16.4
+  },
+  {
+   "word": "doomsday",
+   "start": 16.4,
+   "end": 16.8
+  },
+  {
+   "word": "cult",
+   "start": 16.8,
+   "end": 17.1
+  },
+  {
+   "word": "released",
+   "start": 17.1,
+   "end": 17.48
+  },
+  {
+   "word": "poison",
+   "start": 17.48,
+   "end": 17.92
+  },
+  {
+   "word": "gas",
+   "start": 17.92,
+   "end": 18.28
+  },
+  {
+   "word": "on",
+   "start": 18.28,
+   "end": 18.54
+  },
+  {
+   "word": "the",
+   "start": 18.54,
+   "end": 18.64
+  },
+  {
+   "word": "Tokyo",
+   "start": 18.64,
+   "end": 18.98
+  },
+  {
+   "word": "subway.",
+   "start": 18.98,
+   "end": 19.4
+  },
+  {
+   "word": "Thirteen",
+   "start": 19.4,
+   "end": 20.32
+  },
+  {
+   "word": "people",
+   "start": 20.32,
+   "end": 20.7
+  },
+  {
+   "word": "died.",
+   "start": 20.7,
+   "end": 21.12
+  },
+  {
+   "word": "Thousands",
+   "start": 21.6,
+   "end": 21.82
+  },
+  {
+   "word": "were",
+   "start": 21.82,
+   "end": 22.2
+  },
+  {
+   "word": "hurt.",
+   "start": 22.2,
+   "end": 22.48
+  },
+  {
+   "word": "After",
+   "start": 22.98,
+   "end": 23.2
+  },
+  {
+   "word": "the",
+   "start": 23.2,
+   "end": 23.36
+  },
+  {
+   "word": "attack,",
+   "start": 23.36,
+   "end": 23.74
+  },
+  {
+   "word": "stations",
+   "start": 24.12,
+   "end": 24.28
+  },
+  {
+   "word": "sealed",
+   "start": 24.28,
+   "end": 24.74
+  },
+  {
+   "word": "their",
+   "start": 24.74,
+   "end": 24.94
+  },
+  {
+   "word": "bins",
+   "start": 24.94,
+   "end": 25.18
+  },
+  {
+   "word": "and",
+   "start": 25.18,
+   "end": 25.46
+  },
+  {
+   "word": "took",
+   "start": 25.46,
+   "end": 25.62
+  },
+  {
+   "word": "them",
+   "start": 25.62,
+   "end": 25.78
+  },
+  {
+   "word": "away.",
+   "start": 25.78,
+   "end": 26.1
+  },
+  {
+   "word": "Anything",
+   "start": 26.54,
+   "end": 26.76
+  },
+  {
+   "word": "closed",
+   "start": 26.76,
+   "end": 27.22
+  },
+  {
+   "word": "could",
+   "start": 27.22,
+   "end": 27.5
+  },
+  {
+   "word": "hide",
+   "start": 27.5,
+   "end": 27.76
+  },
+  {
+   "word": "something",
+   "start": 27.76,
+   "end": 28.08
+  },
+  {
+   "word": "dangerous.",
+   "start": 28.08,
+   "end": 28.68
+  },
+  {
+   "word": "Years",
+   "start": 29.2,
+   "end": 29.44
+  },
+  {
+   "word": "later,",
+   "start": 29.44,
+   "end": 29.88
+  },
+  {
+   "word": "the",
+   "start": 30.14,
+   "end": 30.18
+  },
+  {
+   "word": "bins",
+   "start": 30.18,
+   "end": 30.32
+  },
+  {
+   "word": "came",
+   "start": 30.32,
+   "end": 30.58
+  },
+  {
+   "word": "back.",
+   "start": 30.58,
+   "end": 30.94
+  },
+  {
+   "word": "See-through.",
+   "start": 30.94,
+   "end": 32.2
+  },
+  {
+   "word": "Then",
+   "start": 32.2,
+   "end": 32.38
+  },
+  {
+   "word": "the",
+   "start": 32.38,
+   "end": 32.54
+  },
+  {
+   "word": "pandemic",
+   "start": 32.54,
+   "end": 33.0
+  },
+  {
+   "word": "hit,",
+   "start": 33.0,
+   "end": 33.26
+  },
+  {
+   "word": "and",
+   "start": 33.52,
+   "end": 33.64
+  },
+  {
+   "word": "lots",
+   "start": 33.64,
+   "end": 33.82
+  },
+  {
+   "word": "of",
+   "start": 33.82,
+   "end": 34.04
+  },
+  {
+   "word": "stations",
+   "start": 34.04,
+   "end": 34.3
+  },
+  {
+   "word": "removed",
+   "start": 34.3,
+   "end": 34.74
+  },
+  {
+   "word": "them",
+   "start": 34.74,
+   "end": 34.94
+  },
+  {
+   "word": "again.",
+   "start": 34.94,
+   "end": 35.2
+  },
+  {
+   "word": "So",
+   "start": 35.68,
+   "end": 35.92
+  },
+  {
+   "word": "what",
+   "start": 35.92,
+   "end": 36.18
+  },
+  {
+   "word": "do",
+   "start": 36.18,
+   "end": 36.28
+  },
+  {
+   "word": "people",
+   "start": 36.28,
+   "end": 36.46
+  },
+  {
+   "word": "do",
+   "start": 36.46,
+   "end": 36.72
+  },
+  {
+   "word": "with",
+   "start": 36.72,
+   "end": 36.84
+  },
+  {
+   "word": "their",
+   "start": 36.84,
+   "end": 36.98
+  },
+  {
+   "word": "trash?",
+   "start": 36.98,
+   "end": 37.32
+  },
+  {
+   "word": "They",
+   "start": 37.84,
+   "end": 37.94
+  },
+  {
+   "word": "carry",
+   "start": 37.94,
+   "end": 38.16
+  },
+  {
+   "word": "it",
+   "start": 38.16,
+   "end": 38.32
+  },
+  {
+   "word": "home.",
+   "start": 38.32,
+   "end": 38.52
+  },
+  {
+   "word": "Kids",
+   "start": 39.08,
+   "end": 39.26
+  },
+  {
+   "word": "clean",
+   "start": 39.26,
+   "end": 39.54
+  },
+  {
+   "word": "their",
+   "start": 39.54,
+   "end": 39.74
+  },
+  {
+   "word": "own",
+   "start": 39.74,
+   "end": 39.98
+  },
+  {
+   "word": "classrooms",
+   "start": 39.98,
+   "end": 40.52
+  },
+  {
+   "word": "at",
+   "start": 40.52,
+   "end": 40.78
+  },
+  {
+   "word": "school.",
+   "start": 40.78,
+   "end": 41.12
+  },
+  {
+   "word": "And",
+   "start": 41.4,
+   "end": 41.58
+  },
+  {
+   "word": "Japanese",
+   "start": 41.58,
+   "end": 41.94
+  },
+  {
+   "word": "fans",
+   "start": 41.94,
+   "end": 42.28
+  },
+  {
+   "word": "stay",
+   "start": 42.28,
+   "end": 42.56
+  },
+  {
+   "word": "after",
+   "start": 42.56,
+   "end": 42.8
+  },
+  {
+   "word": "World",
+   "start": 42.8,
+   "end": 43.08
+  },
+  {
+   "word": "Cup",
+   "start": 43.08,
+   "end": 43.28
+  },
+  {
+   "word": "games",
+   "start": 43.28,
+   "end": 43.54
+  },
+  {
+   "word": "to",
+   "start": 43.54,
+   "end": 43.78
+  },
+  {
+   "word": "clean",
+   "start": 43.78,
+   "end": 44.0
+  },
+  {
+   "word": "the",
+   "start": 44.0,
+   "end": 44.16
+  },
+  {
+   "word": "whole",
+   "start": 44.16,
+   "end": 44.46
+  },
+  {
+   "word": "stadium.",
+   "start": 44.46,
+   "end": 44.98
+  },
+  {
+   "word": "Stuck",
+   "start": 45.5,
+   "end": 45.68
+  },
+  {
+   "word": "with",
+   "start": 45.68,
+   "end": 45.82
+  },
+  {
+   "word": "an",
+   "start": 45.82,
+   "end": 45.92
+  },
+  {
+   "word": "empty",
+   "start": 45.92,
+   "end": 46.14
+  },
+  {
+   "word": "bottle?",
+   "start": 46.14,
+   "end": 46.4
+  },
+  {
+   "word": "Check",
+   "start": 46.82,
+   "end": 46.96
+  },
+  {
+   "word": "next",
+   "start": 46.96,
+   "end": 47.16
+  },
+  {
+   "word": "to",
+   "start": 47.16,
+   "end": 47.34
+  },
+  {
+   "word": "a",
+   "start": 47.34,
+   "end": 47.44
+  },
+  {
+   "word": "vending",
+   "start": 47.44,
+   "end": 47.6
+  },
+  {
+   "word": "machine.",
+   "start": 47.6,
+   "end": 48.0
+  },
+  {
+   "word": "So",
+   "start": 48.48,
+   "end": 48.62
+  },
+  {
+   "word": "be",
+   "start": 48.62,
+   "end": 48.8
+  },
+  {
+   "word": "honest.",
+   "start": 48.8,
+   "end": 49.08
+  },
+  {
+   "word": "Could",
+   "start": 49.46,
+   "end": 49.56
+  },
+  {
+   "word": "you",
+   "start": 49.56,
+   "end": 49.78
+  },
+  {
+   "word": "carry",
+   "start": 49.78,
+   "end": 50.1
+  },
+  {
+   "word": "your",
+   "start": 50.1,
+   "end": 50.26
+  },
+  {
+   "word": "trash",
+   "start": 50.26,
+   "end": 50.52
+  },
+  {
+   "word": "around",
+   "start": 50.52,
+   "end": 50.8
+  },
+  {
+   "word": "all",
+   "start": 50.8,
+   "end": 51.02
+  },
+  {
+   "word": "day?",
+   "start": 51.02,
+   "end": 51.24
+  },
+  {
+   "word": "Comment",
+   "start": 51.62,
+   "end": 51.86
+  },
+  {
+   "word": "yes",
+   "start": 51.86,
+   "end": 52.12
+  },
+  {
+   "word": "or",
+   "start": 52.12,
+   "end": 52.44
+  },
+  {
+   "word": "no.",
+   "start": 52.44,
+   "end": 52.68
+  },
+  {
+   "word": "And",
+   "start": 53.02,
+   "end": 53.12
+  },
+  {
+   "word": "if",
+   "start": 53.12,
+   "end": 53.24
+  },
+  {
+   "word": "you",
+   "start": 53.24,
+   "end": 53.36
+  },
+  {
+   "word": "ever",
+   "start": 53.36,
+   "end": 53.56
+  },
+  {
+   "word": "find",
+   "start": 53.56,
+   "end": 53.8
+  },
+  {
+   "word": "a",
+   "start": 53.8,
+   "end": 53.94
+  },
+  {
+   "word": "trash",
+   "start": 53.94,
+   "end": 54.22
+  },
+  {
+   "word": "can",
+   "start": 54.22,
+   "end": 54.46
+  },
+  {
+   "word": "in",
+   "start": 54.46,
+   "end": 54.64
+  },
+  {
+   "word": "Tokyo...",
+   "start": 54.64,
+   "end": 54.98
+  },
+  {
+   "word": "tell",
+   "start": 55.46,
+   "end": 55.66
+  },
+  {
+   "word": "me",
+   "start": 55.66,
+   "end": 55.8
+  },
+  {
+   "word": "where.",
+   "start": 55.8,
+   "end": 56.04
+  }
+ ]
+}

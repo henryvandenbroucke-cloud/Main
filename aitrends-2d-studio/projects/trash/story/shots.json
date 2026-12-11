@@ -1,0 +1,1226 @@
+{
+ "title": "Why Japan Has No Trash Cans",
+ "duration": 56.268,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.38,
+   "line": "Try finding a trash can in Tokyo.",
+   "scene": "HOOK: camera rockets down a neon Tokyo street at dusk and slams onto Sam holding an empty bottle; boom + shake; he looks left/right, question marks",
+   "set": "street",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s02",
+   "start": 2.38,
+   "end": 3.62,
+   "line": "Good luck.",
+   "scene": "Wide street, Sam tiny in the middle, a tumbleweed rolls past; slow crane up",
+   "set": "street",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s03",
+   "start": 3.62,
+   "end": 5.95,
+   "line": "Japan is one of the cleanest countries on Earth,",
+   "scene": "Toon globe spins to Japan, zoom in, sparkles + CLEAN badge",
+   "set": "ui",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s04",
+   "start": 5.95,
+   "end": 8.4,
+   "line": "and it has almost no public bins.",
+   "scene": "Spotless sidewalk tracking shot; dotted bin outlines pop with red X",
+   "set": "street",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s05",
+   "start": 8.4,
+   "end": 10.6,
+   "line": "In a government survey, tourists",
+   "scene": "Three tourists holding trash, sweating, looking around; SURVEY clipboard pops",
+   "set": "street",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s06",
+   "start": 10.6,
+   "end": 12.05,
+   "line": "named it their number one problem.",
+   "scene": "Podium on a sunburst: #1 trash bin, #2 talking to staff, #3 crowds",
+   "set": "ui",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s07",
+   "start": 12.05,
+   "end": 13.78,
+   "line": "So where did they all go?",
+   "scene": "Sam holds a magnifying glass to the camera, giant eye; question marks",
+   "set": "street",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s08",
+   "start": 13.78,
+   "end": 16.15,
+   "line": "It started in 1995.",
+   "scene": "Tone shift: calendar pages fly back to MARCH 1995, colour drains to muted blue",
+   "set": "station",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s09",
+   "start": 16.15,
+   "end": 19.28,
+   "line": "A doomsday cult released poison gas on the Tokyo subway.",
+   "scene": "Muted subway platform, train standing, faint haze along the floor, hazard sign; slow push",
+   "set": "station",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s10",
+   "start": 19.28,
+   "end": 21.45,
+   "line": "Thirteen people died.",
+   "scene": "Respectful memorial card: white chrysanthemum, 13 candles light one by one",
+   "set": "ui",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s11",
+   "start": 21.45,
+   "end": 22.85,
+   "line": "Thousands were hurt.",
+   "scene": "Grid of small person icons fills the frame: 5,800+ hurt",
+   "set": "ui",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s12",
+   "start": 22.85,
+   "end": 25.35,
+   "line": "After the attack, stations sealed their bins",
+   "scene": "Station bin gets taped shut with CLOSED tape",
+   "set": "station",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s13",
+   "start": 25.35,
+   "end": 26.4,
+   "line": "and took them away.",
+   "scene": "Two station workers carry the bin out of frame",
+   "set": "station",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s14",
+   "start": 26.4,
+   "end": 29.05,
+   "line": "Anything closed could hide something dangerous.",
+   "scene": "X-ray scan of a closed bin: scan line reveals a ?, warning icon",
+   "set": "ui",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s15",
+   "start": 29.05,
+   "end": 30.82,
+   "line": "Years later, the bins came back.",
+   "scene": "Calendar flips 1997...2005; colour returns; bins pop back onto the platform",
+   "set": "station",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s16",
+   "start": 30.82,
+   "end": 32.08,
+   "line": "See-through.",
+   "scene": "Clear bin with clear bag, a station worker peeks through; punch-in",
+   "set": "station",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s17",
+   "start": 32.08,
+   "end": 33.42,
+   "line": "Then the pandemic hit,",
+   "scene": "Everyone on the platform pops masks on, virus blobs float",
+   "set": "station",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s18",
+   "start": 33.42,
+   "end": 35.55,
+   "line": "and lots of stations removed them again.",
+   "scene": "Row of bins along the platform poofs away one by one; Sam facepalms",
+   "set": "station",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s19",
+   "start": 35.55,
+   "end": 37.72,
+   "line": "So what do people do with their trash?",
+   "scene": "Back on the street: Sam holds the bottle up, puzzled, question mark",
+   "set": "street",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s20",
+   "start": 37.72,
+   "end": 38.95,
+   "line": "They carry it home.",
+   "scene": "A local folds his wrapper into a small bag, tucks it in his backpack and walks off happy",
+   "set": "street",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s21",
+   "start": 38.95,
+   "end": 41.28,
+   "line": "Kids clean their own classrooms at school.",
+   "scene": "Sunny classroom: kids race across the floor wiping it with rags, one sweeps; sparkles",
+   "set": "classroom",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s22",
+   "start": 41.28,
+   "end": 43.62,
+   "line": "And Japanese fans stay after World Cup games",
+   "scene": "Night stadium, blue-shirt fans cheering in the stands, confetti; pan",
+   "set": "stadium",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s23",
+   "start": 43.62,
+   "end": 45.38,
+   "line": "to clean the whole stadium.",
+   "scene": "Fans with blue trash bags pick up cups, the stands sparkle clean",
+   "set": "stadium",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s24",
+   "start": 45.38,
+   "end": 46.7,
+   "line": "Stuck with an empty bottle?",
+   "scene": "Sam close-up, sad, holding the bottle; sweat drop",
+   "set": "street",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s25",
+   "start": 46.7,
+   "end": 48.36,
+   "line": "Check next to a vending machine.",
+   "scene": "Glowing vending machine with recycling boxes; Sam drops the bottle in: clunk, sparkles",
+   "set": "street",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s26",
+   "start": 48.36,
+   "end": 49.34,
+   "line": "So be honest.",
+   "scene": "Sam close-up, eyebrow up, points at the viewer",
+   "set": "street",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s27",
+   "start": 49.34,
+   "end": 51.5,
+   "line": "Could you carry your trash around all day?",
+   "scene": "Sam carries a growing tower of trash while the sky goes from morning to night",
+   "set": "street",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s28",
+   "start": 51.5,
+   "end": 52.9,
+   "line": "Comment yes or no.",
+   "scene": "Comment card with YES / NO buttons and a tapping finger",
+   "set": "ui",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s29",
+   "start": 52.9,
+   "end": 55.34,
+   "line": "And if you ever find a trash can in Tokyo...",
+   "scene": "Toon map of Tokyo, question-mark pins pop up everywhere",
+   "set": "ui",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s30",
+   "start": 55.34,
+   "end": 56.268,
+   "line": "tell me where.",
+   "scene": "Sam shrugs on the street, camera pulls back to the opening frame (loop)",
+   "set": "street",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 13.2,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 13.2,
+   "end": 28.6,
+   "mood": "sad",
+   "intensity": 0.15
+  },
+  {
+   "start": 28.6,
+   "end": 56.268,
+   "mood": "playful",
+   "intensity": 0.45
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "whoosh",
+   "gain": -24,
+   "dur": 0.6,
+   "pitch": 0.8
+  },
+  {
+   "t": 0.55,
+   "name": "impact",
+   "gain": 5
+  },
+  {
+   "t": 0.56,
+   "name": "hit",
+   "gain": -3
+  },
+  {
+   "t": 0.9,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 1.4,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 1.2
+  },
+  {
+   "t": 2.36,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 2.4,
+   "name": "wind",
+   "gain": -24,
+   "dur": 1.25
+  },
+  {
+   "t": 3.6,
+   "name": "whoosh",
+   "gain": -26
+  },
+  {
+   "t": 3.78,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 4.38,
+   "name": "pop",
+   "gain": -10,
+   "pitch": 1.1
+  },
+  {
+   "t": 4.5,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.5,
+   "pitch": 1.2
+  },
+  {
+   "t": 5.93,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 6.84,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 0.8
+  },
+  {
+   "t": 6.95,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 0.86
+  },
+  {
+   "t": 7.06,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 0.92
+  },
+  {
+   "t": 7.17,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 0.98
+  },
+  {
+   "t": 7.28,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.04
+  },
+  {
+   "t": 7.39,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.1
+  },
+  {
+   "t": 7.5,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.16
+  },
+  {
+   "t": 7.61,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.22
+  },
+  {
+   "t": 7.74,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 7.76,
+   "name": "hit",
+   "gain": -14
+  },
+  {
+   "t": 8.38,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 8.76,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 9.3,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.0
+  },
+  {
+   "t": 9.42,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.1
+  },
+  {
+   "t": 9.54,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.2
+  },
+  {
+   "t": 9.9,
+   "name": "pop",
+   "gain": -10,
+   "pitch": 1.4
+  },
+  {
+   "t": 10.58,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 10.6,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 0.9
+  },
+  {
+   "t": 10.72,
+   "name": "pop",
+   "gain": -13
+  },
+  {
+   "t": 10.84,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.1
+  },
+  {
+   "t": 10.86,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.25,
+   "pitch": 1.4
+  },
+  {
+   "t": 11.06,
+   "name": "hit",
+   "gain": -4
+  },
+  {
+   "t": 11.06,
+   "name": "impact",
+   "gain": -10
+  },
+  {
+   "t": 11.1,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 12.03,
+   "name": "whoosh",
+   "gain": -26
+  },
+  {
+   "t": 12.35,
+   "name": "pop",
+   "gain": -13
+  },
+  {
+   "t": 12.9,
+   "name": "pop",
+   "gain": -13,
+   "pitch": 1.2
+  },
+  {
+   "t": 13.76,
+   "name": "swish",
+   "gain": -30,
+   "pitch": 0.7
+  },
+  {
+   "t": 13.83,
+   "name": "counter",
+   "gain": -20,
+   "dur": 0.9,
+   "pitch": 0.5
+  },
+  {
+   "t": 14.73,
+   "name": "hit",
+   "gain": -14,
+   "pitch": 0.6
+  },
+  {
+   "t": 16.13,
+   "name": "whoosh",
+   "gain": -30,
+   "pitch": 0.7
+  },
+  {
+   "t": 17.45,
+   "name": "hit",
+   "gain": -18,
+   "pitch": 0.6
+  },
+  {
+   "t": 18.6,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.8
+  },
+  {
+   "t": 22.83,
+   "name": "swish",
+   "gain": -30,
+   "pitch": 0.8
+  },
+  {
+   "t": 24.23,
+   "name": "swish",
+   "gain": -24,
+   "dur": 0.35,
+   "pitch": 1.6
+  },
+  {
+   "t": 24.6,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 0.8
+  },
+  {
+   "t": 25.43,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 1.0,
+   "pitch": 0.7
+  },
+  {
+   "t": 26.38,
+   "name": "swish",
+   "gain": -30,
+   "pitch": 0.8
+  },
+  {
+   "t": 26.45,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 0.9
+  },
+  {
+   "t": 28.08,
+   "name": "hit",
+   "gain": -11,
+   "pitch": 0.7
+  },
+  {
+   "t": 29.03,
+   "name": "swish",
+   "gain": -26
+  },
+  {
+   "t": 29.05,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 29.15,
+   "name": "counter",
+   "gain": -19,
+   "dur": 0.7,
+   "pitch": 0.5
+  },
+  {
+   "t": 30.2,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 0.9
+  },
+  {
+   "t": 30.26,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 0.96
+  },
+  {
+   "t": 30.32,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 1.02
+  },
+  {
+   "t": 30.38,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 1.08
+  },
+  {
+   "t": 30.44,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 1.14
+  },
+  {
+   "t": 30.5,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 1.2
+  },
+  {
+   "t": 30.8,
+   "name": "whoosh",
+   "gain": -26
+  },
+  {
+   "t": 30.9,
+   "name": "hit",
+   "gain": -14,
+   "pitch": 1.2
+  },
+  {
+   "t": 30.97,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 32.06,
+   "name": "swish",
+   "gain": -27
+  },
+  {
+   "t": 32.13,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 32.5,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.0
+  },
+  {
+   "t": 32.58,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.1
+  },
+  {
+   "t": 32.66,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.2
+  },
+  {
+   "t": 32.74,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.3
+  },
+  {
+   "t": 33.4,
+   "name": "swish",
+   "gain": -27
+  },
+  {
+   "t": 34.27,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 0.6
+  },
+  {
+   "t": 34.4,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 0.64
+  },
+  {
+   "t": 34.53,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 0.68
+  },
+  {
+   "t": 34.66,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 0.72
+  },
+  {
+   "t": 34.79,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 0.76
+  },
+  {
+   "t": 34.92,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 0.8
+  },
+  {
+   "t": 35.53,
+   "name": "whoosh",
+   "gain": -27
+  },
+  {
+   "t": 35.9,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 36.98,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 1.2
+  },
+  {
+   "t": 37.7,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 38.04,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 38.17,
+   "name": "footstep",
+   "gain": -22
+  },
+  {
+   "t": 38.43,
+   "name": "footstep",
+   "gain": -22
+  },
+  {
+   "t": 38.69,
+   "name": "footstep",
+   "gain": -22
+  },
+  {
+   "t": 38.93,
+   "name": "whoosh",
+   "gain": -25,
+   "dur": 0.6
+  },
+  {
+   "t": 39.3,
+   "name": "swish",
+   "gain": -28,
+   "pitch": 1.2
+  },
+  {
+   "t": 39.9,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 40.3,
+   "name": "swish",
+   "gain": -28,
+   "pitch": 1.3
+  },
+  {
+   "t": 41.26,
+   "name": "swish",
+   "gain": -27
+  },
+  {
+   "t": 41.3,
+   "name": "cheer",
+   "gain": -20,
+   "dur": 2.6
+  },
+  {
+   "t": 42.78,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 43.6,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 43.74,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 0.9
+  },
+  {
+   "t": 43.94,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 0.98
+  },
+  {
+   "t": 44.14,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.06
+  },
+  {
+   "t": 44.34,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.14
+  },
+  {
+   "t": 44.54,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.22
+  },
+  {
+   "t": 44.74,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.3
+  },
+  {
+   "t": 44.82,
+   "name": "pop",
+   "gain": -9
+  },
+  {
+   "t": 44.84,
+   "name": "hit",
+   "gain": -14,
+   "pitch": 1.2
+  },
+  {
+   "t": 45.36,
+   "name": "whoosh",
+   "gain": -27,
+   "pitch": 0.7
+  },
+  {
+   "t": 45.45,
+   "name": "rain",
+   "gain": -26,
+   "dur": 1.25
+  },
+  {
+   "t": 46.14,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 46.68,
+   "name": "swish",
+   "gain": -27
+  },
+  {
+   "t": 47.32,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 47.56,
+   "name": "whoosh",
+   "gain": -24,
+   "dur": 0.3,
+   "pitch": 1.3
+  },
+  {
+   "t": 47.84,
+   "name": "hit",
+   "gain": -6,
+   "pitch": 1.2
+  },
+  {
+   "t": 47.85,
+   "name": "pop",
+   "gain": -10,
+   "pitch": 0.6
+  },
+  {
+   "t": 48.34,
+   "name": "whoosh",
+   "gain": -26
+  },
+  {
+   "t": 48.38,
+   "name": "hit",
+   "gain": -10
+  },
+  {
+   "t": 49.32,
+   "name": "swish",
+   "gain": -27
+  },
+  {
+   "t": 49.36,
+   "name": "clock",
+   "gain": -26,
+   "dur": 2.1,
+   "rate": 4
+  },
+  {
+   "t": 49.49,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 0.8
+  },
+  {
+   "t": 49.747,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 0.86
+  },
+  {
+   "t": 50.004,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 0.92
+  },
+  {
+   "t": 50.261,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 0.98
+  },
+  {
+   "t": 50.519,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.04
+  },
+  {
+   "t": 50.776,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.1
+  },
+  {
+   "t": 51.033,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.16
+  },
+  {
+   "t": 51.48,
+   "name": "swish",
+   "gain": -27
+  },
+  {
+   "t": 51.5,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 51.84,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 52.0,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 1.4
+  },
+  {
+   "t": 52.42,
+   "name": "pop",
+   "gain": -10,
+   "pitch": 0.9
+  },
+  {
+   "t": 52.58,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 1.4
+  },
+  {
+   "t": 52.88,
+   "name": "whoosh",
+   "gain": -26
+  },
+  {
+   "t": 53.42,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 0.9
+  },
+  {
+   "t": 53.52,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 0.93
+  },
+  {
+   "t": 53.62,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 0.96
+  },
+  {
+   "t": 53.72,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 0.99
+  },
+  {
+   "t": 53.82,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.02
+  },
+  {
+   "t": 53.92,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.05
+  },
+  {
+   "t": 54.02,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.08
+  },
+  {
+   "t": 54.12,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.11
+  },
+  {
+   "t": 54.22,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.14
+  },
+  {
+   "t": 54.32,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.17
+  },
+  {
+   "t": 54.42,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.2
+  },
+  {
+   "t": 54.52,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.23
+  },
+  {
+   "t": 54.6,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 55.4,
+   "name": "whoosh",
+   "gain": -24,
+   "dur": 0.85,
+   "pitch": 0.9
+  }
+ ]
+}

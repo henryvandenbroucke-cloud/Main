@@ -1,0 +1,965 @@
+{
+ "source": "whisper:small.en+script",
+ "words": [
+  {
+   "word": "In",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": "Japan,",
+   "start": 0.18,
+   "end": 0.5
+  },
+  {
+   "word": "you",
+   "start": 0.86,
+   "end": 1.0
+  },
+  {
+   "word": "can",
+   "start": 1.0,
+   "end": 1.14
+  },
+  {
+   "word": "fall",
+   "start": 1.14,
+   "end": 1.34
+  },
+  {
+   "word": "asleep",
+   "start": 1.34,
+   "end": 1.68
+  },
+  {
+   "word": "in",
+   "start": 1.68,
+   "end": 1.86
+  },
+  {
+   "word": "a",
+   "start": 1.86,
+   "end": 1.98
+  },
+  {
+   "word": "meeting...",
+   "start": 1.98,
+   "end": 2.24
+  },
+  {
+   "word": "and",
+   "start": 2.62,
+   "end": 2.82
+  },
+  {
+   "word": "your",
+   "start": 2.82,
+   "end": 2.96
+  },
+  {
+   "word": "boss",
+   "start": 2.96,
+   "end": 3.26
+  },
+  {
+   "word": "might",
+   "start": 3.26,
+   "end": 3.48
+  },
+  {
+   "word": "think",
+   "start": 3.48,
+   "end": 3.68
+  },
+  {
+   "word": "you're",
+   "start": 3.68,
+   "end": 3.86
+  },
+  {
+   "word": "a",
+   "start": 3.86,
+   "end": 3.98
+  },
+  {
+   "word": "hard",
+   "start": 3.98,
+   "end": 4.18
+  },
+  {
+   "word": "worker.",
+   "start": 4.18,
+   "end": 4.5
+  },
+  {
+   "word": "It's",
+   "start": 4.98,
+   "end": 5.22
+  },
+  {
+   "word": "called",
+   "start": 5.22,
+   "end": 5.4
+  },
+  {
+   "word": "inemuri.",
+   "start": 5.4,
+   "end": 6.0
+  },
+  {
+   "word": "It",
+   "start": 6.44,
+   "end": 6.56
+  },
+  {
+   "word": "means",
+   "start": 6.56,
+   "end": 6.86
+  },
+  {
+   "word": "\"sleeping",
+   "start": 6.86,
+   "end": 7.42
+  },
+  {
+   "word": "while",
+   "start": 7.42,
+   "end": 7.8
+  },
+  {
+   "word": "present.\"",
+   "start": 7.8,
+   "end": 8.28
+  },
+  {
+   "word": "In",
+   "start": 8.86,
+   "end": 8.94
+  },
+  {
+   "word": "a",
+   "start": 8.94,
+   "end": 9.04
+  },
+  {
+   "word": "study",
+   "start": 9.04,
+   "end": 9.26
+  },
+  {
+   "word": "of",
+   "start": 9.26,
+   "end": 9.46
+  },
+  {
+   "word": "33",
+   "start": 9.46,
+   "end": 9.86
+  },
+  {
+   "word": "countries,",
+   "start": 9.86,
+   "end": 10.5
+  },
+  {
+   "word": "Japan",
+   "start": 10.74,
+   "end": 11.08
+  },
+  {
+   "word": "slept",
+   "start": 11.08,
+   "end": 11.44
+  },
+  {
+   "word": "the",
+   "start": 11.44,
+   "end": 11.66
+  },
+  {
+   "word": "least.",
+   "start": 11.66,
+   "end": 11.96
+  },
+  {
+   "word": "So",
+   "start": 12.4,
+   "end": 12.64
+  },
+  {
+   "word": "people",
+   "start": 12.64,
+   "end": 12.98
+  },
+  {
+   "word": "nod",
+   "start": 12.98,
+   "end": 13.22
+  },
+  {
+   "word": "off",
+   "start": 13.22,
+   "end": 13.46
+  },
+  {
+   "word": "everywhere.",
+   "start": 13.46,
+   "end": 13.9
+  },
+  {
+   "word": "On",
+   "start": 14.28,
+   "end": 14.48
+  },
+  {
+   "word": "trains.",
+   "start": 14.48,
+   "end": 14.88
+  },
+  {
+   "word": "In",
+   "start": 15.24,
+   "end": 15.4
+  },
+  {
+   "word": "class.",
+   "start": 15.4,
+   "end": 15.78
+  },
+  {
+   "word": "Even",
+   "start": 16.08,
+   "end": 16.32
+  },
+  {
+   "word": "in",
+   "start": 16.32,
+   "end": 16.58
+  },
+  {
+   "word": "parliament.",
+   "start": 16.58,
+   "end": 16.78
+  },
+  {
+   "word": "So",
+   "start": 17.42,
+   "end": 17.68
+  },
+  {
+   "word": "why",
+   "start": 17.68,
+   "end": 18.02
+  },
+  {
+   "word": "doesn't",
+   "start": 18.02,
+   "end": 18.28
+  },
+  {
+   "word": "anyone",
+   "start": 18.28,
+   "end": 18.5
+  },
+  {
+   "word": "get",
+   "start": 18.5,
+   "end": 18.74
+  },
+  {
+   "word": "in",
+   "start": 18.74,
+   "end": 18.86
+  },
+  {
+   "word": "trouble?",
+   "start": 18.86,
+   "end": 19.14
+  },
+  {
+   "word": "You",
+   "start": 19.68,
+   "end": 19.78
+  },
+  {
+   "word": "see,",
+   "start": 19.78,
+   "end": 19.98
+  },
+  {
+   "word": "in",
+   "start": 20.12,
+   "end": 20.22
+  },
+  {
+   "word": "Japan,",
+   "start": 20.22,
+   "end": 20.66
+  },
+  {
+   "word": "working",
+   "start": 20.9,
+   "end": 21.18
+  },
+  {
+   "word": "yourself",
+   "start": 21.18,
+   "end": 21.58
+  },
+  {
+   "word": "to",
+   "start": 21.58,
+   "end": 21.76
+  },
+  {
+   "word": "exhaustion",
+   "start": 21.76,
+   "end": 22.34
+  },
+  {
+   "word": "is",
+   "start": 22.34,
+   "end": 22.62
+  },
+  {
+   "word": "a",
+   "start": 22.62,
+   "end": 22.86
+  },
+  {
+   "word": "badge",
+   "start": 22.86,
+   "end": 23.02
+  },
+  {
+   "word": "of",
+   "start": 23.02,
+   "end": 23.22
+  },
+  {
+   "word": "honor.",
+   "start": 23.22,
+   "end": 23.54
+  },
+  {
+   "word": "If",
+   "start": 23.96,
+   "end": 24.16
+  },
+  {
+   "word": "you're",
+   "start": 24.16,
+   "end": 24.3
+  },
+  {
+   "word": "asleep,",
+   "start": 24.3,
+   "end": 24.68
+  },
+  {
+   "word": "people",
+   "start": 24.9,
+   "end": 25.12
+  },
+  {
+   "word": "assume",
+   "start": 25.12,
+   "end": 25.46
+  },
+  {
+   "word": "you've",
+   "start": 25.46,
+   "end": 25.72
+  },
+  {
+   "word": "been",
+   "start": 25.72,
+   "end": 25.82
+  },
+  {
+   "word": "working",
+   "start": 25.82,
+   "end": 26.14
+  },
+  {
+   "word": "way",
+   "start": 26.14,
+   "end": 26.5
+  },
+  {
+   "word": "too",
+   "start": 26.5,
+   "end": 26.74
+  },
+  {
+   "word": "hard.",
+   "start": 26.74,
+   "end": 27.1
+  },
+  {
+   "word": "And",
+   "start": 27.1,
+   "end": 27.72
+  },
+  {
+   "word": "technically,",
+   "start": 27.72,
+   "end": 28.2
+  },
+  {
+   "word": "you",
+   "start": 28.52,
+   "end": 28.72
+  },
+  {
+   "word": "didn't",
+   "start": 28.72,
+   "end": 29.12
+  },
+  {
+   "word": "fall",
+   "start": 29.12,
+   "end": 29.3
+  },
+  {
+   "word": "asleep.",
+   "start": 29.3,
+   "end": 29.66
+  },
+  {
+   "word": "In",
+   "start": 30.1,
+   "end": 30.22
+  },
+  {
+   "word": "Japanese,",
+   "start": 30.22,
+   "end": 30.64
+  },
+  {
+   "word": "a",
+   "start": 31.12,
+   "end": 31.16
+  },
+  {
+   "word": "sleep",
+   "start": 31.16,
+   "end": 31.5
+  },
+  {
+   "word": "demon",
+   "start": 31.5,
+   "end": 31.82
+  },
+  {
+   "word": "attacked",
+   "start": 31.82,
+   "end": 32.16
+  },
+  {
+   "word": "you.",
+   "start": 32.16,
+   "end": 32.72
+  },
+  {
+   "word": "But",
+   "start": 32.9,
+   "end": 33.1
+  },
+  {
+   "word": "there",
+   "start": 33.1,
+   "end": 33.34
+  },
+  {
+   "word": "are",
+   "start": 33.34,
+   "end": 33.64
+  },
+  {
+   "word": "rules.",
+   "start": 33.64,
+   "end": 33.94
+  },
+  {
+   "word": "One:",
+   "start": 33.94,
+   "end": 35.14
+  },
+  {
+   "word": "sit",
+   "start": 35.14,
+   "end": 35.26
+  },
+  {
+   "word": "up",
+   "start": 35.26,
+   "end": 35.38
+  },
+  {
+   "word": "straight,",
+   "start": 35.38,
+   "end": 35.72
+  },
+  {
+   "word": "like",
+   "start": 35.92,
+   "end": 36.06
+  },
+  {
+   "word": "you're",
+   "start": 36.06,
+   "end": 36.28
+  },
+  {
+   "word": "still",
+   "start": 36.28,
+   "end": 36.46
+  },
+  {
+   "word": "listening.",
+   "start": 36.46,
+   "end": 36.84
+  },
+  {
+   "word": "Two:",
+   "start": 36.84,
+   "end": 38.02
+  },
+  {
+   "word": "wake",
+   "start": 38.02,
+   "end": 38.14
+  },
+  {
+   "word": "up",
+   "start": 38.14,
+   "end": 38.34
+  },
+  {
+   "word": "when",
+   "start": 38.34,
+   "end": 38.52
+  },
+  {
+   "word": "someone",
+   "start": 38.52,
+   "end": 38.8
+  },
+  {
+   "word": "needs",
+   "start": 38.8,
+   "end": 39.04
+  },
+  {
+   "word": "you.",
+   "start": 39.04,
+   "end": 39.52
+  },
+  {
+   "word": "Three:",
+   "start": 39.52,
+   "end": 40.32
+  },
+  {
+   "word": "it",
+   "start": 40.32,
+   "end": 40.46
+  },
+  {
+   "word": "only",
+   "start": 40.46,
+   "end": 40.62
+  },
+  {
+   "word": "works",
+   "start": 40.62,
+   "end": 40.88
+  },
+  {
+   "word": "if",
+   "start": 40.88,
+   "end": 41.12
+  },
+  {
+   "word": "you've",
+   "start": 41.12,
+   "end": 41.3
+  },
+  {
+   "word": "been",
+   "start": 41.3,
+   "end": 41.46
+  },
+  {
+   "word": "there",
+   "start": 41.46,
+   "end": 41.6
+  },
+  {
+   "word": "for",
+   "start": 41.6,
+   "end": 41.8
+  },
+  {
+   "word": "years.",
+   "start": 41.8,
+   "end": 42.14
+  },
+  {
+   "word": "The",
+   "start": 42.54,
+   "end": 42.68
+  },
+  {
+   "word": "new",
+   "start": 42.68,
+   "end": 42.84
+  },
+  {
+   "word": "guy",
+   "start": 42.84,
+   "end": 43.04
+  },
+  {
+   "word": "has",
+   "start": 43.04,
+   "end": 43.28
+  },
+  {
+   "word": "to",
+   "start": 43.28,
+   "end": 43.48
+  },
+  {
+   "word": "stay",
+   "start": 43.48,
+   "end": 43.66
+  },
+  {
+   "word": "wide",
+   "start": 43.66,
+   "end": 44.02
+  },
+  {
+   "word": "awake.",
+   "start": 44.02,
+   "end": 44.32
+  },
+  {
+   "word": "Some",
+   "start": 44.84,
+   "end": 45.1
+  },
+  {
+   "word": "people",
+   "start": 45.1,
+   "end": 45.4
+  },
+  {
+   "word": "even",
+   "start": 45.4,
+   "end": 45.64
+  },
+  {
+   "word": "fake",
+   "start": 45.64,
+   "end": 46.0
+  },
+  {
+   "word": "it.",
+   "start": 46.0,
+   "end": 46.24
+  },
+  {
+   "word": "They",
+   "start": 46.48,
+   "end": 46.64
+  },
+  {
+   "word": "close",
+   "start": 46.64,
+   "end": 46.86
+  },
+  {
+   "word": "their",
+   "start": 46.86,
+   "end": 47.06
+  },
+  {
+   "word": "eyes",
+   "start": 47.06,
+   "end": 47.28
+  },
+  {
+   "word": "just",
+   "start": 47.28,
+   "end": 47.58
+  },
+  {
+   "word": "to",
+   "start": 47.58,
+   "end": 47.78
+  },
+  {
+   "word": "look",
+   "start": 47.78,
+   "end": 48.06
+  },
+  {
+   "word": "exhausted.",
+   "start": 48.06,
+   "end": 48.62
+  },
+  {
+   "word": "And",
+   "start": 49.06,
+   "end": 49.26
+  },
+  {
+   "word": "one",
+   "start": 49.26,
+   "end": 49.52
+  },
+  {
+   "word": "Japanese",
+   "start": 49.52,
+   "end": 49.86
+  },
+  {
+   "word": "company",
+   "start": 49.86,
+   "end": 50.32
+  },
+  {
+   "word": "started",
+   "start": 50.32,
+   "end": 50.68
+  },
+  {
+   "word": "paying",
+   "start": 50.68,
+   "end": 51.08
+  },
+  {
+   "word": "its",
+   "start": 51.08,
+   "end": 51.3
+  },
+  {
+   "word": "staff",
+   "start": 51.3,
+   "end": 51.56
+  },
+  {
+   "word": "to",
+   "start": 51.56,
+   "end": 51.76
+  },
+  {
+   "word": "sleep.",
+   "start": 51.76,
+   "end": 52.1
+  },
+  {
+   "word": "At",
+   "start": 52.48,
+   "end": 52.64
+  },
+  {
+   "word": "home.",
+   "start": 52.64,
+   "end": 52.9
+  },
+  {
+   "word": "Sleep",
+   "start": 53.26,
+   "end": 53.54
+  },
+  {
+   "word": "six",
+   "start": 53.54,
+   "end": 53.8
+  },
+  {
+   "word": "hours",
+   "start": 53.8,
+   "end": 54.04
+  },
+  {
+   "word": "a",
+   "start": 54.04,
+   "end": 54.22
+  },
+  {
+   "word": "night,",
+   "start": 54.22,
+   "end": 54.38
+  },
+  {
+   "word": "and",
+   "start": 54.5,
+   "end": 54.66
+  },
+  {
+   "word": "you",
+   "start": 54.66,
+   "end": 54.76
+  },
+  {
+   "word": "earn",
+   "start": 54.76,
+   "end": 54.92
+  },
+  {
+   "word": "free",
+   "start": 54.92,
+   "end": 55.22
+  },
+  {
+   "word": "food",
+   "start": 55.22,
+   "end": 55.48
+  },
+  {
+   "word": "at",
+   "start": 55.48,
+   "end": 55.62
+  },
+  {
+   "word": "work.",
+   "start": 55.62,
+   "end": 55.86
+  },
+  {
+   "word": "So",
+   "start": 56.32,
+   "end": 56.58
+  },
+  {
+   "word": "be",
+   "start": 56.58,
+   "end": 56.88
+  },
+  {
+   "word": "honest.",
+   "start": 56.88,
+   "end": 57.16
+  },
+  {
+   "word": "Could",
+   "start": 57.62,
+   "end": 57.68
+  },
+  {
+   "word": "you",
+   "start": 57.68,
+   "end": 57.8
+  },
+  {
+   "word": "get",
+   "start": 57.8,
+   "end": 57.94
+  },
+  {
+   "word": "away",
+   "start": 57.94,
+   "end": 58.1
+  },
+  {
+   "word": "with",
+   "start": 58.1,
+   "end": 58.28
+  },
+  {
+   "word": "this",
+   "start": 58.28,
+   "end": 58.42
+  },
+  {
+   "word": "at",
+   "start": 58.42,
+   "end": 58.54
+  },
+  {
+   "word": "your",
+   "start": 58.54,
+   "end": 58.72
+  },
+  {
+   "word": "job?",
+   "start": 58.72,
+   "end": 59.0
+  },
+  {
+   "word": "Comment",
+   "start": 59.52,
+   "end": 59.64
+  },
+  {
+   "word": "yes",
+   "start": 59.64,
+   "end": 59.92
+  },
+  {
+   "word": "or",
+   "start": 59.92,
+   "end": 60.24
+  },
+  {
+   "word": "no.",
+   "start": 60.24,
+   "end": 60.5
+  },
+  {
+   "word": "And",
+   "start": 60.92,
+   "end": 61.0
+  },
+  {
+   "word": "if",
+   "start": 61.0,
+   "end": 61.1
+  },
+  {
+   "word": "your",
+   "start": 61.1,
+   "end": 61.22
+  },
+  {
+   "word": "boss",
+   "start": 61.22,
+   "end": 61.44
+  },
+  {
+   "word": "catches",
+   "start": 61.44,
+   "end": 61.78
+  },
+  {
+   "word": "you...",
+   "start": 61.78,
+   "end": 62.14
+  },
+  {
+   "word": "blame",
+   "start": 62.58,
+   "end": 62.68
+  },
+  {
+   "word": "the",
+   "start": 62.68,
+   "end": 62.84
+  },
+  {
+   "word": "sleep",
+   "start": 62.84,
+   "end": 63.1
+  },
+  {
+   "word": "demon.",
+   "start": 63.1,
+   "end": 63.38
+  }
+ ]
+}

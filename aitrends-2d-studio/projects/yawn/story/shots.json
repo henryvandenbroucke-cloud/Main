@@ -1,0 +1,778 @@
+{
+ "title": "Why Yawning Is Contagious",
+ "duration": 50.0,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.3,
+   "line": "You're going to yawn before this video ends.",
+   "scene": "Hook: Sam's face fills the frame in the sunny living room, stares at you and does a huge yawn; crash push-in + boom on 'yawn'",
+   "set": "living",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s02",
+   "start": 2.3,
+   "end": 3.42,
+   "line": "Don't fight it.",
+   "scene": "Sam, medium, wags a finger at you with a smirk; quick push",
+   "set": "living",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s03",
+   "start": 3.42,
+   "end": 4.84,
+   "line": "Scientists tested this.",
+   "scene": "Bright lab: the scientist ticks a clipboard, beakers bubble, push-in",
+   "set": "lab",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s04",
+   "start": 4.84,
+   "end": 6.4,
+   "line": "They showed people a video of someone yawning,",
+   "scene": "Test room: a row of volunteers on chairs watching a big TV with a yawning face; low angle from behind the TV",
+   "set": "lab",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s05",
+   "start": 6.4,
+   "end": 8.32,
+   "line": "over and over.",
+   "scene": "Insert: the TV screen, the yawning face loops fast, a loop counter ticks up to x30",
+   "set": "lab",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s06",
+   "start": 8.32,
+   "end": 10.52,
+   "line": "More than half of them started yawning too.",
+   "scene": "The row of volunteers: yawns ripple down the row one by one; a 55% bar fills",
+   "set": "lab",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s07",
+   "start": 10.52,
+   "end": 12.08,
+   "line": "You don't even have to see it.",
+   "scene": "The TV switches off; a crossed-out eye icon pops; the volunteers stay sleepy",
+   "set": "lab",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s08",
+   "start": 12.08,
+   "end": 14.74,
+   "line": "In another test, people just read about yawning.",
+   "scene": "Library: a reader opens a book titled YAWNING, slow push-in",
+   "set": "library",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s09",
+   "start": 14.74,
+   "end": 16.45,
+   "line": "Three out of four yawned,",
+   "scene": "Four readers at a long table; three yawn in turn; 3 of 4 icons light up",
+   "set": "library",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s10",
+   "start": 16.45,
+   "end": 17.62,
+   "line": "or felt the urge.",
+   "scene": "Close-up: the fourth reader fights the yawn, lips pressed, cheeks puffed, eyes watering",
+   "set": "library",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s11",
+   "start": 17.62,
+   "end": 19.86,
+   "line": "So why is a yawn contagious?",
+   "scene": "Wide street crowd: a yawn spreads from person to person with ripple rings; big question mark",
+   "set": "street",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s12",
+   "start": 19.86,
+   "end": 22.82,
+   "line": "One leading theory: yawning cools your brain.",
+   "scene": "Cut-away head: hot red brain + thermometer; the yawn pulls in cool air, the brain turns cool, thermometer drops",
+   "set": "diagram",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s13",
+   "start": 22.82,
+   "end": 24.86,
+   "line": "And who you catch it from says a lot.",
+   "scene": "Sam in the middle, family, friend, coworker and stranger around him, a ranking list appears",
+   "set": "diagram",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s14",
+   "start": 24.86,
+   "end": 26.96,
+   "line": "You catch yawns most from family.",
+   "scene": "Living room sofa: Mom yawns, Sam catches it at once; #1 FAMILY",
+   "set": "living",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s15",
+   "start": 26.96,
+   "end": 27.92,
+   "line": "Then friends.",
+   "scene": "Park bench: Jo yawns, Sam catches it; #2 FRIENDS",
+   "set": "park",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s16",
+   "start": 27.92,
+   "end": 29.56,
+   "line": "Then people you barely know.",
+   "scene": "Office: coworker Pat yawns, Sam half-yawns; #3 BARELY KNOW",
+   "set": "office",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s17",
+   "start": 29.56,
+   "end": 31.16,
+   "line": "Strangers come last.",
+   "scene": "Bus: a stranger yawns, Sam barely reacts; #4 STRANGERS",
+   "set": "bus",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s18",
+   "start": 31.16,
+   "end": 32.88,
+   "line": "Little kids don't catch yawns at all,",
+   "scene": "Living room: Mom and Dad yawn huge, the kid between them is wide awake",
+   "set": "living",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s19",
+   "start": 32.88,
+   "end": 34.26,
+   "line": "until they're about four.",
+   "scene": "Birthday cake with a 4 candle; the kid finally yawns",
+   "set": "living",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s20",
+   "start": 34.26,
+   "end": 37.26,
+   "line": "But in one study, twenty-one out of twenty-nine dogs",
+   "scene": "Graphic: 29 dog icons, 21 light up with a counter",
+   "set": "diagram",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s21",
+   "start": 37.26,
+   "end": 38.84,
+   "line": "caught a human's yawn.",
+   "scene": "Park: Sam yawns, his dog looks up and yawns back",
+   "set": "park",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s22",
+   "start": 38.84,
+   "end": 39.7,
+   "line": "Here's a trick.",
+   "scene": "Sam leans in with a finger up, lightbulb",
+   "set": "living",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s23",
+   "start": 39.7,
+   "end": 41.92,
+   "line": "Next time you yawn, clench your teeth.",
+   "scene": "Close-up: Sam starts a yawn, then clamps his teeth shut",
+   "set": "living",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s24",
+   "start": 41.92,
+   "end": 44.1,
+   "line": "It feels like you're stuck mid-yawn.",
+   "scene": "Freeze: Sam's face stuck mid-yawn, trembling, a buffering spinner over his head",
+   "set": "living",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s25",
+   "start": 44.1,
+   "end": 45.86,
+   "line": "So be honest. Did you yawn?",
+   "scene": "Sam leans in, squinting suspiciously at you",
+   "set": "living",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s26",
+   "start": 45.86,
+   "end": 47.34,
+   "line": "Comment yes if you did.",
+   "scene": "Sam points down at a big comment bubble YES",
+   "set": "living",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s27",
+   "start": 47.34,
+   "end": 48.34,
+   "line": "And if you didn't...",
+   "scene": "Sam smirks, arms folded",
+   "set": "living",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "s28",
+   "start": 48.34,
+   "end": 50.0,
+   "line": "watch it again.",
+   "scene": "Rewind: the frame rewinds back to the opening shot",
+   "set": "living",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 50.0,
+   "mood": "playful",
+   "intensity": 0.4
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "whoosh",
+   "gain": -24,
+   "dur": 0.6,
+   "pitch": 0.8
+  },
+  {
+   "t": 0.6,
+   "name": "impact",
+   "gain": 5
+  },
+  {
+   "t": 0.61,
+   "name": "hit",
+   "gain": -3
+  },
+  {
+   "t": 2.3,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 3.42,
+   "name": "whoosh",
+   "gain": -26
+  },
+  {
+   "t": 3.84,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 4.84,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 6.4,
+   "name": "swish",
+   "gain": -26
+  },
+  {
+   "t": 6.41,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 6.55,
+   "name": "counter",
+   "gain": -19,
+   "dur": 1.6,
+   "pitch": 0.5
+  },
+  {
+   "t": 8.32,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 9.27,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 9.47,
+   "name": "counter",
+   "gain": -20,
+   "dur": 0.9,
+   "pitch": 0.5
+  },
+  {
+   "t": 10.52,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 10.74,
+   "name": "glitch",
+   "gain": -16,
+   "dur": 0.25
+  },
+  {
+   "t": 11.02,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 12.08,
+   "name": "whoosh",
+   "gain": -26
+  },
+  {
+   "t": 13.23,
+   "name": "swish",
+   "gain": -30,
+   "pitch": 0.7
+  },
+  {
+   "t": 14.74,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 0.9
+  },
+  {
+   "t": 14.79,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.0
+  },
+  {
+   "t": 14.84,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.1
+  },
+  {
+   "t": 14.89,
+   "name": "pop",
+   "gain": -15,
+   "pitch": 1.2
+  },
+  {
+   "t": 15.16,
+   "name": "pop",
+   "gain": -9,
+   "pitch": 1.2
+  },
+  {
+   "t": 15.54,
+   "name": "pop",
+   "gain": -9,
+   "pitch": 1.3
+  },
+  {
+   "t": 15.92,
+   "name": "pop",
+   "gain": -9,
+   "pitch": 1.4
+  },
+  {
+   "t": 16.14,
+   "name": "hit",
+   "gain": -9
+  },
+  {
+   "t": 16.45,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.4,
+   "pitch": 1.2
+  },
+  {
+   "t": 17.62,
+   "name": "whoosh",
+   "gain": -26
+  },
+  {
+   "t": 18.77,
+   "name": "pop",
+   "gain": -9
+  },
+  {
+   "t": 19.86,
+   "name": "swish",
+   "gain": -26
+  },
+  {
+   "t": 20.31,
+   "name": "hit",
+   "gain": -12
+  },
+  {
+   "t": 21.01,
+   "name": "whoosh",
+   "gain": -30,
+   "dur": 1.2,
+   "pitch": 0.6
+  },
+  {
+   "t": 22.82,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 22.97,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 0.9
+  },
+  {
+   "t": 23.19,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 1.0
+  },
+  {
+   "t": 23.41,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 1.1
+  },
+  {
+   "t": 23.63,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 1.2000000000000002
+  },
+  {
+   "t": 24.86,
+   "name": "whoosh",
+   "gain": -26
+  },
+  {
+   "t": 24.96,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 26.96,
+   "name": "swish",
+   "gain": -27
+  },
+  {
+   "t": 26.97,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 27.92,
+   "name": "swish",
+   "gain": -27
+  },
+  {
+   "t": 27.98,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 29.56,
+   "name": "swish",
+   "gain": -27
+  },
+  {
+   "t": 29.62,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 31.16,
+   "name": "whoosh",
+   "gain": -26
+  },
+  {
+   "t": 32.88,
+   "name": "swish",
+   "gain": -27
+  },
+  {
+   "t": 33.58,
+   "name": "pop",
+   "gain": -10,
+   "pitch": 0.7
+  },
+  {
+   "t": 34.26,
+   "name": "swish",
+   "gain": -27
+  },
+  {
+   "t": 34.31,
+   "name": "counter",
+   "gain": -21,
+   "dur": 0.4,
+   "pitch": 0.6
+  },
+  {
+   "t": 34.51,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 35.18,
+   "name": "counter",
+   "gain": -16,
+   "dur": 0.72,
+   "pitch": 0.5
+  },
+  {
+   "t": 36.28,
+   "name": "hit",
+   "gain": -10
+  },
+  {
+   "t": 37.26,
+   "name": "whoosh",
+   "gain": -26
+  },
+  {
+   "t": 38.84,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 38.96,
+   "name": "ding",
+   "gain": -13
+  },
+  {
+   "t": 39.7,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 40.94,
+   "name": "hit",
+   "gain": -1
+  },
+  {
+   "t": 41.97,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 42.17,
+   "name": "counter",
+   "gain": -18,
+   "dur": 0.5,
+   "pitch": 0.5
+  },
+  {
+   "t": 42.75,
+   "name": "glitch",
+   "gain": -18,
+   "dur": 0.3
+  },
+  {
+   "t": 44.1,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 45.22,
+   "name": "whoosh",
+   "gain": -27,
+   "dur": 0.3,
+   "pitch": 1.3
+  },
+  {
+   "t": 45.3,
+   "name": "hit",
+   "gain": -10
+  },
+  {
+   "t": 45.96,
+   "name": "pop",
+   "gain": -9
+  },
+  {
+   "t": 46.17,
+   "name": "tick",
+   "gain": -12
+  },
+  {
+   "t": 46.28,
+   "name": "tick",
+   "gain": -12
+  },
+  {
+   "t": 46.39,
+   "name": "tick",
+   "gain": -12
+  },
+  {
+   "t": 46.36,
+   "name": "counter",
+   "gain": -21,
+   "dur": 0.9,
+   "pitch": 0.6
+  },
+  {
+   "t": 47.34,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 48.34,
+   "name": "glitch",
+   "gain": -11,
+   "dur": 0.4
+  },
+  {
+   "t": 48.36,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 1.5,
+   "pitch": 1.6
+  }
+ ]
+}
