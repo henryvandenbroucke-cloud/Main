@@ -1,0 +1,818 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>snake — don't get touched</title>
+  <meta name="description" content="A blank screen, a very motivated cartoon snake, and your cursor. Don't let it touch you — hide behind the boulders.">
+  <meta name="theme-color" content="#fff7ea">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🐍%3C/text%3E%3C/svg%3E">
+  <style>
+/* snake — a blank screen, a cartoon snake, your cursor. */
+
+:root {
+  --bg: #fff7ea;
+  --ink: #3a4a58;
+  --gold: #ffb84d;
+  --green: #7cc65b;
+  --green-deep: #5fae47;
+  --font: ui-rounded, "SF Pro Rounded", "Hiragino Maru Gothic ProN", Quicksand,
+    Comfortaa, "Segoe UI", system-ui, sans-serif;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  cursor: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+canvas {
+  position: fixed;
+  inset: 0;
+  display: block;
+}
+
+/* --- tiny HUD ---------------------------------------------------------- */
+
+.hud {
+  position: fixed;
+  top: 14px;
+  right: 18px;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.hud__best {
+  font-size: 12px;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+/* --- first-run hint (fades itself out) ---------------------------------- */
+
+.hint {
+  position: fixed;
+  left: 50%;
+  bottom: 34px;
+  transform: translateX(-50%);
+  margin: 0;
+  max-width: 90vw;
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.5;
+  opacity: 0;
+  pointer-events: none;
+  animation: hint 8.5s ease forwards;
+}
+
+@keyframes hint {
+  0% { opacity: 0; }
+  8% { opacity: 0.75; }
+  78% { opacity: 0.75; }
+  100% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hint {
+    animation: none;
+    opacity: 0.75;
+  }
+}
+
+/* --- game over ----------------------------------------------------------- */
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 247, 234, 0.55);
+  backdrop-filter: blur(3px);
+  cursor: pointer;
+}
+
+.overlay[hidden] {
+  display: none;
+}
+
+.card {
+  background: #fff;
+  border-radius: 26px;
+  padding: 30px 44px 34px;
+  text-align: center;
+  box-shadow: 0 18px 50px rgba(90, 60, 20, 0.18), 0 2px 0 rgba(90, 60, 20, 0.05);
+  transform: translateY(14px) scale(0.96);
+  opacity: 0;
+  transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.2s;
+}
+
+.overlay.is-in .card {
+  transform: none;
+  opacity: 1;
+}
+
+.card__face {
+  font-size: 44px;
+  line-height: 1;
+}
+
+.card__title {
+  margin: 6px 0 2px;
+  font-size: 34px;
+}
+
+.card__line {
+  margin: 0 0 14px;
+  font-size: 15px;
+  opacity: 0.75;
+}
+
+.card__score {
+  margin: 0 0 2px;
+  font-size: 16px;
+}
+
+.card__best {
+  margin: 0 0 18px;
+  font-size: 13px;
+  font-weight: 600;
+  opacity: 0.7;
+}
+
+.card__btn {
+  font: inherit;
+  font-weight: 700;
+  font-size: 16px;
+  color: #fff;
+  background: var(--green);
+  border: none;
+  border-radius: 999px;
+  padding: 10px 26px;
+  cursor: pointer;
+  box-shadow: 0 4px 0 var(--green-deep);
+  transition: transform 0.08s, box-shadow 0.08s;
+}
+
+.card__btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 0 var(--green-deep);
+}
+
+.card__btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--green-deep);
+}
+
+.card__btn:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* --- the other experiment in this repo ----------------------------------- */
+
+.prism-link {
+  position: fixed;
+  right: 16px;
+  bottom: 12px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #5b6b7a;
+  opacity: 0.35;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.prism-link:hover {
+  opacity: 0.9;
+}
+
+</style>
+</head>
+<body>
+  <canvas id="game" aria-label="A snake follows your cursor. Keep moving or hide behind boulders so it never touches you."></canvas>
+
+  <div class="hud" aria-hidden="true">
+    <span class="hud__time" id="time">0:00</span>
+    <span class="hud__best" id="best">best 0:00</span>
+  </div>
+
+  <p class="hint">
+    The snake follows your cursor — <strong>don't let it touch you.</strong><br>
+    Boulders block the snake, so hide behind them… but it'll come around.
+  </p>
+
+  <div class="overlay" id="overlay" hidden>
+    <div class="card" role="dialog" aria-labelledby="over-title">
+      <div class="card__face" aria-hidden="true">🐍</div>
+      <h1 class="card__title" id="over-title">Ouch!</h1>
+      <p class="card__line">The snake got you.</p>
+      <p class="card__score">You survived <strong id="final-time">0:00</strong></p>
+      <p class="card__best" id="card-best">best 0:00</p>
+      <button class="card__btn" id="restart" type="button">try again</button>
+    </div>
+  </div>
+
+  <a class="prism-link" href="/prism" aria-label="Visit PRISM, the other experiment in this repo">PRISM</a>
+
+  <script>
+(() => {
+  // js/snake/logic.mjs
+  var CONFIG = {
+    headRadius: 15,
+    cursorRadius: 6,
+    killDistance: 20,
+    // The snake gets a little faster the longer you survive.
+    baseSpeed: 125,
+    speedRamp: 5.5,
+    maxSpeed: 330,
+    // ...but it can't turn instantly. That is the whole game: circle it.
+    turnRate: 3.4,
+    // Body: a trail of points the head leaves behind, sampled at this spacing.
+    bodySpacing: 9,
+    baseBodyPoints: 12,
+    bodyGrowthPerSec: 0.5,
+    maxBodyPoints: 55,
+    wallMargin: 10,
+    startObstacles: 3,
+    maxObstacles: 8,
+    obstacleInterval: 9,
+    obstacleMinRadius: 38,
+    obstacleMaxRadius: 85,
+    obstacleSpawnMargin: 70,
+    // never spawn closer to the cursor than this
+    obstacleSpawnRetry: 40
+  };
+  var TAU = Math.PI * 2;
+  function angleDiff(from, to) {
+    let d = (to - from) % TAU;
+    if (d > Math.PI) d -= TAU;
+    if (d < -Math.PI) d += TAU;
+    return d;
+  }
+  function snakeSpeed(time) {
+    return Math.min(CONFIG.maxSpeed, CONFIG.baseSpeed + time * CONFIG.speedRamp);
+  }
+  function bodyPointsFor(time) {
+    return Math.min(
+      CONFIG.maxBodyPoints,
+      CONFIG.baseBodyPoints + Math.floor(time * CONFIG.bodyGrowthPerSec)
+    );
+  }
+  function placeHeadAwayFrom(w, h, x, y) {
+    const candidates = [
+      [w / 2, h / 2],
+      [w * 0.15, h * 0.2],
+      [w * 0.85, h * 0.2],
+      [w * 0.15, h * 0.8],
+      [w * 0.85, h * 0.8],
+      [w / 2, h * 0.12],
+      [w / 2, h * 0.88],
+      [w * 0.12, h / 2],
+      [w * 0.88, h / 2]
+    ];
+    let best2 = candidates[0];
+    let bestD = -1;
+    for (const [cx, cy] of candidates) {
+      const d = Math.hypot(cx - x, cy - y);
+      if (d > bestD) {
+        bestD = d;
+        best2 = [cx, cy];
+      }
+    }
+    return { x: best2[0], y: best2[1] };
+  }
+  function trySpawnObstacle(game2, rng) {
+    const { w, h } = game2;
+    for (let i = 0; i < CONFIG.obstacleSpawnRetry; i++) {
+      const r = CONFIG.obstacleMinRadius + rng() * (CONFIG.obstacleMaxRadius - CONFIG.obstacleMinRadius);
+      const m = r + 30;
+      const x = m + rng() * (w - 2 * m);
+      const y = m + rng() * (h - 2 * m);
+      if (Math.hypot(x - game2.target.x, y - game2.target.y) < r + CONFIG.obstacleSpawnMargin) continue;
+      if (Math.hypot(x - game2.head.x, y - game2.head.y) < r + CONFIG.headRadius + 40) continue;
+      let clear = true;
+      for (const p of game2.trail) {
+        if (Math.hypot(x - p.x, y - p.y) < r + 26) {
+          clear = false;
+          break;
+        }
+      }
+      if (clear) {
+        for (const ob of game2.obstacles) {
+          if (Math.hypot(x - ob.x, y - ob.y) < r + ob.r + 26) {
+            clear = false;
+            break;
+          }
+        }
+      }
+      if (!clear) continue;
+      game2.obstacles.push({ x, y, r, born: game2.time });
+      return true;
+    }
+    return false;
+  }
+  function createGame(w, h, opts = {}) {
+    const rng = opts.rng || Math.random;
+    const game2 = {
+      w,
+      h,
+      rng,
+      time: 0,
+      over: false,
+      overAt: 0,
+      head: { x: w / 2, y: h * 0.85, angle: -Math.PI / 2 },
+      target: { x: w / 2, y: h * 0.3 },
+      trail: [],
+      obstacles: [],
+      nextObstacleAt: CONFIG.obstacleInterval
+    };
+    if (opts.target) {
+      game2.target.x = opts.target.x;
+      game2.target.y = opts.target.y;
+    }
+    const spot = placeHeadAwayFrom(w, h, game2.target.x, game2.target.y);
+    game2.head.x = spot.x;
+    game2.head.y = spot.y;
+    for (let i = 1; i <= CONFIG.baseBodyPoints; i++) {
+      game2.trail.push({
+        x: game2.head.x - Math.cos(game2.head.angle) * i * CONFIG.bodySpacing,
+        y: game2.head.y - Math.sin(game2.head.angle) * i * CONFIG.bodySpacing
+      });
+    }
+    for (let i = 0; i < CONFIG.startObstacles; i++) trySpawnObstacle(game2, rng);
+    return game2;
+  }
+  function tick(game2, dt, target) {
+    if (game2.over) return;
+    dt = Math.min(dt, 0.05);
+    if (target) {
+      game2.target.x = target.x;
+      game2.target.y = target.y;
+    }
+    const t = game2.target;
+    for (const ob of game2.obstacles) {
+      const dx = t.x - ob.x;
+      const dy = t.y - ob.y;
+      const d = Math.hypot(dx, dy);
+      const min = ob.r + CONFIG.cursorRadius;
+      if (d < min) {
+        if (d > 1e-6) {
+          t.x = ob.x + dx / d * min;
+          t.y = ob.y + dy / d * min;
+        } else {
+          t.x = ob.x + min;
+        }
+      }
+    }
+    game2.time += dt;
+    if (game2.obstacles.length < CONFIG.maxObstacles && game2.time >= game2.nextObstacleAt) {
+      if (trySpawnObstacle(game2, game2.rng)) {
+        game2.nextObstacleAt = game2.time + CONFIG.obstacleInterval;
+      } else {
+        game2.nextObstacleAt = game2.time + 2;
+      }
+    }
+    const head = game2.head;
+    const speed = snakeSpeed(game2.time);
+    const desired = Math.atan2(t.y - head.y, t.x - head.x);
+    const diff = angleDiff(head.angle, desired);
+    const maxTurn = CONFIG.turnRate * dt;
+    head.angle += Math.max(-maxTurn, Math.min(maxTurn, diff));
+    let nx = head.x + Math.cos(head.angle) * speed * dt;
+    let ny = head.y + Math.sin(head.angle) * speed * dt;
+    const m = CONFIG.wallMargin;
+    let slid = false;
+    if (nx < m || nx > game2.w - m) {
+      nx = Math.max(m, Math.min(game2.w - m, nx));
+      const sy = Math.sign(Math.sin(head.angle)) || (ny < game2.h / 2 ? -1 : 1);
+      head.angle = sy > 0 ? Math.PI / 2 : -Math.PI / 2;
+      slid = true;
+    }
+    if (!slid && (ny < m || ny > game2.h - m)) {
+      ny = Math.max(m, Math.min(game2.h - m, ny));
+      const sx = Math.sign(Math.cos(head.angle)) || (nx < game2.w / 2 ? -1 : 1);
+      head.angle = sx > 0 ? 0 : Math.PI;
+    }
+    for (const ob of game2.obstacles) {
+      const dx = nx - ob.x;
+      const dy = ny - ob.y;
+      const d = Math.hypot(dx, dy);
+      const min = ob.r + CONFIG.headRadius;
+      if (d < min && d > 1e-6) {
+        const ux = dx / d;
+        const uy = dy / d;
+        nx = ob.x + ux * min;
+        ny = ob.y + uy * min;
+        const vx = Math.cos(head.angle);
+        const vy = Math.sin(head.angle);
+        const dot = vx * ux + vy * uy;
+        if (dot < 0) {
+          const tx = -uy;
+          const ty = ux;
+          const s = vx * tx + vy * ty >= 0 ? 1 : -1;
+          const tangent = Math.atan2(s * ty, s * tx);
+          head.angle += angleDiff(head.angle, tangent) * Math.min(1, 18 * dt);
+        }
+      }
+    }
+    head.x = nx;
+    head.y = ny;
+    const trail = game2.trail;
+    const last2 = trail[trail.length - 1];
+    if (!last2 || Math.hypot(head.x - last2.x, head.y - last2.y) > 2) {
+      trail.push({ x: head.x, y: head.y });
+    }
+    const keep = bodyPointsFor(game2.time) * CONFIG.bodySpacing + CONFIG.bodySpacing;
+    let acc = 0;
+    for (let i = trail.length - 1; i > 0; i--) {
+      acc += Math.hypot(trail[i].x - trail[i - 1].x, trail[i].y - trail[i - 1].y);
+      if (acc > keep) {
+        if (i - 1 > 0) trail.splice(0, i - 1);
+        break;
+      }
+    }
+    if (Math.hypot(head.x - t.x, head.y - t.y) <= CONFIG.killDistance) {
+      game2.over = true;
+      game2.overAt = game2.time;
+    }
+  }
+  function sampleBody(game2, spacing = CONFIG.bodySpacing) {
+    const n = bodyPointsFor(game2.time);
+    const pts = [{ x: game2.head.x, y: game2.head.y }];
+    const trail = game2.trail;
+    let i = trail.length - 1;
+    let px = game2.head.x;
+    let py = game2.head.y;
+    let rem = spacing;
+    for (let k = 0; k < n; k++) {
+      while (i >= 0) {
+        const tx = trail[i].x;
+        const ty = trail[i].y;
+        const segLen = Math.hypot(tx - px, ty - py);
+        if (segLen <= rem) {
+          px = tx;
+          py = ty;
+          rem -= segLen;
+          i--;
+        } else {
+          const f = rem / segLen;
+          px += (tx - px) * f;
+          py += (ty - py) * f;
+          break;
+        }
+      }
+      pts.push({ x: px, y: py });
+      rem = spacing;
+    }
+    return pts;
+  }
+
+  // js/snake.js
+  var TAU2 = Math.PI * 2;
+  var canvas = document.getElementById("game");
+  var ctx = canvas.getContext("2d");
+  var timeEl = document.getElementById("time");
+  var bestEl = document.getElementById("best");
+  var overlay = document.getElementById("overlay");
+  var finalEl = document.getElementById("final-time");
+  var cardBestEl = document.getElementById("card-best");
+  var BEST_KEY = "cool.snake.best";
+  var reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var C = {
+    bg: "#fff7ea",
+    snake: "#7cc65b",
+    snakeStripe: "#93d573",
+    snakeDark: "#4e9a3c",
+    spot: "#5fae47",
+    rock: "#c9d2d9",
+    rockDark: "#9aa7b1",
+    rockLight: "#e9eef2",
+    cursor: "#ffb84d",
+    cursorDark: "#e08f1f",
+    ink: "#26221c",
+    tongue: "#ff7b9c"
+  };
+  var W = 0;
+  var H = 0;
+  var game = null;
+  var cursor = { x: 0, y: 0, seen: false };
+  var best = Number(localStorage.getItem(BEST_KEY)) || 0;
+  var last = 0;
+  var lastTimeText = "";
+  var lastBestText = "";
+  function resize() {
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    W = window.innerWidth;
+    H = window.innerHeight;
+    canvas.width = Math.round(W * dpr);
+    canvas.height = Math.round(H * dpr);
+    canvas.style.width = `${W}px`;
+    canvas.style.height = `${H}px`;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    if (game) {
+      game.w = W;
+      game.h = H;
+      const m = CONFIG.wallMargin;
+      game.head.x = Math.max(m, Math.min(W - m, game.head.x));
+      game.head.y = Math.max(m, Math.min(H - m, game.head.y));
+    }
+  }
+  function fmt(sec) {
+    sec = Math.max(0, Math.floor(sec));
+    const m = Math.floor(sec / 60);
+    return `${m}:${String(sec % 60).padStart(2, "0")}`;
+  }
+  function newGame() {
+    const target = cursor.seen ? { x: cursor.x, y: cursor.y } : { x: W / 2, y: H * 0.3 };
+    game = createGame(W, H, { target });
+    overlay.hidden = true;
+    overlay.classList.remove("is-in");
+  }
+  function showOverlay() {
+    const t = game.overAt;
+    finalEl.textContent = fmt(t);
+    const isBest = t > best;
+    if (isBest) {
+      best = t;
+      try {
+        localStorage.setItem(BEST_KEY, String(best));
+      } catch {
+      }
+    }
+    cardBestEl.textContent = isBest ? "\u{1F389} new best!" : `best ${fmt(best)}`;
+    overlay.hidden = false;
+    requestAnimationFrame(() => overlay.classList.add("is-in"));
+  }
+  window.addEventListener("mousemove", (e) => {
+    cursor.x = e.clientX;
+    cursor.y = e.clientY;
+    cursor.seen = true;
+  });
+  overlay.addEventListener("click", () => newGame());
+  window.addEventListener("keydown", (e) => {
+    if (e.key === "r" || e.key === "R") newGame();
+  });
+  function circle(x, y, r) {
+    ctx.beginPath();
+    ctx.arc(x, y, r, 0, TAU2);
+  }
+  function easeOutBack(k) {
+    const c1 = 1.70158;
+    const c3 = c1 + 1;
+    return 1 + c3 * Math.pow(k - 1, 3) + c1 * Math.pow(k - 1, 2);
+  }
+  function drawBackground() {
+    ctx.fillStyle = C.bg;
+    ctx.fillRect(0, 0, W, H);
+    const vg = ctx.createRadialGradient(
+      W / 2,
+      H / 2,
+      Math.min(W, H) * 0.45,
+      W / 2,
+      H / 2,
+      Math.max(W, H) * 0.78
+    );
+    vg.addColorStop(0, "rgba(0,0,0,0)");
+    vg.addColorStop(1, "rgba(90,60,20,0.06)");
+    ctx.fillStyle = vg;
+    ctx.fillRect(0, 0, W, H);
+  }
+  function drawRocks() {
+    for (const ob of game.obstacles) {
+      const k = Math.min(1, (game.time - ob.born) / 0.4);
+      const r = ob.r * easeOutBack(k);
+      if (r <= 1) continue;
+      ctx.fillStyle = "rgba(80,60,30,0.10)";
+      ctx.beginPath();
+      ctx.ellipse(ob.x + 4, ob.y + r * 0.5 + 6, r * 0.95, r * 0.45, 0, 0, TAU2);
+      ctx.fill();
+      circle(ob.x, ob.y, r);
+      ctx.fillStyle = C.rock;
+      ctx.fill();
+      ctx.lineWidth = 3;
+      ctx.strokeStyle = C.rockDark;
+      ctx.stroke();
+      ctx.fillStyle = "rgba(255,255,255,0.75)";
+      ctx.beginPath();
+      ctx.ellipse(ob.x - r * 0.25, ob.y - r * 0.35, r * 0.42, r * 0.26, -0.35, 0, TAU2);
+      ctx.fill();
+    }
+  }
+  function drawSnake(wallT) {
+    const pts = sampleBody(game);
+    const n = pts.length;
+    const headW = CONFIG.headRadius * 2;
+    const tailW = 8;
+    const off = new Array(n);
+    const phase = game.time * 10;
+    for (let i = 0; i < n; i++) {
+      const p = pts[i];
+      if (i === 0 || n === 1) {
+        off[i] = p;
+        continue;
+      }
+      const prev = pts[i - 1];
+      const dx = p.x - prev.x;
+      const dy = p.y - prev.y;
+      const len = Math.hypot(dx, dy) || 1;
+      const nx = -dy / len;
+      const ny = dx / len;
+      const amp = reduceMotion ? 0 : 5.5 * (i / (n - 1));
+      const w = Math.sin(phase - i * 0.55) * amp;
+      off[i] = { x: p.x + nx * w, y: p.y + ny * w };
+    }
+    const widthAt = (i) => headW - (headW - tailW) * ((i - 1) / Math.max(1, n - 1));
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    for (let i = n - 1; i >= 1; i--) {
+      ctx.strokeStyle = C.snakeDark;
+      ctx.lineWidth = widthAt(i) + 5;
+      ctx.beginPath();
+      ctx.moveTo(off[i].x, off[i].y);
+      ctx.lineTo(off[i - 1].x, off[i - 1].y);
+      ctx.stroke();
+    }
+    for (let i = n - 1; i >= 1; i--) {
+      ctx.strokeStyle = i % 6 < 3 ? C.snake : C.snakeStripe;
+      ctx.lineWidth = widthAt(i);
+      ctx.beginPath();
+      ctx.moveTo(off[i].x, off[i].y);
+      ctx.lineTo(off[i - 1].x, off[i - 1].y);
+      ctx.stroke();
+    }
+    ctx.fillStyle = C.spot;
+    for (let i = 5; i < n - 1; i += 5) {
+      circle(off[i].x, off[i].y, Math.max(1.5, widthAt(i) * 0.16));
+      ctx.fill();
+    }
+    drawHead(wallT);
+  }
+  function drawHead(wallT) {
+    const { x, y, angle: a } = game.head;
+    const ex = Math.cos(a);
+    const ey = Math.sin(a);
+    const px = -ey;
+    const py = ex;
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.rotate(a);
+    ctx.beginPath();
+    ctx.ellipse(2, 0, CONFIG.headRadius + 4.5, CONFIG.headRadius - 1, 0, 0, TAU2);
+    ctx.fillStyle = C.snake;
+    ctx.fill();
+    ctx.lineWidth = 3.5;
+    ctx.strokeStyle = C.snakeDark;
+    ctx.stroke();
+    ctx.restore();
+    for (const s of [-1, 1]) {
+      const cx = x + ex * 4 + px * s * 8;
+      const cy = y + ey * 4 + py * s * 8;
+      if (game.over) {
+        ctx.strokeStyle = C.ink;
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.moveTo(cx - 4, cy - 4);
+        ctx.lineTo(cx + 4, cy + 4);
+        ctx.moveTo(cx + 4, cy - 4);
+        ctx.lineTo(cx - 4, cy + 4);
+        ctx.stroke();
+        continue;
+      }
+      const blink = !reduceMotion && wallT % 3.4 < 0.13;
+      if (blink) {
+        ctx.strokeStyle = C.ink;
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.moveTo(cx - 4, cy);
+        ctx.lineTo(cx + 4, cy);
+        ctx.stroke();
+        continue;
+      }
+      circle(cx, cy, 5.5);
+      ctx.fillStyle = "#fff";
+      ctx.fill();
+      ctx.lineWidth = 1.5;
+      ctx.strokeStyle = "rgba(38,34,28,0.35)";
+      ctx.stroke();
+      circle(cx + ex * 2, cy + ey * 2, 2.9);
+      ctx.fillStyle = C.ink;
+      ctx.fill();
+    }
+    if (!game.over) {
+      ctx.strokeStyle = C.snakeDark;
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      ctx.arc(x + ex * 12, y + ey * 12, 6, a - 0.65, a + 0.65);
+      ctx.stroke();
+      if (!reduceMotion && wallT % 2.7 < 0.35) {
+        const bx = x + ex * 17;
+        const by = y + ey * 17;
+        ctx.strokeStyle = C.tongue;
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.moveTo(bx, by);
+        const tx = x + ex * 26;
+        const ty = y + ey * 26;
+        ctx.lineTo(tx, ty);
+        for (const s of [-0.55, 0.55]) {
+          const ca = Math.cos(a + s);
+          const sa = Math.sin(a + s);
+          ctx.moveTo(tx, ty);
+          ctx.lineTo(tx + ca * 5, ty + sa * 5);
+        }
+        ctx.stroke();
+      }
+    }
+  }
+  function drawCursor(wallT) {
+    if (!cursor.seen) return;
+    const { x, y } = cursor;
+    const pulse = reduceMotion ? 0 : Math.sin(wallT * 4) * 2;
+    ctx.lineWidth = 2;
+    ctx.strokeStyle = "rgba(224,143,31,0.45)";
+    circle(x, y, 11 + pulse);
+    ctx.stroke();
+    circle(x, y, 6);
+    ctx.fillStyle = C.cursor;
+    ctx.fill();
+    ctx.lineWidth = 1.5;
+    ctx.strokeStyle = C.cursorDark;
+    ctx.stroke();
+    circle(x - 1.5, y - 1.5, 2.2);
+    ctx.fillStyle = "#fff";
+    ctx.fill();
+  }
+  function draw(wallT) {
+    drawBackground();
+    if (!game) return;
+    drawRocks();
+    drawSnake(wallT);
+    drawCursor(wallT);
+  }
+  function updateHud() {
+    if (!game) return;
+    const t = fmt(game.over ? game.overAt : game.time);
+    if (t !== lastTimeText) {
+      timeEl.textContent = t;
+      lastTimeText = t;
+    }
+    const b = `best ${fmt(best)}`;
+    if (b !== lastBestText) {
+      bestEl.textContent = b;
+      lastBestText = b;
+    }
+  }
+  function frame(now) {
+    requestAnimationFrame(frame);
+    let dt = (now - last) / 1e3;
+    last = now;
+    if (dt > 0.1) dt = 0.1;
+    if (!document.hidden) {
+      if (game && !game.over) {
+        tick(game, dt, cursor.seen ? cursor : game.target);
+        if (game.over) showOverlay();
+      }
+    }
+    draw(now / 1e3);
+    updateHud();
+  }
+  resize();
+  window.addEventListener("resize", resize);
+  newGame();
+  requestAnimationFrame((now) => {
+    last = now;
+    requestAnimationFrame(frame);
+  });
+  window.__SNAKE__ = {
+    get game() {
+      return game;
+    },
+    newGame,
+    forceCursor: (x, y) => {
+      cursor.x = x;
+      cursor.y = y;
+      cursor.seen = true;
+    }
+  };
+})();
+
+</script>
+</body>
+</html>
