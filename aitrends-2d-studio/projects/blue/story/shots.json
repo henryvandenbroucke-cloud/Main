@@ -6,7 +6,11 @@
    "id": "s01",
    "start": 0.0,
    "end": 2.7,
-   "scene": "HOOK. Boom + fast push-in from frame 0: Tokyo crossing at dusk, Sam stares up at the car signal whose GO lamp is already glowing blue. On 'green' a small green lamp icon pops in and gets crossed out."
+   "scene": "HOOK. Boom + fast push-in from frame 0: Tokyo crossing at dusk, Sam stares up at the car signal whose GO lamp is already glowing blue. On 'green' a small green lamp icon pops in and gets crossed out.",
+   "amb": {
+    "name": "city",
+    "gain": -32
+   }
   },
   {
    "id": "s02",
@@ -30,19 +34,27 @@
    "id": "s05",
    "start": 9.45,
    "end": 12.42,
-   "scene": "Kenji at the crossing points at the light: AO! bubble on 'ao', then a \u9752 = BLUE card on 'blue'."
+   "scene": "Kenji at the crossing points at the light: AO! bubble on 'ao', then a 青 = BLUE card on 'blue'.",
+   "amb": {
+    "name": "city",
+    "gain": -32
+   }
   },
   {
    "id": "s06",
    "start": 12.42,
    "end": 14.95,
-   "scene": "Classroom: the Teacher taps \u9752 on the chalkboard; a big ? pops on 'Why?'."
+   "scene": "Classroom: the Teacher taps 青 on the chalkboard; a big ? pops on 'Why?'.",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
   },
   {
    "id": "s07",
    "start": 14.95,
    "end": 19.2,
-   "scene": "A blue and a green paint pot pour into ONE bucket labelled \u9752 (blue on 'blue', green on 'green'); '1 WORD' card on 'ONE'."
+   "scene": "A blue and a green paint pot pour into ONE bucket labelled 青 (blue on 'blue', green on 'green'); '1 WORD' card on 'ONE'."
   },
   {
    "id": "s08",
@@ -66,7 +78,7 @@
    "id": "s11",
    "start": 24.95,
    "end": 25.98,
-   "scene": "All three in a row get a blue \u9752 stamp on 'blue'; Sam squints, confused."
+   "scene": "All three in a row get a blue 青 stamp on 'blue'; Sam squints, confused."
   },
   {
    "id": "s12",
@@ -78,7 +90,11 @@
    "id": "s13",
    "start": 28.4,
    "end": 30.78,
-   "scene": "Sepia Hibiya street, 1930: the signal stands on its pole; a TOKYO 1930 badge pops on '1930'."
+   "scene": "Sepia Hibiya street, 1930: the signal stands on its pole; a TOKYO 1930 badge pops on '1930'.",
+   "amb": {
+    "name": "murmur",
+    "gain": -32
+   }
   },
   {
    "id": "s14",
@@ -90,7 +106,11 @@
    "id": "s15",
    "start": 32.1,
    "end": 33.92,
-   "scene": "1930 crowd points at it: AO! bubbles; the green tick spins into a ?."
+   "scene": "1930 crowd points at it: AO! bubbles; the green tick spins into a ?.",
+   "amb": {
+    "name": "murmur",
+    "gain": -32
+   }
   },
   {
    "id": "s16",
@@ -102,13 +122,17 @@
    "id": "s17",
    "start": 35.45,
    "end": 39.55,
-   "scene": "Law book slams; the page reads \u9752 = GO; a red seal stamps on 'Blue'."
+   "scene": "Law book slams; the page reads 青 = GO; a red seal stamps on 'Blue'."
   },
   {
    "id": "s18",
    "start": 39.55,
    "end": 40.9,
-   "scene": "'One problem': warning sign drops in, Kenji's smile drops."
+   "scene": "'One problem': warning sign drops in, Kenji's smile drops.",
+   "amb": {
+    "name": "city",
+    "gain": -32
+   }
   },
   {
    "id": "s19",
@@ -120,7 +144,11 @@
    "id": "s20",
    "start": 44.1,
    "end": 48.3,
-   "scene": "1973 office: the Official at his desk, 1973 badge on '1973', sly grin + hand rub on 'sneaky fix'."
+   "scene": "1973 office: the Official at his desk, 1973 badge on '1973', sly grin + hand rub on 'sneaky fix'.",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
   },
   {
    "id": "s21",
@@ -138,7 +166,11 @@
    "id": "s23",
    "start": 55.32,
    "end": 57.02,
-   "scene": "Kenji and the Official high-five, Sam laughs, confetti."
+   "scene": "Kenji and the Official high-five, Sam laughs, confetti.",
+   "amb": {
+    "name": "city",
+    "gain": -32
+   }
   },
   {
    "id": "s24",
@@ -156,7 +188,11 @@
    "id": "s26",
    "start": 62.58,
    "end": 63.85,
-   "scene": "'Just remember...': push back to the exact hook framing (loops into s01)."
+   "scene": "'Just remember...': push back to the exact hook framing (loops into s01).",
+   "amb": {
+    "name": "city",
+    "gain": -32
+   }
   }
  ],
  "music": [
@@ -173,5 +209,458 @@
    "intensity": 0.42
   }
  ],
- "sfx": []
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "impact",
+   "gain": 3
+  },
+  {
+   "t": 0.0,
+   "name": "whoosh",
+   "gain": -24,
+   "dur": 0.5,
+   "pitch": 0.8
+  },
+  {
+   "t": 0.01,
+   "name": "hit",
+   "gain": -4
+  },
+  {
+   "t": 1.75,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 0.7
+  },
+  {
+   "t": 2.1,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 2.58,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.45
+  },
+  {
+   "t": 3.6,
+   "name": "impact",
+   "gain": -4,
+   "pitch": 0.8
+  },
+  {
+   "t": 3.6,
+   "name": "hit",
+   "gain": -8
+  },
+  {
+   "t": 4.5,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 5.73,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.45
+  },
+  {
+   "t": 7.58,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 8.15,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 0.8
+  },
+  {
+   "t": 9.33,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 10.73,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 0.9
+  },
+  {
+   "t": 11.85,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 0.7
+  },
+  {
+   "t": 12.3,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.45
+  },
+  {
+   "t": 12.53,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 1.0
+  },
+  {
+   "t": 14.83,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 15.79,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 0.8
+  },
+  {
+   "t": 17.5,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 18.28,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 19.08,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.45
+  },
+  {
+   "t": 20.37,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 0.9
+  },
+  {
+   "t": 20.68,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 22.09,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 0.9
+  },
+  {
+   "t": 22.78,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.45
+  },
+  {
+   "t": 24.21,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 0.9
+  },
+  {
+   "t": 24.83,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 25.67,
+   "name": "hit",
+   "gain": -10
+  },
+  {
+   "t": 25.8,
+   "name": "hit",
+   "gain": -14
+  },
+  {
+   "t": 25.86,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.45
+  },
+  {
+   "t": 25.87,
+   "name": "hit",
+   "gain": -16
+  },
+  {
+   "t": 27.39,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 28.28,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 29.03,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 0.8
+  },
+  {
+   "t": 29.63,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 0.7
+  },
+  {
+   "t": 30.66,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.45
+  },
+  {
+   "t": 31.38,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.2
+  },
+  {
+   "t": 31.98,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 32.34,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 32.91,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 1.0
+  },
+  {
+   "t": 33.8,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.45
+  },
+  {
+   "t": 34.24,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.4
+  },
+  {
+   "t": 35.33,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 38.56,
+   "name": "impact",
+   "gain": -8,
+   "pitch": 0.9
+  },
+  {
+   "t": 38.56,
+   "name": "hit",
+   "gain": -8
+  },
+  {
+   "t": 39.43,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.45
+  },
+  {
+   "t": 40.04,
+   "name": "hit",
+   "gain": -10,
+   "pitch": 0.7
+  },
+  {
+   "t": 40.78,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 41.49,
+   "name": "pop",
+   "gain": -22,
+   "pitch": 0.9
+  },
+  {
+   "t": 41.74,
+   "name": "pop",
+   "gain": -22,
+   "pitch": 0.98
+  },
+  {
+   "t": 41.99,
+   "name": "pop",
+   "gain": -22,
+   "pitch": 1.06
+  },
+  {
+   "t": 42.24,
+   "name": "pop",
+   "gain": -22,
+   "pitch": 1.1400000000000001
+  },
+  {
+   "t": 42.49,
+   "name": "pop",
+   "gain": -22,
+   "pitch": 1.22
+  },
+  {
+   "t": 43.4,
+   "name": "hit",
+   "gain": -14,
+   "pitch": 1.1
+  },
+  {
+   "t": 43.98,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.45
+  },
+  {
+   "t": 44.65,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 0.7
+  },
+  {
+   "t": 46.94,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 47.37,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 1.1
+  },
+  {
+   "t": 48.18,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 48.41,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 0.8
+  },
+  {
+   "t": 50.26,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.75,
+   "pitch": 1.2
+  },
+  {
+   "t": 50.98,
+   "name": "hit",
+   "gain": -6
+  },
+  {
+   "t": 52.73,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.45
+  },
+  {
+   "t": 53.33,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 53.7,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.2
+  },
+  {
+   "t": 54.64,
+   "name": "impact",
+   "gain": -10,
+   "pitch": 0.9
+  },
+  {
+   "t": 54.64,
+   "name": "hit",
+   "gain": -8
+  },
+  {
+   "t": 55.2,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 56.12,
+   "name": "hit",
+   "gain": -4
+  },
+  {
+   "t": 56.14,
+   "name": "impact",
+   "gain": -10,
+   "pitch": 1.2
+  },
+  {
+   "t": 56.19,
+   "name": "cheer",
+   "gain": -24,
+   "dur": 1.6
+  },
+  {
+   "t": 56.9,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.45
+  },
+  {
+   "t": 58.38,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 59.53,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 59.75,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 0.9
+  },
+  {
+   "t": 61.05,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 1.0
+  },
+  {
+   "t": 61.88,
+   "name": "murmur",
+   "gain": -26,
+   "dur": 0.9
+  },
+  {
+   "t": 62.46,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.45
+  },
+  {
+   "t": 62.69,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 1.1,
+   "pitch": 0.7
+  }
+ ]
 }
