@@ -1,38 +1,177 @@
 {
  "title": "Why Japan's Green Lights Are Blue",
- "duration": 5.0,
+ "duration": 63.85,
  "shots": [
   {
-   "id": "t1",
+   "id": "s01",
    "start": 0.0,
-   "end": 1.0,
-   "scene": "set test"
+   "end": 2.7,
+   "scene": "HOOK. Boom + fast push-in from frame 0: Tokyo crossing at dusk, Sam stares up at the car signal whose GO lamp is already glowing blue. On 'green' a small green lamp icon pops in and gets crossed out."
   },
   {
-   "id": "t2",
-   "start": 1.0,
-   "end": 2.0,
-   "scene": "set test"
+   "id": "s02",
+   "start": 2.7,
+   "end": 4.62,
+   "scene": "Close on the signal: on 'BLUE' the go lamp flares, a blue flash fills the frame (pop), Sam's jaw drops below."
   },
   {
-   "id": "t3",
-   "start": 2.0,
-   "end": 3.0,
-   "scene": "set test"
+   "id": "s03",
+   "start": 4.62,
+   "end": 5.85,
+   "scene": "'Look closely': macro push into the go lamp until the LED dots fill the frame."
   },
   {
-   "id": "t4",
-   "start": 3.0,
-   "end": 4.0,
-   "scene": "set test"
+   "id": "s04",
+   "start": 5.85,
+   "end": 9.45,
+   "scene": "Eyedropper drags across the lamp; on 'strange' a swatch pops, half green half blue, with a ? on 'blue-green'."
   },
   {
-   "id": "t5",
-   "start": 4.0,
-   "end": 5.0,
-   "scene": "set test"
+   "id": "s05",
+   "start": 9.45,
+   "end": 12.42,
+   "scene": "Kenji at the crossing points at the light: AO! bubble on 'ao', then a \u9752 = BLUE card on 'blue'."
+  },
+  {
+   "id": "s06",
+   "start": 12.42,
+   "end": 14.95,
+   "scene": "Classroom: the Teacher taps \u9752 on the chalkboard; a big ? pops on 'Why?'."
+  },
+  {
+   "id": "s07",
+   "start": 14.95,
+   "end": 19.2,
+   "scene": "A blue and a green paint pot pour into ONE bucket labelled \u9752 (blue on 'blue', green on 'green'); '1 WORD' card on 'ONE'."
+  },
+  {
+   "id": "s08",
+   "start": 19.2,
+   "end": 20.8,
+   "scene": "A fresh green leaf slides in; tag AOBA on 'Aoba'."
+  },
+  {
+   "id": "s09",
+   "start": 20.8,
+   "end": 22.9,
+   "scene": "A green apple bounces in; tag AO-RINGO."
+  },
+  {
+   "id": "s10",
+   "start": 22.9,
+   "end": 24.95,
+   "scene": "Leafy greens drop in; tag AONA."
+  },
+  {
+   "id": "s11",
+   "start": 24.95,
+   "end": 25.98,
+   "scene": "All three in a row get a blue \u9752 stamp on 'blue'; Sam squints, confused."
+  },
+  {
+   "id": "s12",
+   "start": 25.98,
+   "end": 28.4,
+   "scene": "Sepia 1930: a crate stamped U.S.A. on a Tokyo dock; the lid pops off and the old signal rises out."
+  },
+  {
+   "id": "s13",
+   "start": 28.4,
+   "end": 30.78,
+   "scene": "Sepia Hibiya street, 1930: the signal stands on its pole; a TOKYO 1930 badge pops on '1930'."
+  },
+  {
+   "id": "s14",
+   "start": 30.78,
+   "end": 32.1,
+   "scene": "Close on the old signal: the bottom lamp lights plain green on 'green'; green tick."
+  },
+  {
+   "id": "s15",
+   "start": 32.1,
+   "end": 33.92,
+   "scene": "1930 crowd points at it: AO! bubbles; the green tick spins into a ?."
+  },
+  {
+   "id": "s16",
+   "start": 33.92,
+   "end": 35.45,
+   "scene": "Calendar flips 1930 -> 1947 on '1947'."
+  },
+  {
+   "id": "s17",
+   "start": 35.45,
+   "end": 39.55,
+   "scene": "Law book slams; the page reads \u9752 = GO; a red seal stamps on 'Blue'."
+  },
+  {
+   "id": "s18",
+   "start": 39.55,
+   "end": 40.9,
+   "scene": "'One problem': warning sign drops in, Kenji's smile drops."
+  },
+  {
+   "id": "s19",
+   "start": 40.9,
+   "end": 44.1,
+   "scene": "Spinning globe: green lights pop on across the world; Japan glows blue alone."
+  },
+  {
+   "id": "s20",
+   "start": 44.1,
+   "end": 48.3,
+   "scene": "1973 office: the Official at his desk, 1973 badge on '1973', sly grin + hand rub on 'sneaky fix'."
+  },
+  {
+   "id": "s21",
+   "start": 48.3,
+   "end": 52.85,
+   "scene": "GREEN -> BLUE slider: knob sits on green; on 'BLUEST' it slides to the legal limit line and stops with a bump; the signal above updates live."
+  },
+  {
+   "id": "s22",
+   "start": 52.85,
+   "end": 55.32,
+   "scene": "The teal light: 'GREEN (technically)' stamp on 'Technically', 'BLUE (officially)' stamp on 'Officially'."
+  },
+  {
+   "id": "s23",
+   "start": 55.32,
+   "end": 57.02,
+   "scene": "Kenji and the Official high-five, Sam laughs, confetti."
+  },
+  {
+   "id": "s24",
+   "start": 57.02,
+   "end": 59.65,
+   "scene": "Close-up of the lamp; Sam leans in and tilts his head on 'YOU'."
+  },
+  {
+   "id": "s25",
+   "start": 59.65,
+   "end": 62.58,
+   "scene": "Comment box types BLUE, GREEN, TEAL?; Sam and Kenji argue with BLUE! / GREEN! bubbles."
+  },
+  {
+   "id": "s26",
+   "start": 62.58,
+   "end": 63.85,
+   "scene": "'Just remember...': push back to the exact hook framing (loops into s01)."
   }
  ],
- "music": [],
+ "music": [
+  {
+   "start": 0,
+   "end": 4.62,
+   "mood": "mystery",
+   "intensity": 0.45
+  },
+  {
+   "start": 4.62,
+   "end": 63.85,
+   "mood": "playful",
+   "intensity": 0.42
+  }
+ ],
  "sfx": []
 }

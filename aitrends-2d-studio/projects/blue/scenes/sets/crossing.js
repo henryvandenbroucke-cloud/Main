@@ -25,7 +25,7 @@ function signalPole(c, o) {
   } };
 }
 // 1930 signal: a tall cast-iron housing with three lamps stacked (imported from the US), green on the bottom
-function oldSignal(g, x, y, u, o) {
+export function oldSignal(g, x, y, u, o = {}) {
   const W = u * 2.9, H = u * 7.8, k = o.lampK ?? 1;
   rr(g, x - W / 2, y - H / 2, W, H, u * 0.5); g.fillStyle = '#3a3a30'; g.fill(); g.lineWidth = u * 0.14; g.strokeStyle = '#1b1a22'; g.stroke();
   const L = [['#ff3b3b', -2.4], ['#ffc21f', 0], [o.goCol || GO.green, 2.4]];

@@ -7,7 +7,7 @@ import { INK } from './bean.js';
 // the three "go" colours of the story
 export const GO = {
   green: '#35d04a',   // 1930: plain green
-  ao: '#14c9c0',      // today: the bluest green allowed (blue-green)
+  ao: '#10bfcf',      // today: the bluest green allowed (blue-green, leaning blue)
   blue: '#1e9bff',    // what everyone *calls* it
 };
 export const RED = '#ff3b3b', YEL = '#ffc21f';

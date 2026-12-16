@@ -1,1 +1,740 @@
-[]
+{
+ "source": "whisper:small.en+script",
+ "words": [
+  {
+   "word": "In",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": "Japan,",
+   "start": 0.18,
+   "end": 0.54
+  },
+  {
+   "word": "you",
+   "start": 0.92,
+   "end": 1.14
+  },
+  {
+   "word": "don't",
+   "start": 1.14,
+   "end": 1.36
+  },
+  {
+   "word": "wait",
+   "start": 1.36,
+   "end": 1.5
+  },
+  {
+   "word": "for",
+   "start": 1.5,
+   "end": 1.68
+  },
+  {
+   "word": "the",
+   "start": 1.68,
+   "end": 1.8
+  },
+  {
+   "word": "green",
+   "start": 1.8,
+   "end": 2.04
+  },
+  {
+   "word": "light...",
+   "start": 2.04,
+   "end": 2.34
+  },
+  {
+   "word": "you",
+   "start": 2.8,
+   "end": 3.0
+  },
+  {
+   "word": "wait",
+   "start": 3.0,
+   "end": 3.22
+  },
+  {
+   "word": "for",
+   "start": 3.22,
+   "end": 3.44
+  },
+  {
+   "word": "the",
+   "start": 3.44,
+   "end": 3.6
+  },
+  {
+   "word": "BLUE",
+   "start": 3.6,
+   "end": 3.92
+  },
+  {
+   "word": "one.",
+   "start": 3.92,
+   "end": 4.48
+  },
+  {
+   "word": "Look",
+   "start": 4.76,
+   "end": 4.84
+  },
+  {
+   "word": "closely.",
+   "start": 4.84,
+   "end": 5.32
+  },
+  {
+   "word": "Japan's",
+   "start": 5.98,
+   "end": 6.28
+  },
+  {
+   "word": "\"go\"",
+   "start": 6.28,
+   "end": 6.56
+  },
+  {
+   "word": "light",
+   "start": 6.56,
+   "end": 6.84
+  },
+  {
+   "word": "is",
+   "start": 6.84,
+   "end": 7.16
+  },
+  {
+   "word": "often",
+   "start": 7.16,
+   "end": 7.44
+  },
+  {
+   "word": "this",
+   "start": 7.44,
+   "end": 7.68
+  },
+  {
+   "word": "strange",
+   "start": 7.68,
+   "end": 8.2
+  },
+  {
+   "word": "blue-green.",
+   "start": 8.2,
+   "end": 9.56
+  },
+  {
+   "word": "And",
+   "start": 9.56,
+   "end": 9.72
+  },
+  {
+   "word": "everyone",
+   "start": 9.72,
+   "end": 10.12
+  },
+  {
+   "word": "calls",
+   "start": 10.12,
+   "end": 10.46
+  },
+  {
+   "word": "it",
+   "start": 10.46,
+   "end": 10.78
+  },
+  {
+   "word": "\"ao\"...",
+   "start": 10.78,
+   "end": 11.04
+  },
+  {
+   "word": "the",
+   "start": 11.3,
+   "end": 11.5
+  },
+  {
+   "word": "word",
+   "start": 11.5,
+   "end": 11.66
+  },
+  {
+   "word": "for",
+   "start": 11.66,
+   "end": 11.9
+  },
+  {
+   "word": "blue.",
+   "start": 11.9,
+   "end": 12.16
+  },
+  {
+   "word": "Why?",
+   "start": 12.58,
+   "end": 12.82
+  },
+  {
+   "word": "Because",
+   "start": 13.24,
+   "end": 13.5
+  },
+  {
+   "word": "for",
+   "start": 13.5,
+   "end": 13.7
+  },
+  {
+   "word": "most",
+   "start": 13.7,
+   "end": 13.94
+  },
+  {
+   "word": "of",
+   "start": 13.94,
+   "end": 14.14
+  },
+  {
+   "word": "its",
+   "start": 14.14,
+   "end": 14.3
+  },
+  {
+   "word": "history,",
+   "start": 14.3,
+   "end": 14.74
+  },
+  {
+   "word": "Japanese",
+   "start": 15.1,
+   "end": 15.34
+  },
+  {
+   "word": "used",
+   "start": 15.34,
+   "end": 15.84
+  },
+  {
+   "word": "ONE",
+   "start": 15.84,
+   "end": 16.18
+  },
+  {
+   "word": "word,",
+   "start": 16.18,
+   "end": 16.6
+  },
+  {
+   "word": "ao,",
+   "start": 17.1,
+   "end": 17.24
+  },
+  {
+   "word": "for",
+   "start": 17.38,
+   "end": 17.6
+  },
+  {
+   "word": "blue",
+   "start": 17.6,
+   "end": 17.94
+  },
+  {
+   "word": "AND",
+   "start": 17.94,
+   "end": 18.38
+  },
+  {
+   "word": "green.",
+   "start": 18.38,
+   "end": 18.78
+  },
+  {
+   "word": "Fresh",
+   "start": 19.36,
+   "end": 19.42
+  },
+  {
+   "word": "leaves?",
+   "start": 19.42,
+   "end": 19.78
+  },
+  {
+   "word": "Aoba.",
+   "start": 20.42,
+   "end": 20.54
+  },
+  {
+   "word": "Green",
+   "start": 20.94,
+   "end": 21.14
+  },
+  {
+   "word": "apples?",
+   "start": 21.14,
+   "end": 21.42
+  },
+  {
+   "word": "Ao-ringo.",
+   "start": 22.14,
+   "end": 22.48
+  },
+  {
+   "word": "Leafy",
+   "start": 23.06,
+   "end": 23.3
+  },
+  {
+   "word": "veggies?",
+   "start": 23.3,
+   "end": 23.52
+  },
+  {
+   "word": "Aona.",
+   "start": 24.26,
+   "end": 24.42
+  },
+  {
+   "word": "All",
+   "start": 25.16,
+   "end": 25.72
+  },
+  {
+   "word": "\"blue.\"",
+   "start": 25.72,
+   "end": 26.1
+  },
+  {
+   "word": "When",
+   "start": 26.1,
+   "end": 26.7
+  },
+  {
+   "word": "Japan's",
+   "start": 26.7,
+   "end": 27.24
+  },
+  {
+   "word": "first",
+   "start": 27.24,
+   "end": 27.5
+  },
+  {
+   "word": "electric",
+   "start": 27.5,
+   "end": 27.94
+  },
+  {
+   "word": "traffic",
+   "start": 27.94,
+   "end": 28.34
+  },
+  {
+   "word": "light",
+   "start": 28.34,
+   "end": 28.58
+  },
+  {
+   "word": "arrived",
+   "start": 28.58,
+   "end": 28.88
+  },
+  {
+   "word": "in",
+   "start": 28.88,
+   "end": 29.08
+  },
+  {
+   "word": "Tokyo",
+   "start": 29.08,
+   "end": 29.44
+  },
+  {
+   "word": "in",
+   "start": 29.44,
+   "end": 29.68
+  },
+  {
+   "word": "1930,",
+   "start": 29.68,
+   "end": 30.36
+  },
+  {
+   "word": "it",
+   "start": 30.9,
+   "end": 30.9
+  },
+  {
+   "word": "was",
+   "start": 30.9,
+   "end": 31.08
+  },
+  {
+   "word": "plain",
+   "start": 31.08,
+   "end": 31.38
+  },
+  {
+   "word": "green.",
+   "start": 31.38,
+   "end": 31.78
+  },
+  {
+   "word": "People",
+   "start": 32.24,
+   "end": 32.48
+  },
+  {
+   "word": "called",
+   "start": 32.48,
+   "end": 32.76
+  },
+  {
+   "word": "it",
+   "start": 32.76,
+   "end": 32.96
+  },
+  {
+   "word": "blue",
+   "start": 32.96,
+   "end": 33.2
+  },
+  {
+   "word": "anyway.",
+   "start": 33.2,
+   "end": 33.58
+  },
+  {
+   "word": "And",
+   "start": 34.06,
+   "end": 34.22
+  },
+  {
+   "word": "in",
+   "start": 34.22,
+   "end": 34.34
+  },
+  {
+   "word": "1947,",
+   "start": 34.34,
+   "end": 35.02
+  },
+  {
+   "word": "it",
+   "start": 35.58,
+   "end": 35.72
+  },
+  {
+   "word": "became",
+   "start": 35.72,
+   "end": 36.06
+  },
+  {
+   "word": "law:",
+   "start": 36.06,
+   "end": 36.48
+  },
+  {
+   "word": "the",
+   "start": 36.92,
+   "end": 36.98
+  },
+  {
+   "word": "\"go\"",
+   "start": 36.98,
+   "end": 37.24
+  },
+  {
+   "word": "light",
+   "start": 37.24,
+   "end": 37.52
+  },
+  {
+   "word": "is",
+   "start": 37.52,
+   "end": 37.92
+  },
+  {
+   "word": "ao.",
+   "start": 37.92,
+   "end": 38.36
+  },
+  {
+   "word": "Blue.",
+   "start": 38.56,
+   "end": 38.86
+  },
+  {
+   "word": "One",
+   "start": 39.7,
+   "end": 40.04
+  },
+  {
+   "word": "problem.",
+   "start": 40.04,
+   "end": 40.5
+  },
+  {
+   "word": "Around",
+   "start": 41.04,
+   "end": 41.28
+  },
+  {
+   "word": "the",
+   "start": 41.28,
+   "end": 41.44
+  },
+  {
+   "word": "world,",
+   "start": 41.44,
+   "end": 41.84
+  },
+  {
+   "word": "\"go\"",
+   "start": 42.3,
+   "end": 42.36
+  },
+  {
+   "word": "is",
+   "start": 42.36,
+   "end": 42.7
+  },
+  {
+   "word": "supposed",
+   "start": 42.7,
+   "end": 43.04
+  },
+  {
+   "word": "to",
+   "start": 43.04,
+   "end": 43.24
+  },
+  {
+   "word": "be",
+   "start": 43.24,
+   "end": 43.4
+  },
+  {
+   "word": "green.",
+   "start": 43.4,
+   "end": 43.78
+  },
+  {
+   "word": "So",
+   "start": 44.24,
+   "end": 44.5
+  },
+  {
+   "word": "in",
+   "start": 44.5,
+   "end": 44.7
+  },
+  {
+   "word": "1973,",
+   "start": 44.7,
+   "end": 45.72
+  },
+  {
+   "word": "Japan",
+   "start": 46.14,
+   "end": 46.5
+  },
+  {
+   "word": "found",
+   "start": 46.5,
+   "end": 46.84
+  },
+  {
+   "word": "a",
+   "start": 46.84,
+   "end": 47.04
+  },
+  {
+   "word": "sneaky",
+   "start": 47.04,
+   "end": 47.42
+  },
+  {
+   "word": "fix.",
+   "start": 47.42,
+   "end": 47.96
+  },
+  {
+   "word": "Keep",
+   "start": 48.46,
+   "end": 48.62
+  },
+  {
+   "word": "the",
+   "start": 48.62,
+   "end": 48.8
+  },
+  {
+   "word": "lights",
+   "start": 48.8,
+   "end": 49.02
+  },
+  {
+   "word": "green...",
+   "start": 49.02,
+   "end": 49.44
+  },
+  {
+   "word": "but",
+   "start": 49.7,
+   "end": 49.94
+  },
+  {
+   "word": "make",
+   "start": 49.94,
+   "end": 50.18
+  },
+  {
+   "word": "them",
+   "start": 50.18,
+   "end": 50.38
+  },
+  {
+   "word": "the",
+   "start": 50.38,
+   "end": 50.56
+  },
+  {
+   "word": "BLUEST",
+   "start": 50.56,
+   "end": 51.22
+  },
+  {
+   "word": "green",
+   "start": 51.22,
+   "end": 51.52
+  },
+  {
+   "word": "possible.",
+   "start": 51.52,
+   "end": 52.08
+  },
+  {
+   "word": "Technically",
+   "start": 53.28,
+   "end": 53.76
+  },
+  {
+   "word": "green.",
+   "start": 53.76,
+   "end": 54.14
+  },
+  {
+   "word": "Officially",
+   "start": 54.64,
+   "end": 54.9
+  },
+  {
+   "word": "blue.",
+   "start": 54.9,
+   "end": 55.42
+  },
+  {
+   "word": "Everybody",
+   "start": 55.42,
+   "end": 56.14
+  },
+  {
+   "word": "wins.",
+   "start": 56.14,
+   "end": 56.58
+  },
+  {
+   "word": "So",
+   "start": 57.16,
+   "end": 57.28
+  },
+  {
+   "word": "tell",
+   "start": 57.28,
+   "end": 57.46
+  },
+  {
+   "word": "me...",
+   "start": 57.46,
+   "end": 57.66
+  },
+  {
+   "word": "what",
+   "start": 57.94,
+   "end": 58.14
+  },
+  {
+   "word": "color",
+   "start": 58.14,
+   "end": 58.36
+  },
+  {
+   "word": "do",
+   "start": 58.36,
+   "end": 58.58
+  },
+  {
+   "word": "YOU",
+   "start": 58.58,
+   "end": 58.8
+  },
+  {
+   "word": "see?",
+   "start": 58.8,
+   "end": 59.12
+  },
+  {
+   "word": "Comment",
+   "start": 59.8,
+   "end": 59.8
+  },
+  {
+   "word": "ONE",
+   "start": 59.8,
+   "end": 60.22
+  },
+  {
+   "word": "word.",
+   "start": 60.22,
+   "end": 60.58
+  },
+  {
+   "word": "I",
+   "start": 61.1,
+   "end": 61.12
+  },
+  {
+   "word": "bet",
+   "start": 61.12,
+   "end": 61.36
+  },
+  {
+   "word": "you",
+   "start": 61.36,
+   "end": 61.56
+  },
+  {
+   "word": "can't",
+   "start": 61.56,
+   "end": 61.88
+  },
+  {
+   "word": "agree.",
+   "start": 61.88,
+   "end": 62.18
+  },
+  {
+   "word": "Just",
+   "start": 62.74,
+   "end": 62.92
+  },
+  {
+   "word": "remember...",
+   "start": 62.92,
+   "end": 63.4
+  }
+ ]
+}

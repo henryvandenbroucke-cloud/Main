@@ -6,7 +6,7 @@
  "style": "toon",
  "voiceover": "input/voiceover.wav",
  "script": "input/script.txt",
- "duration": 5.0,
+ "duration": 63.85,
  "captions": false,
  "bars": "none",
  "fadeIn": 0,
