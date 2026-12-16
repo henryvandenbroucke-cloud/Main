@@ -1,0 +1,38 @@
+{
+ "title": "Why Japan's Green Lights Are Blue",
+ "duration": 5.0,
+ "shots": [
+  {
+   "id": "t1",
+   "start": 0.0,
+   "end": 1.0,
+   "scene": "set test"
+  },
+  {
+   "id": "t2",
+   "start": 1.0,
+   "end": 2.0,
+   "scene": "set test"
+  },
+  {
+   "id": "t3",
+   "start": 2.0,
+   "end": 3.0,
+   "scene": "set test"
+  },
+  {
+   "id": "t4",
+   "start": 3.0,
+   "end": 4.0,
+   "scene": "set test"
+  },
+  {
+   "id": "t5",
+   "start": 4.0,
+   "end": 5.0,
+   "scene": "set test"
+  }
+ ],
+ "music": [],
+ "sfx": []
+}
