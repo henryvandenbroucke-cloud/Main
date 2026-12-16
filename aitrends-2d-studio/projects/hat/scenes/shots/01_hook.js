@@ -14,7 +14,7 @@ import { SAM, SAM_BARE, TAXMAN } from '../cast.js';
 // ---------------------------------------------------------------- shared hook composition (also the end of s32 -> loop)
 export const HOOK = { cx: 540, headY: 470, R: 175, hatX: 540, hatY: 1040, rx: 215, ry: 84 };
 export const TICKET = [HOOK.hatX, HOOK.hatY + 6];
-const HOLD = { head: [0, -210], sh: [0, -176], hip: [0, -100], eF: [46, -112], hF: [52, -86], eB: [-46, -112], hB: [-52, -86], kF: [8, -50], fF: [10, 0], kB: [-8, -50], fB: [-10, 0] };
+export const HOLD = { head: [0, -210], sh: [0, -176], hip: [0, -100], eF: [46, -112], hF: [52, -86], eB: [-46, -112], hB: [-52, -86], kF: [8, -50], fF: [10, 0], kB: [-8, -50], fB: [-10, 0] };
 // the background shop, softly out of focus
 export function hookBack(g, t) {
   hatShop(g, shopCam({ x: 0.2, y: 2.3, z: -0.6, f: 1250, cy: E.H * 0.38 }), t, { counter: false });

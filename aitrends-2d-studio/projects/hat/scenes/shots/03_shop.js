@@ -25,7 +25,7 @@ const SHOW = { head: [0, -210], sh: [0, -174], hip: [0, -100], eF: [40, -170], h
 
 // ---------------------------------------------------------------- s06 "Every new hat needed a paper stamp,"
 registerShot('s06', { draw(g, t, info) {
-  const c = shopCam({ z: lerp(-3.0, -2.1, ease.inOut(prog(t, 0, info.dur))), x: lerp(-0.3, 0.15, ease.inOut(prog(t, 0, info.dur))) });
+  const c = shopCam({ z: lerp(-2.6, -1.3, ease.inOut(prog(t, 0, info.dur))), y: lerp(2.0, 2.25, ease.inOut(prog(t, 0, info.dur))), x: lerp(-0.2, 0.25, ease.inOut(prog(t, 0, info.dur))) });
   const lick = rel(info, 12.92) - 0.1, show = 0.35;
   const pose = posesB(t, [[0, BP.stand], [show, SHOW], [lick, LICK]], 0.28);
   hatShop(g, c, t, { items: [hatterAt(c, t, { pose, ticket: prog(t, show, show + 0.25), expr: t > lick ? 'happy' : 'smile', look: t > show && t < lick ? [0.5, -0.5] : [0, 0] })] });
