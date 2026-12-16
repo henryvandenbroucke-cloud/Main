@@ -18,7 +18,7 @@ The rules: something happens from frame 0, a boom with a push-in, and no slow st
 | C | "The same year Britain taxed bricks, it came for your hat." | Ties to Brick Tax, but only works for people who saw that video. |
 
 ## 3. Voiceover (text to paste: `voice_tagged.txt`)
-Voice: Roger (Laid-Back Casual Resonant), Eleven v4, stability 50, similarity 75. No whisper tags, no stretching. 166 words, about 52 seconds at the Window Tax pace (173 words took about 55 s).
+Voice: Roger (Laid-Back Casual Resonant), Eleven v4, stability 50, similarity 75. No whisper tags, no stretching. 165 words, about 52 seconds at the Window Tax pace (173 words took about 55 s).
 
 > Fake the tiny stamp inside this hat... and Britain could hang you for it.
 >
