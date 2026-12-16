@@ -5,7 +5,7 @@
 ## 1. Plan: why this video
 - It's in the same "strange Japan habit with a clever reason" style as Train Drivers Pointing (the channel's best like rate) and Japan No Trash Cans.
 - It's an everyday thing millions of tourists have noticed, and the answer is a language twist, so people want to share it.
-- The comment question is a real debate: some lights really do look blue and some look green.
+- The comment ending is easy and starts arguments: viewers type one word ("blue", "green", "teal"...), and the replies fight about it.
 - It's made the same way as Hat Tax: 2D studio, 9:16 vertical, word-by-word captions, quiet sound effects, -14 LUFS, and an ending that loops into the start.
 - It reuses the Tokyo street and station sets from the trash video, so the Japan videos look like one series.
 
@@ -23,7 +23,7 @@ Voice: Roger (Laid-Back Casual Resonant), the same as Hat Tax, so the channel so
 
 **What's new: more expressive tags.** Each line gets its own feeling: [excited], [mischievously], [curious], [chuckles], [sarcastic], [sighs] and [laughs]. They change the tone about every 4 to 6 seconds, so the voice never sounds flat. There are no whisper tags.
 
-The text is about 140 words, which should be about 52 to 56 seconds.
+The text is about 150 words, which should be about 52 to 56 seconds.
 
 > [excited] In Japan, you don't wait for the green light... [mischievously] you wait for the BLUE one.
 >
@@ -43,7 +43,7 @@ The text is about 140 words, which should be about 52 to 56 seconds.
 >
 > [laughs] Technically green. Officially blue. Everybody wins.
 >
-> [curious] Now be honest. Does this light look blue to you? YES or NO, in the comments.
+> [curious] So tell me... what color do YOU see? Comment ONE word. [mischievously] I bet you can't agree.
 >
 > [mischievously] Just remember...
 
@@ -85,7 +85,7 @@ Cast:
 | 17 | "Technically green." | The light with a stamp reading "GREEN ✓ (technically)". |
 | 18 | "Officially blue." | The same light with a stamp reading "BLUE ✓ (officially)". |
 | 19 | "Everybody wins." | Kenji and the Official high-five. Sam shrugs and laughs. Confetti. |
-| 20 | "Does this light look blue to you? YES or NO..." | A close-up of the light, with YES (blue) and NO (green) buttons on each side. The comment bubble has typing dots. Sam leans in and tilts his head. |
+| 20 | "what color do YOU see? Comment ONE word. I bet you can't agree." | A close-up of the light. A comment box below it types "BLUE", deletes it, types "GREEN", deletes it, then "TEAL?". Sam and Kenji point at the light and argue, with "BLUE!" and "GREEN!" bubbles. |
 | 21 | "Just remember..." | Push in on Sam back at the kerb, the same framing as frame 0, so it loops. |
 
 ## 5. Facts and sources
@@ -115,7 +115,7 @@ Cast:
 A big Japanese traffic light glowing blue-green, with Sam squinting at it. Text: "GREEN?" in green, crossed out, with "BLUE!" in blue below it.
 
 ## 8. Pinned comment
-"Be honest: does Japan's 'go' light look BLUE to you? 🚦 YES or NO. And what colour do YOU call it?"
+"One word only: what colour is Japan's 'go' light to YOU? 🚦 Blue, green... or something else?"
 
 ## 9. After you approve: how it gets made
 1. You make the voice in ElevenLabs from `voice_tagged.txt` and send me the file.
