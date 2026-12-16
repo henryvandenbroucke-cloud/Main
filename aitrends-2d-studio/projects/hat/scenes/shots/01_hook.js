@@ -85,8 +85,8 @@ registerShot('s03', { draw(g, t, info) {
   g.save(); g.globalAlpha = 0.18; sunburst(g, t, '#f3e3c0', '#e0c490', E.W / 2, 860, 20); g.restore();
   const z = lerp(1.18, 1.0, ease.out(prog(t, 0, 0.45))) * (1 + 0.05 * prog(t, 0.45, info.dur)), r = lerp(-0.08, 0, ease.out(prog(t, 0, 0.45)));
   g.save(); g.translate(E.W / 2, 860); g.rotate(r); g.scale(z, z); g.translate(-E.W / 2, -860);
-  calendar(g, E.W / 2, 520, 640, '2026', 'YEAR', { flip: ease.inOut(prog(t, 0.12, 0.5)), next: '1784' });
-  const k = popK(t, 0.5, 0.3); popAt(g, E.W / 2, 1300 + 20, k, (g) => { outlinedText(g, 'GEORGIAN BRITAIN', E.W / 2, 1320, { size: 60, color: '#8a5a2a', sw: 0.01, shadow: false, stroke: '#f3e3c0' }); });
+  calendar(g, E.W / 2, 400, 640, '2026', 'YEAR', { flip: ease.inOut(prog(t, 0.12, 0.5)), next: '1784' });
+  const k = popK(t, 0.5, 0.3); popAt(g, E.W / 2, 1170, k, (g) => { outlinedText(g, 'GEORGIAN BRITAIN', E.W / 2, 1170, { size: 60, color: '#8a5a2a', sw: 0.01, shadow: false, stroke: '#f3e3c0' }); });
   g.restore();
   // sepia wash flash on the flip
   const s = prog(t, 0.3, 0.7); if (s > 0 && s < 1) { g.fillStyle = alpha('#c89a5a', 0.3 * Math.sin(s * Math.PI)); g.fillRect(0, 0, E.W, E.H); }

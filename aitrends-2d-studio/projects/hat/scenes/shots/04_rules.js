@@ -55,18 +55,18 @@ registerShot('s12', { draw(g, t, info) {
 // ---------------------------------------------------------------- s13 "Huge fine."
 registerShot('s13', { draw(g, t, info) {
   const huge = rel(info, 25.6) - 0.08, fine = rel(info, 25.9) - 0.04, u = u01(t, info);
-  const c = shopCam({ x: 0.75, y: 2.05, z: lerp(-0.75, -0.45, u), f: 1450, cy: E.H * 0.4 });
+  const c = shopCam({ x: 0.75, y: 2.05, z: lerp(-0.75, -0.45, u), f: 1450, cy: E.H * 0.31 });
   const gulp = prog(t, fine + 0.35, fine + 0.7), dip = Math.sin(gulp * Math.PI) * 6;
   const [sx, sy] = shake(t, 22 * (1 - prog(t, huge + 0.12, huge + 0.45)) * (t > huge + 0.12 ? 1 : 0), 30, 4);
   g.save(); g.translate(sx, sy);
   hatShop(g, c, t, { items: [hatterAt(c, t, { X: 0.85, pose: { ...BP.stand, head: [0, -208 + dip] }, expr: t > fine ? 'shocked' : 'worried', look: [0, 0.8], sweat: 0.3 + 0.7 * prog(t, fine, fine + 0.5), front: true })] });
   // the scroll: slams down rolled, then unrolls toward us off the bottom of frame
-  const cx = 540, cy = 960;
+  const cx = 540, cy = 1080;
   const drop = ease.in(prog(t, huge - 0.15, huge + 0.12)), y0 = lerp(-300, cy - 30, drop), un = ease.out(prog(t, fine, fine + 0.55));
   if (t > huge - 0.15) {
     const w = 640, h = 60 + un * 1400;
     bill(g, cx, y0, w, h, { title: 'FINE', rot: -0.03, lines: 12 });
-    if (un > 0.2) { const k = popK(t, fine + 0.12, 0.3); popAt(g, cx, y0 + 200, k, (g) => outlinedText(g, '£££££', cx, y0 + 200, { size: 130, color: '#c0281e', sw: 16, shadow: false, stroke: '#fbf0d6' })); }
+    if (un > 0.2) { const k = popK(t, fine + 0.12, 0.3); popAt(g, cx, y0 + 150, k, (g) => outlinedText(g, '£££££', cx, y0 + 150, { size: 130, color: '#c0281e', sw: 16, shadow: false, stroke: '#fbf0d6' })); }
     dustBurst(g, cx, y0 + 20, prog(t, huge + 0.12, huge + 0.7), 1.1, '#e8d0a0');
   }
   g.restore();

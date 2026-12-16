@@ -12,7 +12,11 @@
    "id": "s02",
    "start": 2.8,
    "end": 4.9,
-   "scene": "'and Britain could hang you for it.' Cold blue: a forger's quill freezes over a copied stamp, a rope-noose SHADOW swings across the paper on 'hang', one ink drop falls. No gore."
+   "scene": "'and Britain could hang you for it.' Cold blue: a forger's quill freezes over a copied stamp, a rope-noose SHADOW swings across the paper on 'hang', one ink drop falls. No gore.",
+   "amb": {
+    "name": "rain",
+    "gain": -30
+   }
   },
   {
    "id": "s03",
@@ -36,49 +40,81 @@
    "id": "s06",
    "start": 11.1,
    "end": 13.3,
-   "scene": "'Every new hat needed a paper stamp,' establishing: the hat shop, the round Hatter behind his counter licks a little duty ticket."
+   "scene": "'Every new hat needed a paper stamp,' establishing: the hat shop, the round Hatter behind his counter licks a little duty ticket.",
+   "amb": {
+    "name": "rain",
+    "gain": -32
+   }
   },
   {
    "id": "s07",
    "start": 13.3,
    "end": 15.22,
-   "scene": "'glued inside the lining.' Insert: looking down into a hat's silk lining, the Hatter's thumb presses the ticket in, push-in."
+   "scene": "'glued inside the lining.' Insert: looking down into a hat's silk lining, the Hatter's thumb presses the ticket in, push-in.",
+   "amb": {
+    "name": "rain",
+    "gain": -32
+   }
   },
   {
    "id": "s08",
    "start": 15.22,
    "end": 17.95,
-   "scene": "'The fancier the hat, the bigger the tax.' A row of hats grows from a plain cap to a huge plumed top hat; tax tags grow with them, the last one unrolls to the floor."
+   "scene": "'The fancier the hat, the bigger the tax.' A row of hats grows from a plain cap to a huge plumed top hat; tax tags grow with them, the last one unrolls to the floor.",
+   "amb": {
+    "name": "rain",
+    "gain": -32
+   }
   },
   {
    "id": "s09",
    "start": 17.95,
    "end": 19.36,
-   "scene": "'Hat shops needed a licence,' a LICENCE certificate drops onto the shop wall and gets a wax seal."
+   "scene": "'Hat shops needed a licence,' a LICENCE certificate drops onto the shop wall and gets a wax seal.",
+   "amb": {
+    "name": "rain",
+    "gain": -32
+   }
   },
   {
    "id": "s10",
    "start": 19.36,
    "end": 21.45,
-   "scene": "'and a sign over the door:' exterior at dusk, rain: the shop front, bow window glowing with hats; a hanging sign swings down on its bracket."
+   "scene": "'and a sign over the door:' exterior at dusk, rain: the shop front, bow window glowing with hats; a hanging sign swings down on its bracket.",
+   "amb": {
+    "name": "rain",
+    "gain": -27
+   }
   },
   {
    "id": "s11",
    "start": 21.45,
    "end": 23.65,
-   "scene": "'Dealer in Hats by Retail.' Close on the swinging sign; the words paint in one by one on each spoken word."
+   "scene": "'Dealer in Hats by Retail.' Close on the swinging sign; the words paint in one by one on each spoken word.",
+   "amb": {
+    "name": "rain",
+    "gain": -27
+   }
   },
   {
    "id": "s12",
    "start": 23.65,
    "end": 25.4,
-   "scene": "'Sell a hat without a stamp?' Shop: the Taxman bursts in, flips a hat from the shelf, peers in: empty lining."
+   "scene": "'Sell a hat without a stamp?' Shop: the Taxman bursts in, flips a hat from the shelf, peers in: empty lining.",
+   "amb": {
+    "name": "rain",
+    "gain": -32
+   }
   },
   {
    "id": "s13",
    "start": 25.4,
    "end": 26.75,
-   "scene": "'Huge fine.' A long FINE scroll slams onto the counter and unrolls off-frame; the Hatter gulps (sweat drop)."
+   "scene": "'Huge fine.' A long FINE scroll slams onto the counter and unrolls off-frame; the Hatter gulps (sweat drop).",
+   "amb": {
+    "name": "rain",
+    "gain": -32
+   }
   },
   {
    "id": "s14",
@@ -96,37 +132,61 @@
    "id": "s16",
    "start": 28.95,
    "end": 30.52,
-   "scene": "'But fake the stamp?' Dark attic, candle: the hooded Forger copies a stamp with a quill under a magnifier."
+   "scene": "'But fake the stamp?' Dark attic, candle: the hooded Forger copies a stamp with a quill under a magnifier.",
+   "amb": {
+    "name": "rain",
+    "gain": -30
+   }
   },
   {
    "id": "s17",
    "start": 30.52,
    "end": 32.62,
-   "scene": "'That was a hanging crime.' A red DEATH stamp hits a warrant; the noose shadow passes; the candle blows out to dark."
+   "scene": "'That was a hanging crime.' A red DEATH stamp hits a warrant; the noose shadow passes; the candle blows out to dark.",
+   "amb": {
+    "name": "rain",
+    "gain": -30
+   }
   },
   {
    "id": "s18",
    "start": 32.62,
    "end": 34.85,
-   "scene": "'So hat makers tried a trick.' Back in the warm shop, the Hatter taps his nose and winks."
+   "scene": "'So hat makers tried a trick.' Back in the warm shop, the Hatter taps his nose and winks.",
+   "amb": {
+    "name": "rain",
+    "gain": -32
+   }
   },
   {
    "id": "s19",
    "start": 34.85,
    "end": 37.35,
-   "scene": "'They just... stopped calling them hats.' He freezes (comic pause), then rips the HATS sign off the shelf."
+   "scene": "'They just... stopped calling them hats.' He freezes (comic pause), then rips the HATS sign off the shelf.",
+   "amb": {
+    "name": "rain",
+    "gain": -32
+   }
   },
   {
    "id": "s20",
    "start": 37.35,
    "end": 40.1,
-   "scene": "'Caps. Bonnets. Head coverings.' New labels thump onto the hats, one per word: CAPS, BONNETS, HEAD COVERINGS."
+   "scene": "'Caps. Bonnets. Head coverings.' New labels thump onto the hats, one per word: CAPS, BONNETS, HEAD COVERINGS.",
+   "amb": {
+    "name": "rain",
+    "gain": -32
+   }
   },
   {
    "id": "s21",
    "start": 40.1,
    "end": 41.62,
-   "scene": "'Anything but hat.' A big red-crossed 'HAT' sticker; the Hatter grins."
+   "scene": "'Anything but hat.' A big red-crossed 'HAT' sticker; the Hatter grins.",
+   "amb": {
+    "name": "rain",
+    "gain": -32
+   }
   },
   {
    "id": "s22",
@@ -150,7 +210,11 @@
    "id": "s25",
    "start": 47.8,
    "end": 48.9,
-   "scene": "'Nice try.' The smug Taxman tips his tricorn; behind, the Hatter facepalms."
+   "scene": "'Nice try.' The smug Taxman tips his tricorn; behind, the Hatter facepalms.",
+   "amb": {
+    "name": "rain",
+    "gain": -32
+   }
   },
   {
    "id": "s26",
@@ -192,7 +256,11 @@
    "id": "s32",
    "start": 60.82,
    "end": 63.801,
-   "scene": "'And if you do... check inside for the stamp.' Sam turns the hat upside down and peers in; camera pushes to the exact hook framing, so the video loops."
+   "scene": "'And if you do... check inside for the stamp.' Sam turns the hat upside down and peers in; camera pushes to the exact hook framing, so the video loops.",
+   "amb": {
+    "name": "rain",
+    "gain": -32
+   }
   }
  ],
  "music": [
@@ -221,5 +289,657 @@
    "intensity": 0.45
   }
  ],
- "sfx": []
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "whoosh",
+   "gain": -24,
+   "dur": 0.55,
+   "pitch": 0.8
+  },
+  {
+   "t": 0.5,
+   "name": "impact",
+   "gain": 5
+  },
+  {
+   "t": 0.51,
+   "name": "hit",
+   "gain": -3
+  },
+  {
+   "t": 0.78,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 0.97,
+   "name": "hit",
+   "gain": -12
+  },
+  {
+   "t": 2.8,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.5
+  },
+  {
+   "t": 3.62,
+   "name": "impact",
+   "gain": -6,
+   "pitch": 0.7
+  },
+  {
+   "t": 4.28,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 0.6
+  },
+  {
+   "t": 4.9,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 5.05,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.4
+  },
+  {
+   "t": 5.4,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 6.55,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.4,
+   "pitch": 0.8
+  },
+  {
+   "t": 6.97,
+   "name": "impact",
+   "gain": -2
+  },
+  {
+   "t": 6.98,
+   "name": "hit",
+   "gain": -8
+  },
+  {
+   "t": 7.35,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 8.5,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 9.0,
+   "name": "pop",
+   "gain": -11,
+   "pitch": 0.7
+  },
+  {
+   "t": 10.3,
+   "name": "hit",
+   "gain": -6
+  },
+  {
+   "t": 11.1,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 11.45,
+   "name": "pop",
+   "gain": -14
+  },
+  {
+   "t": 12.82,
+   "name": "swish",
+   "gain": -27,
+   "pitch": 1.6
+  },
+  {
+   "t": 13.3,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.5
+  },
+  {
+   "t": 13.81,
+   "name": "hit",
+   "gain": -12
+  },
+  {
+   "t": 15.22,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 15.47,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 15.71,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 15.97,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 16.3,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 16.7,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 0.8
+  },
+  {
+   "t": 16.9,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 0.92
+  },
+  {
+   "t": 17.1,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.04
+  },
+  {
+   "t": 17.28,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.1600000000000001
+  },
+  {
+   "t": 17.53,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.4
+  },
+  {
+   "t": 17.95,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.5
+  },
+  {
+   "t": 18.12,
+   "name": "pop",
+   "gain": -14
+  },
+  {
+   "t": 19.13,
+   "name": "hit",
+   "gain": -10
+  },
+  {
+   "t": 19.36,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.6,
+   "pitch": 0.8
+  },
+  {
+   "t": 19.91,
+   "name": "swish",
+   "gain": -26
+  },
+  {
+   "t": 20.3,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 0.7
+  },
+  {
+   "t": 21.45,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 21.6,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 0.9
+  },
+  {
+   "t": 21.88,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 0.98
+  },
+  {
+   "t": 22.12,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 1.06
+  },
+  {
+   "t": 22.42,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 1.1400000000000001
+  },
+  {
+   "t": 22.74,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 1.22
+  },
+  {
+   "t": 23.65,
+   "name": "whoosh",
+   "gain": -24,
+   "dur": 0.35
+  },
+  {
+   "t": 23.66,
+   "name": "impact",
+   "gain": -12
+  },
+  {
+   "t": 23.97,
+   "name": "hit",
+   "gain": -14
+  },
+  {
+   "t": 24.02,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 24.6,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 24.78,
+   "name": "hit",
+   "gain": -10
+  },
+  {
+   "t": 25.64,
+   "name": "impact",
+   "gain": -2
+  },
+  {
+   "t": 25.65,
+   "name": "hit",
+   "gain": -6
+  },
+  {
+   "t": 25.86,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.5
+  },
+  {
+   "t": 25.98,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 26.5,
+   "name": "pop",
+   "gain": -18,
+   "pitch": 0.5
+  },
+  {
+   "t": 26.75,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.4
+  },
+  {
+   "t": 26.82,
+   "name": "footstep",
+   "gain": -22
+  },
+  {
+   "t": 27.05,
+   "name": "footstep",
+   "gain": -22
+  },
+  {
+   "t": 27.22,
+   "name": "pop",
+   "gain": -18,
+   "pitch": 1.3
+  },
+  {
+   "t": 27.75,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 28.2,
+   "name": "hit",
+   "gain": -6
+  },
+  {
+   "t": 28.32,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 1.4
+  },
+  {
+   "t": 28.95,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.6,
+   "pitch": 0.6
+  },
+  {
+   "t": 29.15,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 31.34,
+   "name": "impact",
+   "gain": 0,
+   "pitch": 0.8
+  },
+  {
+   "t": 31.35,
+   "name": "hit",
+   "gain": -4
+  },
+  {
+   "t": 32.08,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.3,
+   "pitch": 1.5
+  },
+  {
+   "t": 32.62,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 34.12,
+   "name": "pop",
+   "gain": -14,
+   "pitch": 1.5
+  },
+  {
+   "t": 35.75,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 36.5,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.4
+  },
+  {
+   "t": 37.0,
+   "name": "impact",
+   "gain": -8
+  },
+  {
+   "t": 37.01,
+   "name": "hit",
+   "gain": -10
+  },
+  {
+   "t": 37.35,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 37.62,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 38.38,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 39.24,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 40.14,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 40.85,
+   "name": "swish",
+   "gain": -24
+  },
+  {
+   "t": 41.0,
+   "name": "hit",
+   "gain": -10
+  },
+  {
+   "t": 41.62,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.4
+  },
+  {
+   "t": 41.78,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.4,
+   "pitch": 1.2
+  },
+  {
+   "t": 43.3,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 44.63,
+   "name": "swish",
+   "gain": -26
+  },
+  {
+   "t": 44.94,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.9
+  },
+  {
+   "t": 45.01,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.97
+  },
+  {
+   "t": 45.08,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.04
+  },
+  {
+   "t": 45.15,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.11
+  },
+  {
+   "t": 45.22,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 1.1800000000000002
+  },
+  {
+   "t": 45.24,
+   "name": "hit",
+   "gain": -8
+  },
+  {
+   "t": 45.68,
+   "name": "hit",
+   "gain": -8
+  },
+  {
+   "t": 46.12,
+   "name": "hit",
+   "gain": -8
+  },
+  {
+   "t": 46.54,
+   "name": "hit",
+   "gain": -8
+  },
+  {
+   "t": 47.02,
+   "name": "hit",
+   "gain": -8
+  },
+  {
+   "t": 47.8,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 48.18,
+   "name": "pop",
+   "gain": -16
+  },
+  {
+   "t": 48.9,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.4
+  },
+  {
+   "t": 49.3,
+   "name": "riser",
+   "gain": -24,
+   "dur": 0.9
+  },
+  {
+   "t": 49.98,
+   "name": "hit",
+   "gain": -8
+  },
+  {
+   "t": 50.43,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 51.0,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 52.12,
+   "name": "whoosh",
+   "gain": -22,
+   "dur": 0.5,
+   "pitch": 1.3
+  },
+  {
+   "t": 52.66,
+   "name": "whoosh",
+   "gain": -24,
+   "dur": 0.35
+  },
+  {
+   "t": 52.78,
+   "name": "cheer",
+   "gain": -14,
+   "dur": 1.2
+  },
+  {
+   "t": 52.9,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 53.95,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 55.15,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 56.42,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 57.18,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 57.68,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 58.62,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 58.7,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 59.05,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 0.8
+  },
+  {
+   "t": 59.22,
+   "name": "pop",
+   "gain": -10,
+   "pitch": 0.9
+  },
+  {
+   "t": 59.57,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 0.75
+  },
+  {
+   "t": 59.92,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 60.82,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 61.89,
+   "name": "whoosh",
+   "gain": -24,
+   "dur": 0.5
+  }
+ ]
 }

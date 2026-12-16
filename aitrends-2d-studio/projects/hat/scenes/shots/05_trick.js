@@ -37,7 +37,7 @@ const LOOKUP = { head: [4, -210], sh: [0, -176], hip: [0, -100], eF: [30, -150],
 const YANK = { head: [-6, -206], sh: [-4, -172], hip: [0, -100], eF: [24, -150], hF: [20, -130], eB: [-30, -138], hB: [-26, -104], kF: [10, -50], fF: [16, 0], kB: [-8, -50], fB: [-16, 0] };
 registerShot('s19', { draw(g, t, info) {
   const stopped = rel(info, 35.75), hats = rel(info, 36.6) - 0.1, u = u01(t, info);
-  const c = shopCam({ x: lerp(1.25, 1.45, u), y: 2.35, z: lerp(2.15, 2.35, u), f: 1100, cy: E.H * 0.47 });
+  const c = shopCam({ x: lerp(1.25, 1.45, u), y: 2.35, z: lerp(2.15, 2.35, u), f: 1100, cy: E.H * 0.36 });
   const peel = ease.in(prog(t, hats, hats + 0.55));
   const lift = t < stopped ? 0 : ease.inOut(prog(t, stopped, stopped + 0.4));
   const pose = t < stopped ? BP.stand : posesB(t, [[stopped, BP.stand], [stopped + 0.02, LOOKUP], [hats - 0.05, YANK]], 0.18);
@@ -57,13 +57,13 @@ registerShot('s19', { draw(g, t, info) {
 } });
 
 // ---------------------------------------------------------------- s20 "Caps. Bonnets. Head coverings." same top hats, new labels
-const SHELF = [{ x: 300, y: 690, label: 'CAPS', w: 'Caps.', ly: 770 }, { x: 790, y: 690, label: 'BONNETS', w: 'Bonnets.', ly: 770 }, { x: 540, y: 1100, label: 'HEAD COVERINGS', w: 'Head', ly: 1180 }];
+const SHELF = [{ x: 300, y: 560, label: 'CAPS', w: 'Caps.', ly: 640 }, { x: 790, y: 560, label: 'BONNETS', w: 'Bonnets.', ly: 640 }, { x: 540, y: 950, label: 'HEAD COVERINGS', w: 'Head', ly: 1030 }];
 registerShot('s20', { draw(g, t, info) {
   const T = [37.51, 38.27, 39.13].map(w => rel(info, w) - 0.06), u = u01(t, info);
   softShop(g, t, 0.55);
   const z = lerp(1.0, 1.06, u); g.save(); g.translate(540, 900); g.scale(z, z); g.translate(-540, -900);
   // two shelves
-  for (const [y, x0, x1] of [[700, 90, 1000], [1110, 250, 830]]) { g.fillStyle = '#8a5530'; rr(g, x0, y, x1 - x0, 30, 6); g.fill(); g.strokeStyle = INK; g.lineWidth = 6; g.stroke(); g.fillStyle = alpha('#000', 0.25); g.fillRect(x0 + 10, y + 30, x1 - x0 - 20, 14); }
+  for (const [y, x0, x1] of [[570, 90, 1000], [960, 250, 830]]) { g.fillStyle = '#8a5530'; rr(g, x0, y, x1 - x0, 30, 6); g.fill(); g.strokeStyle = INK; g.lineWidth = 6; g.stroke(); g.fillStyle = alpha('#000', 0.25); g.fillRect(x0 + 10, y + 30, x1 - x0 - 20, 14); }
   SHELF.forEach((h, i) => {
     const bump = t > T[i] ? 1 + 0.08 * Math.sin((t - T[i]) * 26) * Math.exp(-(t - T[i]) * 6) : 1;
     g.save(); g.translate(h.x, h.y); g.scale(bump, 1 / bump); topHat(g, 0, 0, 2.0, { col: ['#1e1a24', '#2a3a5a', '#3a2a4a'][i], band: '#8a2a3a', h: 0.9 }); g.restore();
@@ -146,8 +146,12 @@ registerShot('s24', { draw(g, t, info) {
     g.fillStyle = alpha('#8a4a1a', 0.18); g.beginPath(); g.ellipse(h.x, h.y + 8, 170, 24, 0, 0, 7); g.fill();
     const bump = t > T[i] ? 1 - 0.12 * Math.sin(prog(t, T[i], T[i] + 0.2) * Math.PI) : 1;
     g.save(); g.translate(h.x, h.y); g.scale(k, k * bump); anyHat(g, h.kind, 0, 0, h.s, { ...(h.o || {}), t }); g.restore();
-    outlinedText(g, h.label, h.x, h.y + 70, { size: 48, color: '#8a4a1a', sw: 0.01, shadow: false, stroke: '#ffe7b8', a: k });
     taxedMark(g, h.x + 6, h.y - 95, i === 4 ? 1.35 : 1.15, prog(t, T[i], T[i] + 0.14), [-0.2, 0.15, -0.1, 0.18, -0.25][i]);
+  });
+  // labels last, so a hat's ribbon never covers its own label
+  ALL.forEach((h, i) => {
+    const k = popK(t, 0.02 + i * 0.07, 0.3); if (k <= 0) return;
+    outlinedText(g, h.label, h.x, (h.y < 900 ? 640 : 1080) + 70, { size: 48, color: '#8a4a1a', sw: 0.01, shadow: false, stroke: '#ffe7b8', a: k });
   });
   g.restore();
 } });
