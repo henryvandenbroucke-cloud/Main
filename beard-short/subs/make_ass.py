@@ -25,8 +25,10 @@ def ts(t):
     t = max(0, t); h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60
     return f"{h}:{m:02d}:{s:05.2f}"
 YEL, WHT = r"{\c&H3DE1FF&}", r"{\c&HFFFFFF&}"
+SKIP = {"1772"}   # shown big on the calendar right above the caption band: no duplicate caption
 ev = []
 for gi, g in enumerate(groups):
+    if " ".join(clean(y["w"]) for y in g) in SKIP: continue
     g_end = groups[gi + 1][0]["s"] if gi + 1 < len(groups) else g[-1]["e"] + 0.8
     g_end = min(g_end, g[-1]["e"] + 0.6)
     for k, x in enumerate(g):
