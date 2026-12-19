@@ -1,0 +1,541 @@
+{
+ "music": [
+  {
+   "start": 0,
+   "end": 65.29,
+   "mood": "playful"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "name": "impact",
+   "gain": -12
+  },
+  {
+   "t": 0.02,
+   "name": "whoosh",
+   "gain": -24
+  },
+  {
+   "t": 3.5,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 5.06,
+   "name": "pop",
+   "gain": -20
+  },
+  {
+   "t": 6.05,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 8.45,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 9.0,
+   "name": "impact",
+   "gain": -20
+  },
+  {
+   "t": 10.65,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 10.84,
+   "name": "impact",
+   "gain": -20
+  },
+  {
+   "t": 12.2,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 12.94,
+   "name": "pop",
+   "gain": -20
+  },
+  {
+   "t": 13.4,
+   "name": "pop",
+   "gain": -20
+  },
+  {
+   "t": 13.62,
+   "name": "pop",
+   "gain": -20
+  },
+  {
+   "t": 14.3,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 15.42,
+   "name": "hit",
+   "gain": -15
+  },
+  {
+   "t": 16.25,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 18.95,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 19.82,
+   "name": "pop",
+   "gain": -20
+  },
+  {
+   "t": 21.4,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 22.66,
+   "name": "pop",
+   "gain": -20
+  },
+  {
+   "t": 23.55,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 24.9,
+   "name": "footstep",
+   "gain": -24
+  },
+  {
+   "t": 25.4,
+   "name": "footstep",
+   "gain": -24
+  },
+  {
+   "t": 25.7,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 25.9,
+   "name": "footstep",
+   "gain": -24
+  },
+  {
+   "t": 26.4,
+   "name": "footstep",
+   "gain": -24
+  },
+  {
+   "t": 27.8,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 30.6,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 33.4,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 34.1,
+   "name": "pop",
+   "gain": -20
+  },
+  {
+   "t": 36.6,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 39.5,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 41.4,
+   "name": "pop",
+   "gain": -20
+  },
+  {
+   "t": 43.45,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 44.5,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 45.25,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 46.3,
+   "name": "hit",
+   "gain": -15
+  },
+  {
+   "t": 46.95,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 47.4,
+   "name": "pop",
+   "gain": -20
+  },
+  {
+   "t": 50.32,
+   "name": "pop",
+   "gain": -20
+  },
+  {
+   "t": 51.5,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 52.75,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 55.22,
+   "name": "pop",
+   "gain": -20
+  },
+  {
+   "t": 56.15,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 57.26,
+   "name": "pop",
+   "gain": -20
+  },
+  {
+   "t": 58.45,
+   "name": "swish",
+   "gain": -29
+  },
+  {
+   "t": 58.52,
+   "name": "pop",
+   "gain": -20
+  },
+  {
+   "t": 59.6,
+   "name": "swish",
+   "gain": -29
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 3.55,
+   "dur": 3.55,
+   "scene": "hook: Vespasian holds a gold coin under Titus's nose",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s02",
+   "start": 3.55,
+   "end": 6.1,
+   "dur": 2.55,
+   "scene": "public latrine, toilet tax",
+   "amb": {
+    "name": "murmur",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s03",
+   "start": 6.1,
+   "end": 8.5,
+   "dur": 2.4,
+   "scene": "Rome street AD 70",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s04",
+   "start": 8.5,
+   "end": 10.7,
+   "dur": 2.2,
+   "scene": "Vespasian, empty treasury",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s05",
+   "start": 10.7,
+   "end": 12.25,
+   "dur": 1.55,
+   "scene": "a LOT of cash dream",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s06",
+   "start": 12.25,
+   "end": 14.35,
+   "dur": 2.1,
+   "scene": "Taxman stamps new taxes",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s07",
+   "start": 14.35,
+   "end": 16.3,
+   "dur": 1.95,
+   "scene": "even on the public urinals",
+   "amb": {
+    "name": "murmur",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s08",
+   "start": 16.3,
+   "end": 19.0,
+   "dur": 2.7,
+   "scene": "Sam: how do toilets make money?",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s09",
+   "start": 19.0,
+   "end": 21.45,
+   "dur": 2.45,
+   "scene": "old pee was useful: jar",
+   "amb": {
+    "name": "murmur",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s10",
+   "start": 21.45,
+   "end": 23.6,
+   "dur": 2.15,
+   "scene": "ammonia molecule",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s11",
+   "start": 23.6,
+   "end": 25.75,
+   "dur": 2.15,
+   "scene": "fullers stomping in tubs",
+   "amb": {
+    "name": "murmur",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s12",
+   "start": 25.75,
+   "end": 27.85,
+   "dur": 2.1,
+   "scene": "toga grey to white",
+   "amb": {
+    "name": "murmur",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s13",
+   "start": 27.85,
+   "end": 30.65,
+   "dur": 2.8,
+   "scene": "who paid? Taxman puzzled",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s14",
+   "start": 30.65,
+   "end": 33.45,
+   "dur": 2.8,
+   "scene": "ancient writers shrug, blank scroll",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s15",
+   "start": 33.45,
+   "end": 36.65,
+   "dur": 3.2,
+   "scene": "Titus disgusted",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s16",
+   "start": 36.65,
+   "end": 39.55,
+   "dur": 2.9,
+   "scene": "Suetonius writing",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s17",
+   "start": 39.55,
+   "end": 43.5,
+   "dur": 3.95,
+   "scene": "coin under Titus nose",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s18",
+   "start": 43.5,
+   "end": 44.55,
+   "dur": 1.05,
+   "scene": "Does it smell? close",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s19",
+   "start": 44.55,
+   "end": 45.3,
+   "dur": 0.75,
+   "scene": "No.",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s20",
+   "start": 45.3,
+   "end": 47.0,
+   "dur": 1.7,
+   "scene": "Yet it comes from urine",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s21",
+   "start": 47.0,
+   "end": 51.55,
+   "dur": 4.55,
+   "scene": "pecunia non olet plaque, came later",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s22",
+   "start": 51.55,
+   "end": 52.8,
+   "dur": 1.25,
+   "scene": "map Rome to Paris",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s23",
+   "start": 52.8,
+   "end": 56.2,
+   "dur": 3.4,
+   "scene": "Paris vespasienne",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s24",
+   "start": 56.2,
+   "end": 58.5,
+   "dur": 2.3,
+   "scene": "Italy vespasiano",
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s25",
+   "start": 58.5,
+   "end": 59.65,
+   "dur": 1.15,
+   "scene": "named after him: portrait",
+   "amb": {
+    "name": "city",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s26",
+   "start": 59.65,
+   "end": 65.29,
+   "dur": 5.64,
+   "scene": "loop push back to frame 0",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  }
+ ],
+ "title": "Rome Taxed Its Toilets",
+ "duration": 65.29
+}
