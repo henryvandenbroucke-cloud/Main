@@ -1,0 +1,166 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter Display Black,108,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,1,0,1,8,4,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.30,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}YOU'RE {\c&HFFFFFF&}GOING {\c&HFFFFFF&}TO
+Dialogue: 0,0:00:00.30,0:00:00.44,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}YOU'RE {\c&H3DE1FF&}GOING {\c&HFFFFFF&}TO
+Dialogue: 0,0:00:00.44,0:00:00.64,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}YOU'RE {\c&HFFFFFF&}GOING {\c&H3DE1FF&}TO
+Dialogue: 0,0:00:00.64,0:00:00.90,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}YAWN {\c&HFFFFFF&}BEFORE
+Dialogue: 0,0:00:00.90,0:00:01.24,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}YAWN {\c&H3DE1FF&}BEFORE
+Dialogue: 0,0:00:01.24,0:00:01.46,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}THIS {\c&HFFFFFF&}VIDEO {\c&HFFFFFF&}ENDS
+Dialogue: 0,0:00:01.46,0:00:01.70,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}THIS {\c&H3DE1FF&}VIDEO {\c&HFFFFFF&}ENDS
+Dialogue: 0,0:00:01.70,0:00:02.42,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}THIS {\c&HFFFFFF&}VIDEO {\c&H3DE1FF&}ENDS
+Dialogue: 0,0:00:02.42,0:00:02.70,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}DON'T {\c&HFFFFFF&}FIGHT {\c&HFFFFFF&}IT
+Dialogue: 0,0:00:02.70,0:00:02.90,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}DON'T {\c&H3DE1FF&}FIGHT {\c&HFFFFFF&}IT
+Dialogue: 0,0:00:02.90,0:00:03.54,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}DON'T {\c&HFFFFFF&}FIGHT {\c&H3DE1FF&}IT
+Dialogue: 0,0:00:03.54,0:00:03.82,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}SCIENTISTS
+Dialogue: 0,0:00:03.82,0:00:04.26,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}TESTED {\c&HFFFFFF&}THIS
+Dialogue: 0,0:00:04.26,0:00:04.96,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}TESTED {\c&H3DE1FF&}THIS
+Dialogue: 0,0:00:04.96,0:00:05.06,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}THEY {\c&HFFFFFF&}SHOWED
+Dialogue: 0,0:00:05.06,0:00:05.28,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}THEY {\c&H3DE1FF&}SHOWED
+Dialogue: 0,0:00:05.28,0:00:05.50,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}PEOPLE {\c&HFFFFFF&}A {\c&HFFFFFF&}VIDEO
+Dialogue: 0,0:00:05.50,0:00:05.70,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}PEOPLE {\c&H3DE1FF&}A {\c&HFFFFFF&}VIDEO
+Dialogue: 0,0:00:05.70,0:00:05.92,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}PEOPLE {\c&HFFFFFF&}A {\c&H3DE1FF&}VIDEO
+Dialogue: 0,0:00:05.92,0:00:06.18,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}OF {\c&HFFFFFF&}SOMEONE
+Dialogue: 0,0:00:06.18,0:00:06.48,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}OF {\c&H3DE1FF&}SOMEONE
+Dialogue: 0,0:00:06.48,0:00:07.04,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}YAWNING
+Dialogue: 0,0:00:07.04,0:00:07.42,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}OVER {\c&HFFFFFF&}AND {\c&HFFFFFF&}OVER
+Dialogue: 0,0:00:07.42,0:00:07.70,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}OVER {\c&H3DE1FF&}AND {\c&HFFFFFF&}OVER
+Dialogue: 0,0:00:07.70,0:00:08.44,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}OVER {\c&HFFFFFF&}AND {\c&H3DE1FF&}OVER
+Dialogue: 0,0:00:08.44,0:00:08.58,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}MORE {\c&HFFFFFF&}THAN {\c&HFFFFFF&}HALF
+Dialogue: 0,0:00:08.58,0:00:08.80,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}MORE {\c&H3DE1FF&}THAN {\c&HFFFFFF&}HALF
+Dialogue: 0,0:00:08.80,0:00:09.02,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}MORE {\c&HFFFFFF&}THAN {\c&H3DE1FF&}HALF
+Dialogue: 0,0:00:09.02,0:00:09.18,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}OF {\c&HFFFFFF&}THEM {\c&HFFFFFF&}STARTED
+Dialogue: 0,0:00:09.18,0:00:09.34,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}OF {\c&H3DE1FF&}THEM {\c&HFFFFFF&}STARTED
+Dialogue: 0,0:00:09.34,0:00:09.64,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}OF {\c&HFFFFFF&}THEM {\c&H3DE1FF&}STARTED
+Dialogue: 0,0:00:09.64,0:00:10.10,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}YAWNING {\c&HFFFFFF&}TOO
+Dialogue: 0,0:00:10.10,0:00:10.64,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}YAWNING {\c&H3DE1FF&}TOO
+Dialogue: 0,0:00:10.64,0:00:10.84,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}YOU {\c&HFFFFFF&}DON'T {\c&HFFFFFF&}EVEN
+Dialogue: 0,0:00:10.84,0:00:10.98,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}YOU {\c&H3DE1FF&}DON'T {\c&HFFFFFF&}EVEN
+Dialogue: 0,0:00:10.98,0:00:11.16,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}YOU {\c&HFFFFFF&}DON'T {\c&H3DE1FF&}EVEN
+Dialogue: 0,0:00:11.16,0:00:11.34,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}HAVE {\c&HFFFFFF&}TO {\c&HFFFFFF&}SEE
+Dialogue: 0,0:00:11.34,0:00:11.48,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}HAVE {\c&H3DE1FF&}TO {\c&HFFFFFF&}SEE
+Dialogue: 0,0:00:11.48,0:00:11.72,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}HAVE {\c&HFFFFFF&}TO {\c&H3DE1FF&}SEE
+Dialogue: 0,0:00:11.72,0:00:12.20,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}IT
+Dialogue: 0,0:00:12.20,0:00:12.34,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}IN {\c&HFFFFFF&}ANOTHER {\c&HFFFFFF&}TEST
+Dialogue: 0,0:00:12.34,0:00:12.62,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}IN {\c&H3DE1FF&}ANOTHER {\c&HFFFFFF&}TEST
+Dialogue: 0,0:00:12.62,0:00:13.14,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}IN {\c&HFFFFFF&}ANOTHER {\c&H3DE1FF&}TEST
+Dialogue: 0,0:00:13.14,0:00:13.26,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}PEOPLE {\c&HFFFFFF&}JUST
+Dialogue: 0,0:00:13.26,0:00:13.52,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}PEOPLE {\c&H3DE1FF&}JUST
+Dialogue: 0,0:00:13.52,0:00:13.90,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}READ {\c&HFFFFFF&}ABOUT
+Dialogue: 0,0:00:13.90,0:00:14.18,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}READ {\c&H3DE1FF&}ABOUT
+Dialogue: 0,0:00:14.18,0:00:14.86,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}YAWNING
+Dialogue: 0,0:00:14.86,0:00:15.20,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}THREE {\c&HFFFFFF&}OUT {\c&HFFFFFF&}OF
+Dialogue: 0,0:00:15.20,0:00:15.40,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}THREE {\c&H3DE1FF&}OUT {\c&HFFFFFF&}OF
+Dialogue: 0,0:00:15.40,0:00:15.50,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}THREE {\c&HFFFFFF&}OUT {\c&H3DE1FF&}OF
+Dialogue: 0,0:00:15.50,0:00:15.88,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}FOUR {\c&HFFFFFF&}YAWNED
+Dialogue: 0,0:00:15.88,0:00:16.50,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}FOUR {\c&H3DE1FF&}YAWNED
+Dialogue: 0,0:00:16.50,0:00:16.68,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}OR {\c&HFFFFFF&}FELT {\c&HFFFFFF&}THE
+Dialogue: 0,0:00:16.68,0:00:16.90,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}OR {\c&H3DE1FF&}FELT {\c&HFFFFFF&}THE
+Dialogue: 0,0:00:16.90,0:00:17.06,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}OR {\c&HFFFFFF&}FELT {\c&H3DE1FF&}THE
+Dialogue: 0,0:00:17.06,0:00:17.74,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}URGE
+Dialogue: 0,0:00:17.74,0:00:17.94,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}SO {\c&HFFFFFF&}WHY {\c&HFFFFFF&}IS
+Dialogue: 0,0:00:17.94,0:00:18.24,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}SO {\c&H3DE1FF&}WHY {\c&HFFFFFF&}IS
+Dialogue: 0,0:00:18.24,0:00:18.42,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}SO {\c&HFFFFFF&}WHY {\c&H3DE1FF&}IS
+Dialogue: 0,0:00:18.42,0:00:18.54,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}A {\c&HFFFFFF&}YAWN
+Dialogue: 0,0:00:18.54,0:00:18.82,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}A {\c&H3DE1FF&}YAWN
+Dialogue: 0,0:00:18.82,0:00:19.98,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}CONTAGIOUS?
+Dialogue: 0,0:00:19.98,0:00:20.18,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}ONE {\c&HFFFFFF&}LEADING
+Dialogue: 0,0:00:20.18,0:00:20.38,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}ONE {\c&H3DE1FF&}LEADING
+Dialogue: 0,0:00:20.38,0:00:21.20,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}THEORY
+Dialogue: 0,0:00:21.20,0:00:21.56,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}YAWNING {\c&HFFFFFF&}COOLS
+Dialogue: 0,0:00:21.56,0:00:22.02,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}YAWNING {\c&H3DE1FF&}COOLS
+Dialogue: 0,0:00:22.02,0:00:22.14,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}YOUR {\c&HFFFFFF&}BRAIN
+Dialogue: 0,0:00:22.14,0:00:22.94,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}YOUR {\c&H3DE1FF&}BRAIN
+Dialogue: 0,0:00:22.94,0:00:23.06,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}AND {\c&HFFFFFF&}WHO {\c&HFFFFFF&}YOU
+Dialogue: 0,0:00:23.06,0:00:23.18,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}AND {\c&H3DE1FF&}WHO {\c&HFFFFFF&}YOU
+Dialogue: 0,0:00:23.18,0:00:23.36,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}AND {\c&HFFFFFF&}WHO {\c&H3DE1FF&}YOU
+Dialogue: 0,0:00:23.36,0:00:23.56,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}CATCH {\c&HFFFFFF&}IT {\c&HFFFFFF&}FROM
+Dialogue: 0,0:00:23.56,0:00:23.76,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}CATCH {\c&H3DE1FF&}IT {\c&HFFFFFF&}FROM
+Dialogue: 0,0:00:23.76,0:00:23.98,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}CATCH {\c&HFFFFFF&}IT {\c&H3DE1FF&}FROM
+Dialogue: 0,0:00:23.98,0:00:24.18,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}SAYS {\c&HFFFFFF&}A {\c&HFFFFFF&}LOT
+Dialogue: 0,0:00:24.18,0:00:24.36,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}SAYS {\c&H3DE1FF&}A {\c&HFFFFFF&}LOT
+Dialogue: 0,0:00:24.36,0:00:24.98,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}SAYS {\c&HFFFFFF&}A {\c&H3DE1FF&}LOT
+Dialogue: 0,0:00:24.98,0:00:25.12,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}YOU {\c&HFFFFFF&}CATCH {\c&HFFFFFF&}YAWNS
+Dialogue: 0,0:00:25.12,0:00:25.32,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}YOU {\c&H3DE1FF&}CATCH {\c&HFFFFFF&}YAWNS
+Dialogue: 0,0:00:25.32,0:00:26.04,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}YOU {\c&HFFFFFF&}CATCH {\c&H3DE1FF&}YAWNS
+Dialogue: 0,0:00:26.04,0:00:26.04,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}MOST {\c&HFFFFFF&}FROM
+Dialogue: 0,0:00:26.04,0:00:26.30,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}MOST {\c&H3DE1FF&}FROM
+Dialogue: 0,0:00:26.30,0:00:27.08,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}FAMILY
+Dialogue: 0,0:00:27.08,0:00:27.24,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}THEN {\c&HFFFFFF&}FRIENDS
+Dialogue: 0,0:00:27.24,0:00:28.04,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}THEN {\c&H3DE1FF&}FRIENDS
+Dialogue: 0,0:00:28.04,0:00:28.18,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}THEN {\c&HFFFFFF&}PEOPLE {\c&HFFFFFF&}YOU
+Dialogue: 0,0:00:28.18,0:00:28.42,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}THEN {\c&H3DE1FF&}PEOPLE {\c&HFFFFFF&}YOU
+Dialogue: 0,0:00:28.42,0:00:28.62,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}THEN {\c&HFFFFFF&}PEOPLE {\c&H3DE1FF&}YOU
+Dialogue: 0,0:00:28.62,0:00:28.82,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}BARELY {\c&HFFFFFF&}KNOW
+Dialogue: 0,0:00:28.82,0:00:29.68,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}BARELY {\c&H3DE1FF&}KNOW
+Dialogue: 0,0:00:29.68,0:00:30.02,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}STRANGERS {\c&HFFFFFF&}COME
+Dialogue: 0,0:00:30.02,0:00:30.28,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}STRANGERS {\c&H3DE1FF&}COME
+Dialogue: 0,0:00:30.28,0:00:31.28,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}LAST
+Dialogue: 0,0:00:31.28,0:00:31.34,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}LITTLE {\c&HFFFFFF&}KIDS
+Dialogue: 0,0:00:31.34,0:00:31.62,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}LITTLE {\c&H3DE1FF&}KIDS
+Dialogue: 0,0:00:31.62,0:00:31.96,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}DON'T {\c&HFFFFFF&}CATCH
+Dialogue: 0,0:00:31.96,0:00:32.16,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}DON'T {\c&H3DE1FF&}CATCH
+Dialogue: 0,0:00:32.16,0:00:32.50,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}YAWNS {\c&HFFFFFF&}AT {\c&HFFFFFF&}ALL
+Dialogue: 0,0:00:32.50,0:00:32.56,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}YAWNS {\c&H3DE1FF&}AT {\c&HFFFFFF&}ALL
+Dialogue: 0,0:00:32.56,0:00:33.00,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}YAWNS {\c&HFFFFFF&}AT {\c&H3DE1FF&}ALL
+Dialogue: 0,0:00:33.00,0:00:33.24,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}UNTIL {\c&HFFFFFF&}THEY'RE
+Dialogue: 0,0:00:33.24,0:00:33.42,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}UNTIL {\c&H3DE1FF&}THEY'RE
+Dialogue: 0,0:00:33.42,0:00:33.62,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}ABOUT {\c&HFFFFFF&}FOUR
+Dialogue: 0,0:00:33.62,0:00:34.38,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}ABOUT {\c&H3DE1FF&}FOUR
+Dialogue: 0,0:00:34.38,0:00:34.52,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}BUT {\c&HFFFFFF&}IN {\c&HFFFFFF&}ONE
+Dialogue: 0,0:00:34.52,0:00:34.66,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}BUT {\c&H3DE1FF&}IN {\c&HFFFFFF&}ONE
+Dialogue: 0,0:00:34.66,0:00:34.86,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}BUT {\c&HFFFFFF&}IN {\c&H3DE1FF&}ONE
+Dialogue: 0,0:00:34.86,0:00:35.20,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}STUDY
+Dialogue: 0,0:00:35.20,0:00:35.94,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}TWENTY-ONE {\c&HFFFFFF&}OUT
+Dialogue: 0,0:00:35.94,0:00:36.20,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}TWENTY-ONE {\c&H3DE1FF&}OUT
+Dialogue: 0,0:00:36.20,0:00:36.32,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}OF {\c&HFFFFFF&}TWENTY-NINE
+Dialogue: 0,0:00:36.32,0:00:36.90,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}OF {\c&H3DE1FF&}TWENTY-NINE
+Dialogue: 0,0:00:36.90,0:00:37.38,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}DOGS {\c&HFFFFFF&}CAUGHT {\c&HFFFFFF&}A
+Dialogue: 0,0:00:37.38,0:00:37.72,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}DOGS {\c&H3DE1FF&}CAUGHT {\c&HFFFFFF&}A
+Dialogue: 0,0:00:37.72,0:00:37.84,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}DOGS {\c&HFFFFFF&}CAUGHT {\c&H3DE1FF&}A
+Dialogue: 0,0:00:37.84,0:00:38.20,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}HUMAN'S {\c&HFFFFFF&}YAWN
+Dialogue: 0,0:00:38.20,0:00:38.96,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}HUMAN'S {\c&H3DE1FF&}YAWN
+Dialogue: 0,0:00:38.96,0:00:39.14,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}HERE'S {\c&HFFFFFF&}A {\c&HFFFFFF&}TRICK
+Dialogue: 0,0:00:39.14,0:00:39.24,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}HERE'S {\c&H3DE1FF&}A {\c&HFFFFFF&}TRICK
+Dialogue: 0,0:00:39.24,0:00:39.82,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}HERE'S {\c&HFFFFFF&}A {\c&H3DE1FF&}TRICK
+Dialogue: 0,0:00:39.82,0:00:39.90,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}NEXT {\c&HFFFFFF&}TIME {\c&HFFFFFF&}YOU
+Dialogue: 0,0:00:39.90,0:00:40.14,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}NEXT {\c&H3DE1FF&}TIME {\c&HFFFFFF&}YOU
+Dialogue: 0,0:00:40.14,0:00:40.32,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}NEXT {\c&HFFFFFF&}TIME {\c&H3DE1FF&}YOU
+Dialogue: 0,0:00:40.32,0:00:40.96,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}YAWN
+Dialogue: 0,0:00:40.96,0:00:41.12,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}CLENCH {\c&HFFFFFF&}YOUR
+Dialogue: 0,0:00:41.12,0:00:41.30,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}CLENCH {\c&H3DE1FF&}YOUR
+Dialogue: 0,0:00:41.30,0:00:42.04,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}TEETH
+Dialogue: 0,0:00:42.04,0:00:42.14,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}IT {\c&HFFFFFF&}FEELS {\c&HFFFFFF&}LIKE
+Dialogue: 0,0:00:42.14,0:00:42.34,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}IT {\c&H3DE1FF&}FEELS {\c&HFFFFFF&}LIKE
+Dialogue: 0,0:00:42.34,0:00:42.54,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}IT {\c&HFFFFFF&}FEELS {\c&H3DE1FF&}LIKE
+Dialogue: 0,0:00:42.54,0:00:42.74,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}YOU'RE {\c&HFFFFFF&}STUCK
+Dialogue: 0,0:00:42.74,0:00:43.08,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}YOU'RE {\c&H3DE1FF&}STUCK
+Dialogue: 0,0:00:43.08,0:00:44.20,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}MID-YAWN
+Dialogue: 0,0:00:44.20,0:00:44.32,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}SO {\c&HFFFFFF&}BE {\c&HFFFFFF&}HONEST
+Dialogue: 0,0:00:44.32,0:00:44.46,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}SO {\c&H3DE1FF&}BE {\c&HFFFFFF&}HONEST
+Dialogue: 0,0:00:44.46,0:00:45.06,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}SO {\c&HFFFFFF&}BE {\c&H3DE1FF&}HONEST
+Dialogue: 0,0:00:45.06,0:00:45.16,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}DID {\c&HFFFFFF&}YOU {\c&HFFFFFF&}YAWN?
+Dialogue: 0,0:00:45.16,0:00:45.32,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}DID {\c&H3DE1FF&}YOU {\c&HFFFFFF&}YAWN?
+Dialogue: 0,0:00:45.32,0:00:45.98,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}DID {\c&HFFFFFF&}YOU {\c&H3DE1FF&}YAWN?
+Dialogue: 0,0:00:45.98,0:00:46.20,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}COMMENT {\c&HFFFFFF&}YES {\c&HFFFFFF&}IF
+Dialogue: 0,0:00:46.20,0:00:46.56,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}COMMENT {\c&H3DE1FF&}YES {\c&HFFFFFF&}IF
+Dialogue: 0,0:00:46.56,0:00:46.80,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}COMMENT {\c&HFFFFFF&}YES {\c&H3DE1FF&}IF
+Dialogue: 0,0:00:46.80,0:00:46.92,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}YOU {\c&HFFFFFF&}DID
+Dialogue: 0,0:00:46.92,0:00:47.46,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}YOU {\c&H3DE1FF&}DID
+Dialogue: 0,0:00:47.46,0:00:47.58,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}AND {\c&HFFFFFF&}IF {\c&HFFFFFF&}YOU
+Dialogue: 0,0:00:47.58,0:00:47.66,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}AND {\c&H3DE1FF&}IF {\c&HFFFFFF&}YOU
+Dialogue: 0,0:00:47.66,0:00:47.80,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}AND {\c&HFFFFFF&}IF {\c&H3DE1FF&}YOU
+Dialogue: 0,0:00:47.80,0:00:48.46,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}DIDN'T
+Dialogue: 0,0:00:48.46,0:00:48.70,Cap,,0,0,0,,{\pos(540,1340)}{\fscx78\fscy78\t(0,110,\fscx100\fscy100)}{\c&H3DE1FF&}WATCH {\c&HFFFFFF&}IT {\c&HFFFFFF&}AGAIN
+Dialogue: 0,0:00:48.70,0:00:48.86,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}WATCH {\c&H3DE1FF&}IT {\c&HFFFFFF&}AGAIN
+Dialogue: 0,0:00:48.86,0:00:49.68,Cap,,0,0,0,,{\pos(540,1340)}{\c&HFFFFFF&}WATCH {\c&HFFFFFF&}IT {\c&H3DE1FF&}AGAIN

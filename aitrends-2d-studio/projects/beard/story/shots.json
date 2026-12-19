@@ -1,0 +1,529 @@
+{
+ "title": "Russia Taxed Beards",
+ "duration": 54.03,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 1.25,
+   "scene": "HOOK. Boom + fast push from frame 0: macro of the copper beard token held up in the Merchant's fingers, his huge beard behind it, Moscow gate soft behind.",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s02",
+   "start": 1.25,
+   "end": 4.2,
+   "scene": "Wider: the Merchant at the snowy city gate shows the token to the Gate Guard; on 'BEARD' his beard gets a ring pop and the token flashes.",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s03",
+   "start": 4.2,
+   "end": 7.75,
+   "scene": "Europe map: 1698 badge pops; Peter's carriage rides the dashed route from Vienna home to Moscow (star)."
+  },
+  {
+   "id": "s04",
+   "start": 7.75,
+   "end": 10.7,
+   "scene": "Moscow street: Peter (green uniform, tricorn) squints at three boyars with enormous beards and fur hats; on 'old-fashioned' a sour face.",
+   "amb": {
+    "name": "murmur",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s05",
+   "start": 10.7,
+   "end": 12.45,
+   "scene": "Palace reception hall, chandeliers, guests in kaftans with big beards; Peter enters arms wide.",
+   "amb": {
+    "name": "murmur",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s06",
+   "start": 12.45,
+   "end": 13.8,
+   "scene": "Peter whips out a giant straight razor: gleam; the room freezes, boyars shocked.",
+   "amb": {
+    "name": "murmur",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s07",
+   "start": 13.8,
+   "end": 15.85,
+   "scene": "Swipe, swipe: beards fall off the boyars one after another.",
+   "amb": {
+    "name": "murmur",
+    "gain": -33
+   }
+  },
+  {
+   "id": "s08",
+   "start": 15.85,
+   "end": 17.05,
+   "scene": "'Himself.' Peter beams holding the razor, beard tufts on the floor; bare-faced boyars stunned.",
+   "amb": {
+    "name": "murmur",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s09",
+   "start": 17.05,
+   "end": 18.7,
+   "scene": "Decree on a desk: lines write, wax seal slams on 'tax'.",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s10",
+   "start": 18.7,
+   "end": 21.45,
+   "scene": "Merchant beside a tall stack of silver rubles dropping in (no number).",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s11",
+   "start": 21.45,
+   "end": 23.0,
+   "scene": "Courtier beside a smaller stack.",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s12",
+   "start": 23.0,
+   "end": 25.7,
+   "scene": "Peasant at the gate flicks a kopeck to the Guard each time he walks in: three flicks.",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s13",
+   "start": 25.7,
+   "end": 28.1,
+   "scene": "Merchant pays the Guard a ruble; on 'this' the token spins up toward camera.",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s14",
+   "start": 28.1,
+   "end": 31.9,
+   "scene": "Token macro: copper shine; on 'stamped' the ДЕНГИ ВЗЯТЫ letters underline.",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s15",
+   "start": 31.9,
+   "end": 34.3,
+   "scene": "The token turns edge-on; on 'edge' the edge glints.",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s16",
+   "start": 34.3,
+   "end": 36.5,
+   "scene": "Edge-on band crawls with БОРОДА ЛИШНЯЯ ТЯГОТА; the Merchant (inset) gasps, offended.",
+   "amb": {
+    "name": "roomtone",
+    "gain": -34
+   }
+  },
+  {
+   "id": "s17",
+   "start": 36.5,
+   "end": 38.75,
+   "scene": "Market square: a bearded man crosses his arms and shakes his head (refuses).",
+   "amb": {
+    "name": "city",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s18",
+   "start": 38.75,
+   "end": 40.75,
+   "scene": "The Policeman steps in with a razor: gleam; the man hides his beard in his scarf.",
+   "amb": {
+    "name": "city",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s19",
+   "start": 40.75,
+   "end": 42.15,
+   "scene": "'In public.' Crowd faces pop in around, pointing and laughing.",
+   "amb": {
+    "name": "murmur",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s20",
+   "start": 42.15,
+   "end": 43.95,
+   "scene": "Treasury vault: chest opens on 'money', a tiny coin pile inside; magnifier on 'Tiny'.",
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s21",
+   "start": 43.95,
+   "end": 45.3,
+   "scene": "'A total flop.' Peter facepalms beside the chest.",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s22",
+   "start": 45.3,
+   "end": 48.05,
+   "scene": "Calendar flips fast from 1705 to 1772."
+  },
+  {
+   "id": "s23",
+   "start": 48.05,
+   "end": 50.95,
+   "scene": "Peter's portrait in a gilt frame, 1725 under it; a timeline bar fills 1725 to 1772; black ribbon on 'died'.",
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s24",
+   "start": 50.95,
+   "end": 54.03,
+   "scene": "Back at the gate: the Merchant pulls the token from his kaftan and the camera pushes in to the exact frame 0 (loop).",
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 54.03,
+   "mood": "playful"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "impact",
+   "gain": 3
+  },
+  {
+   "t": 0.0,
+   "name": "whoosh",
+   "gain": -24,
+   "dur": 0.5,
+   "pitch": 0.8
+  },
+  {
+   "t": 0.01,
+   "name": "hit",
+   "gain": -4
+  },
+  {
+   "t": 1.25,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 3.14,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 0.7
+  },
+  {
+   "t": 3.16,
+   "name": "hit",
+   "gain": -9
+  },
+  {
+   "t": 4.2,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.45
+  },
+  {
+   "t": 4.44,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.8
+  },
+  {
+   "t": 5.72,
+   "name": "pop",
+   "gain": -19,
+   "pitch": 0.9
+  },
+  {
+   "t": 7.75,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 9.5,
+   "name": "pop",
+   "gain": -19,
+   "pitch": 0.8
+  },
+  {
+   "t": 10.7,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.45
+  },
+  {
+   "t": 12.45,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 13.18,
+   "name": "hit",
+   "gain": -9
+  },
+  {
+   "t": 13.8,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 13.94,
+   "name": "swish",
+   "gain": -25,
+   "pitch": 1.1
+  },
+  {
+   "t": 14.64,
+   "name": "swish",
+   "gain": -25
+  },
+  {
+   "t": 15.2,
+   "name": "swish",
+   "gain": -25,
+   "pitch": 0.9
+  },
+  {
+   "t": 15.85,
+   "name": "pop",
+   "gain": -18,
+   "pitch": 0.8
+  },
+  {
+   "t": 17.05,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.45
+  },
+  {
+   "t": 17.84,
+   "name": "impact",
+   "gain": -4,
+   "pitch": 0.8
+  },
+  {
+   "t": 17.85,
+   "name": "hit",
+   "gain": -6
+  },
+  {
+   "t": 18.7,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 19.82,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 0.8
+  },
+  {
+   "t": 21.45,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 22.14,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 0.9
+  },
+  {
+   "t": 23.0,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.45
+  },
+  {
+   "t": 23.82,
+   "name": "pop",
+   "gain": -18,
+   "pitch": 1.2
+  },
+  {
+   "t": 25.7,
+   "name": "whoosh",
+   "gain": -24,
+   "dur": 0.7,
+   "pitch": 0.9
+  },
+  {
+   "t": 28.1,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 29.48,
+   "name": "hit",
+   "gain": -6
+  },
+  {
+   "t": 29.96,
+   "name": "pop",
+   "gain": -18,
+   "pitch": 0.8
+  },
+  {
+   "t": 31.9,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.6
+  },
+  {
+   "t": 34.3,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 36.5,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 36.62,
+   "name": "pop",
+   "gain": -17,
+   "pitch": 0.7
+  },
+  {
+   "t": 38.75,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.45
+  },
+  {
+   "t": 39.7,
+   "name": "swish",
+   "gain": -24
+  },
+  {
+   "t": 40.75,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 42.15,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.45
+  },
+  {
+   "t": 43.28,
+   "name": "pop",
+   "gain": -16,
+   "pitch": 1.3
+  },
+  {
+   "t": 43.95,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 44.56,
+   "name": "hit",
+   "gain": -10,
+   "pitch": 0.8
+  },
+  {
+   "t": 45.3,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.45
+  },
+  {
+   "t": 46.74,
+   "name": "impact",
+   "gain": -4,
+   "pitch": 0.8
+  },
+  {
+   "t": 46.75,
+   "name": "hit",
+   "gain": -6
+  },
+  {
+   "t": 48.05,
+   "name": "swish",
+   "gain": -30
+  },
+  {
+   "t": 50.24,
+   "name": "pop",
+   "gain": -20,
+   "pitch": 0.7
+  },
+  {
+   "t": 50.95,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.5
+  },
+  {
+   "t": 52.85,
+   "name": "whoosh",
+   "gain": -27,
+   "dur": 0.6,
+   "pitch": 0.9
+  }
+ ]
+}

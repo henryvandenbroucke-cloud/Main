@@ -1,0 +1,830 @@
+{
+ "source": "whisper:small+script",
+ "words": [
+  {
+   "word": "Fake",
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "word": "the",
+   "start": 0.26,
+   "end": 0.5
+  },
+  {
+   "word": "tiny",
+   "start": 0.5,
+   "end": 0.84
+  },
+  {
+   "word": "stamp",
+   "start": 0.84,
+   "end": 1.36
+  },
+  {
+   "word": "inside",
+   "start": 1.36,
+   "end": 1.78
+  },
+  {
+   "word": "this",
+   "start": 1.78,
+   "end": 2.08
+  },
+  {
+   "word": "hat...",
+   "start": 2.08,
+   "end": 2.4
+  },
+  {
+   "word": "and",
+   "start": 2.945,
+   "end": 3.08
+  },
+  {
+   "word": "Britain",
+   "start": 3.08,
+   "end": 3.38
+  },
+  {
+   "word": "could",
+   "start": 3.38,
+   "end": 3.68
+  },
+  {
+   "word": "hang",
+   "start": 3.68,
+   "end": 4.02
+  },
+  {
+   "word": "you",
+   "start": 4.02,
+   "end": 4.18
+  },
+  {
+   "word": "for",
+   "start": 4.18,
+   "end": 4.44
+  },
+  {
+   "word": "it.",
+   "start": 4.44,
+   "end": 4.62
+  },
+  {
+   "word": "In",
+   "start": 5.066,
+   "end": 5.16
+  },
+  {
+   "word": "1784,",
+   "start": 5.16,
+   "end": 6.04
+  },
+  {
+   "word": "the",
+   "start": 6.667,
+   "end": 6.74
+  },
+  {
+   "word": "same",
+   "start": 6.74,
+   "end": 7.0
+  },
+  {
+   "word": "year",
+   "start": 7.0,
+   "end": 7.2
+  },
+  {
+   "word": "it",
+   "start": 7.2,
+   "end": 7.34
+  },
+  {
+   "word": "taxed",
+   "start": 7.34,
+   "end": 7.86
+  },
+  {
+   "word": "bricks,",
+   "start": 7.86,
+   "end": 8.06
+  },
+  {
+   "word": "Britain",
+   "start": 8.644,
+   "end": 8.9
+  },
+  {
+   "word": "started",
+   "start": 8.9,
+   "end": 9.36
+  },
+  {
+   "word": "taxing",
+   "start": 9.36,
+   "end": 9.94
+  },
+  {
+   "word": "men's",
+   "start": 9.94,
+   "end": 10.36
+  },
+  {
+   "word": "hats.",
+   "start": 10.36,
+   "end": 10.64
+  },
+  {
+   "word": "Every",
+   "start": 11.254,
+   "end": 11.5
+  },
+  {
+   "word": "new",
+   "start": 11.5,
+   "end": 11.74
+  },
+  {
+   "word": "hat",
+   "start": 11.74,
+   "end": 12.1
+  },
+  {
+   "word": "needed",
+   "start": 12.1,
+   "end": 12.44
+  },
+  {
+   "word": "a",
+   "start": 12.44,
+   "end": 12.66
+  },
+  {
+   "word": "paper",
+   "start": 12.66,
+   "end": 12.92
+  },
+  {
+   "word": "stamp,",
+   "start": 12.92,
+   "end": 13.44
+  },
+  {
+   "word": "glued",
+   "start": 13.44,
+   "end": 13.86
+  },
+  {
+   "word": "inside",
+   "start": 13.86,
+   "end": 14.28
+  },
+  {
+   "word": "the",
+   "start": 14.28,
+   "end": 14.5
+  },
+  {
+   "word": "lining.",
+   "start": 14.5,
+   "end": 14.78
+  },
+  {
+   "word": "The",
+   "start": 15.363,
+   "end": 15.42
+  },
+  {
+   "word": "fancier",
+   "start": 15.42,
+   "end": 15.82
+  },
+  {
+   "word": "the",
+   "start": 15.82,
+   "end": 16.0
+  },
+  {
+   "word": "hat,",
+   "start": 16.0,
+   "end": 16.3
+  },
+  {
+   "word": "the",
+   "start": 16.702,
+   "end": 16.76
+  },
+  {
+   "word": "bigger",
+   "start": 16.76,
+   "end": 17.04
+  },
+  {
+   "word": "the",
+   "start": 17.04,
+   "end": 17.24
+  },
+  {
+   "word": "tax.",
+   "start": 17.24,
+   "end": 17.56
+  },
+  {
+   "word": "Hat",
+   "start": 18.163,
+   "end": 18.4
+  },
+  {
+   "word": "shops",
+   "start": 18.4,
+   "end": 18.6
+  },
+  {
+   "word": "needed",
+   "start": 18.6,
+   "end": 18.94
+  },
+  {
+   "word": "a",
+   "start": 18.94,
+   "end": 19.18
+  },
+  {
+   "word": "licence,",
+   "start": 19.18,
+   "end": 19.48
+  },
+  {
+   "word": "and",
+   "start": 19.48,
+   "end": 19.98
+  },
+  {
+   "word": "a",
+   "start": 19.98,
+   "end": 20.16
+  },
+  {
+   "word": "sign",
+   "start": 20.16,
+   "end": 20.38
+  },
+  {
+   "word": "over",
+   "start": 20.38,
+   "end": 20.6
+  },
+  {
+   "word": "the",
+   "start": 20.6,
+   "end": 20.74
+  },
+  {
+   "word": "door:",
+   "start": 20.74,
+   "end": 21.04
+  },
+  {
+   "word": "\"Dealer",
+   "start": 21.64,
+   "end": 21.92
+  },
+  {
+   "word": "in",
+   "start": 21.92,
+   "end": 22.16
+  },
+  {
+   "word": "Hats",
+   "start": 22.16,
+   "end": 22.46
+  },
+  {
+   "word": "by",
+   "start": 22.46,
+   "end": 22.78
+  },
+  {
+   "word": "Retail.\"",
+   "start": 22.78,
+   "end": 23.24
+  },
+  {
+   "word": "Sell",
+   "start": 23.84,
+   "end": 24.04
+  },
+  {
+   "word": "a",
+   "start": 24.04,
+   "end": 24.14
+  },
+  {
+   "word": "hat",
+   "start": 24.14,
+   "end": 24.36
+  },
+  {
+   "word": "without",
+   "start": 24.36,
+   "end": 24.62
+  },
+  {
+   "word": "a",
+   "start": 24.62,
+   "end": 24.82
+  },
+  {
+   "word": "stamp?",
+   "start": 24.82,
+   "end": 25.08
+  },
+  {
+   "word": "Huge",
+   "start": 25.6,
+   "end": 25.9
+  },
+  {
+   "word": "fine.",
+   "start": 25.9,
+   "end": 26.26
+  },
+  {
+   "word": "Wear",
+   "start": 26.9,
+   "end": 27.1
+  },
+  {
+   "word": "one?",
+   "start": 27.1,
+   "end": 27.34
+  },
+  {
+   "word": "Also",
+   "start": 27.88,
+   "end": 28.14
+  },
+  {
+   "word": "a",
+   "start": 28.14,
+   "end": 28.38
+  },
+  {
+   "word": "fine.",
+   "start": 28.38,
+   "end": 28.69
+  },
+  {
+   "word": "But",
+   "start": 29.12,
+   "end": 29.3
+  },
+  {
+   "word": "fake",
+   "start": 29.2,
+   "end": 29.58
+  },
+  {
+   "word": "the",
+   "start": 29.58,
+   "end": 29.82
+  },
+  {
+   "word": "stamp?",
+   "start": 29.82,
+   "end": 30.1
+  },
+  {
+   "word": "That",
+   "start": 30.671,
+   "end": 30.96
+  },
+  {
+   "word": "was",
+   "start": 30.96,
+   "end": 31.24
+  },
+  {
+   "word": "a",
+   "start": 31.24,
+   "end": 31.4
+  },
+  {
+   "word": "hanging",
+   "start": 31.4,
+   "end": 31.76
+  },
+  {
+   "word": "crime.",
+   "start": 31.76,
+   "end": 32.18
+  },
+  {
+   "word": "So",
+   "start": 32.784,
+   "end": 33.06
+  },
+  {
+   "word": "hat",
+   "start": 33.06,
+   "end": 33.4
+  },
+  {
+   "word": "makers",
+   "start": 33.4,
+   "end": 33.62
+  },
+  {
+   "word": "tried",
+   "start": 33.62,
+   "end": 34.0
+  },
+  {
+   "word": "a",
+   "start": 34.0,
+   "end": 34.18
+  },
+  {
+   "word": "trick.",
+   "start": 34.18,
+   "end": 34.42
+  },
+  {
+   "word": "They",
+   "start": 35.009,
+   "end": 35.1
+  },
+  {
+   "word": "just...",
+   "start": 35.1,
+   "end": 35.53
+  },
+  {
+   "word": "stopped",
+   "start": 35.75,
+   "end": 36.08
+  },
+  {
+   "word": "calling",
+   "start": 36.08,
+   "end": 36.38
+  },
+  {
+   "word": "them",
+   "start": 36.38,
+   "end": 36.6
+  },
+  {
+   "word": "hats.",
+   "start": 36.6,
+   "end": 36.9
+  },
+  {
+   "word": "Caps.",
+   "start": 37.51,
+   "end": 37.82
+  },
+  {
+   "word": "Bonnets.",
+   "start": 38.267,
+   "end": 38.72
+  },
+  {
+   "word": "Head",
+   "start": 39.126,
+   "end": 39.28
+  },
+  {
+   "word": "coverings.",
+   "start": 39.28,
+   "end": 39.8
+  },
+  {
+   "word": "Anything",
+   "start": 40.243,
+   "end": 40.52
+  },
+  {
+   "word": "but",
+   "start": 40.52,
+   "end": 40.9
+  },
+  {
+   "word": "\"hat.\"",
+   "start": 40.9,
+   "end": 41.28
+  },
+  {
+   "word": "Until",
+   "start": 41.781,
+   "end": 42.04
+  },
+  {
+   "word": "1804,",
+   "start": 42.04,
+   "end": 43.08
+  },
+  {
+   "word": "when",
+   "start": 43.434,
+   "end": 43.52
+  },
+  {
+   "word": "the",
+   "start": 43.52,
+   "end": 43.64
+  },
+  {
+   "word": "government",
+   "start": 43.64,
+   "end": 43.94
+  },
+  {
+   "word": "rewrote",
+   "start": 43.94,
+   "end": 44.54
+  },
+  {
+   "word": "the",
+   "start": 44.54,
+   "end": 44.68
+  },
+  {
+   "word": "law",
+   "start": 44.68,
+   "end": 44.9
+  },
+  {
+   "word": "to",
+   "start": 44.9,
+   "end": 45.04
+  },
+  {
+   "word": "cover",
+   "start": 45.04,
+   "end": 45.3
+  },
+  {
+   "word": "every",
+   "start": 45.3,
+   "end": 45.74
+  },
+  {
+   "word": "kind",
+   "start": 45.74,
+   "end": 46.02
+  },
+  {
+   "word": "of",
+   "start": 46.02,
+   "end": 46.18
+  },
+  {
+   "word": "hat,",
+   "start": 46.18,
+   "end": 46.4
+  },
+  {
+   "word": "whatever",
+   "start": 46.6,
+   "end": 46.84
+  },
+  {
+   "word": "you",
+   "start": 46.84,
+   "end": 47.08
+  },
+  {
+   "word": "called",
+   "start": 47.08,
+   "end": 47.36
+  },
+  {
+   "word": "it.",
+   "start": 47.36,
+   "end": 47.52
+  },
+  {
+   "word": "Nice",
+   "start": 47.969,
+   "end": 48.18
+  },
+  {
+   "word": "try.",
+   "start": 48.18,
+   "end": 48.46
+  },
+  {
+   "word": "The",
+   "start": 49.056,
+   "end": 49.14
+  },
+  {
+   "word": "tax",
+   "start": 49.14,
+   "end": 49.4
+  },
+  {
+   "word": "lasted",
+   "start": 49.4,
+   "end": 49.88
+  },
+  {
+   "word": "twenty-seven",
+   "start": 49.88,
+   "end": 50.48
+  },
+  {
+   "word": "years,",
+   "start": 50.48,
+   "end": 51.12
+  },
+  {
+   "word": "until",
+   "start": 51.12,
+   "end": 51.58
+  },
+  {
+   "word": "it",
+   "start": 51.58,
+   "end": 51.74
+  },
+  {
+   "word": "was",
+   "start": 51.74,
+   "end": 51.88
+  },
+  {
+   "word": "finally",
+   "start": 51.88,
+   "end": 52.24
+  },
+  {
+   "word": "scrapped",
+   "start": 52.24,
+   "end": 52.78
+  },
+  {
+   "word": "in",
+   "start": 52.78,
+   "end": 52.94
+  },
+  {
+   "word": "1811.",
+   "start": 52.94,
+   "end": 53.52
+  },
+  {
+   "word": "Now",
+   "start": 54.154,
+   "end": 54.26
+  },
+  {
+   "word": "be",
+   "start": 54.26,
+   "end": 54.44
+  },
+  {
+   "word": "honest.",
+   "start": 54.44,
+   "end": 54.72
+  },
+  {
+   "word": "If",
+   "start": 55.313,
+   "end": 55.44
+  },
+  {
+   "word": "your",
+   "start": 55.44,
+   "end": 55.64
+  },
+  {
+   "word": "hat",
+   "start": 55.64,
+   "end": 55.92
+  },
+  {
+   "word": "came",
+   "start": 55.92,
+   "end": 56.14
+  },
+  {
+   "word": "with",
+   "start": 56.14,
+   "end": 56.32
+  },
+  {
+   "word": "a",
+   "start": 56.32,
+   "end": 56.5
+  },
+  {
+   "word": "tax...",
+   "start": 56.5,
+   "end": 57.01
+  },
+  {
+   "word": "would",
+   "start": 57.32,
+   "end": 57.38
+  },
+  {
+   "word": "you",
+   "start": 57.38,
+   "end": 57.54
+  },
+  {
+   "word": "still",
+   "start": 57.54,
+   "end": 57.78
+  },
+  {
+   "word": "wear",
+   "start": 57.78,
+   "end": 58.0
+  },
+  {
+   "word": "one?",
+   "start": 58.0,
+   "end": 58.24
+  },
+  {
+   "word": "YES",
+   "start": 58.776,
+   "end": 58.96
+  },
+  {
+   "word": "or",
+   "start": 58.96,
+   "end": 59.3
+  },
+  {
+   "word": "NO,",
+   "start": 59.3,
+   "end": 59.62
+  },
+  {
+   "word": "in",
+   "start": 59.62,
+   "end": 59.92
+  },
+  {
+   "word": "the",
+   "start": 59.92,
+   "end": 60.0
+  },
+  {
+   "word": "comments.",
+   "start": 60.0,
+   "end": 60.3
+  },
+  {
+   "word": "And",
+   "start": 60.971,
+   "end": 61.04
+  },
+  {
+   "word": "if",
+   "start": 61.04,
+   "end": 61.16
+  },
+  {
+   "word": "you",
+   "start": 61.16,
+   "end": 61.28
+  },
+  {
+   "word": "do...",
+   "start": 61.28,
+   "end": 61.52
+  },
+  {
+   "word": "check",
+   "start": 62.144,
+   "end": 62.3
+  },
+  {
+   "word": "inside",
+   "start": 62.3,
+   "end": 62.7
+  },
+  {
+   "word": "for",
+   "start": 62.7,
+   "end": 63.0
+  },
+  {
+   "word": "the",
+   "start": 63.0,
+   "end": 63.12
+  },
+  {
+   "word": "stamp.",
+   "start": 63.12,
+   "end": 63.46
+  }
+ ]
+}

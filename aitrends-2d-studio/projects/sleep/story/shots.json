@@ -1,0 +1,869 @@
+{
+ "title": "Why Japanese Workers Sleep in Meetings",
+ "duration": 63.713,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.5,
+   "scene": "Hook: boom + push-in on the meeting room; Tanaka asleep bolt upright, arms folded; Sam (new guy) stares, coffee halfway to his mouth."
+  },
+  {
+   "id": "s02",
+   "start": 2.5,
+   "end": 4.85,
+   "scene": "Boss at the whiteboard glances at Tanaka, nods slowly; gold HARD WORKER badge stamps onto Tanaka's chest."
+  },
+  {
+   "id": "s03",
+   "start": 4.85,
+   "end": 6.3,
+   "scene": "'It's called inemuri': big kanji 居眠り title card pops with the word INEMURI."
+  },
+  {
+   "id": "s04",
+   "start": 6.3,
+   "end": 8.7,
+   "scene": "Kanji splits: 居 = PRESENT drops a bean into a chair, 眠り = SLEEP closes its eyes."
+  },
+  {
+   "id": "s05",
+   "start": 8.7,
+   "end": 12.25,
+   "scene": "Bar chart, 33 countries' average sleep; Japan's bar shortest, red, 7h 22m vs USA 8h 48m."
+  },
+  {
+   "id": "s06",
+   "start": 12.25,
+   "end": 14.15,
+   "scene": "'People nod off everywhere': dusk Tokyo office tower, Zzz bubbles pop out of window after window."
+  },
+  {
+   "id": "s07",
+   "start": 14.15,
+   "end": 15.1,
+   "scene": "'On trains': commuter asleep upright on a swaying train seat."
+  },
+  {
+   "id": "s08",
+   "start": 15.1,
+   "end": 15.95,
+   "scene": "'In class': student asleep behind a textbook in a classroom."
+  },
+  {
+   "id": "s09",
+   "start": 15.95,
+   "end": 17.3,
+   "scene": "'Even in parliament': generic chamber, a lawmaker dozes behind a microphone."
+  },
+  {
+   "id": "s10",
+   "start": 17.3,
+   "end": 19.55,
+   "scene": "'Why doesn't anyone get in trouble?' Sam turns to the camera and shrugs; question marks pop."
+  },
+  {
+   "id": "s11",
+   "start": 19.55,
+   "end": 23.85,
+   "scene": "'Working yourself to exhaustion is a badge of honor': Tanaka working late at night, clock spins to 2 AM, paper stacks; a medal of honor glows."
+  },
+  {
+   "id": "s12",
+   "start": 23.85,
+   "end": 27.0,
+   "scene": "'People assume you've been working way too hard': colleagues admire sleeping Tanaka; their thought bubbles show him working at night."
+  },
+  {
+   "id": "s13",
+   "start": 27.0,
+   "end": 29.95,
+   "scene": "'Technically, you didn't fall asleep': close-up of Tanaka, eyes closed; ASLEEP label gets crossed out."
+  },
+  {
+   "id": "s14",
+   "start": 29.95,
+   "end": 32.75,
+   "scene": "'A sleep demon attacked you': cute purple demon bonks Tanaka with a pillow; 睡魔 = SLEEP DEMON label."
+  },
+  {
+   "id": "s15",
+   "start": 32.75,
+   "end": 34.95,
+   "scene": "'But there are rules. One:' rulebook card, RULE 1 pops."
+  },
+  {
+   "id": "s16",
+   "start": 34.95,
+   "end": 36.7,
+   "scene": "'Sit up straight, like you're still listening': Tanaka snaps upright, a ruler lines up with his back, green tick."
+  },
+  {
+   "id": "s17",
+   "start": 36.7,
+   "end": 39.35,
+   "scene": "'Two: wake up when someone needs you': RULE 2; boss says 'Tanaka?', Tanaka's eyes snap open: 'Agreed!'"
+  },
+  {
+   "id": "s18",
+   "start": 39.35,
+   "end": 42.4,
+   "scene": "'Three: it only works if you've been there for years': RULE 3; Tanaka's desk plate '20 YEARS', calendar pages fly, he dozes happily."
+  },
+  {
+   "id": "s19",
+   "start": 42.4,
+   "end": 44.7,
+   "scene": "'The new guy has to stay wide awake': Sam tries it, the boss glares, Sam's eyes snap open and he gulps coffee."
+  },
+  {
+   "id": "s20",
+   "start": 44.7,
+   "end": 46.35,
+   "scene": "'Some people even fake it': colleague with eyes closed, FAKE? tag."
+  },
+  {
+   "id": "s21",
+   "start": 46.35,
+   "end": 48.9,
+   "scene": "'Close their eyes just to look exhausted': one eye peeks to check the boss, then shuts again."
+  },
+  {
+   "id": "s22",
+   "start": 48.9,
+   "end": 52.35,
+   "scene": "'One Japanese company started paying its staff to sleep': yen coins rain onto a sleeping worker; SLEEP = BONUS."
+  },
+  {
+   "id": "s23",
+   "start": 52.35,
+   "end": 53.1,
+   "scene": "'At home.' Sam asleep in bed at night."
+  },
+  {
+   "id": "s24",
+   "start": 53.1,
+   "end": 55.2,
+   "scene": "'Sleep six hours a night': phone sleep tracker ring fills to 6h."
+  },
+  {
+   "id": "s25",
+   "start": 55.2,
+   "end": 56.15,
+   "scene": "'Free food at work': canteen tray piled high."
+  },
+  {
+   "id": "s26",
+   "start": 56.15,
+   "end": 57.45,
+   "scene": "'So be honest.' Sam leans to camera in the meeting room."
+  },
+  {
+   "id": "s27",
+   "start": 57.45,
+   "end": 60.8,
+   "scene": "'Could you get away with this at your job? Comment yes or no.' YES / NO card."
+  },
+  {
+   "id": "s28",
+   "start": 60.8,
+   "end": 62.45,
+   "scene": "'And if your boss catches you': Sam dozing at the table, the boss looms behind him, glasses glint."
+  },
+  {
+   "id": "s29",
+   "start": 62.45,
+   "end": 63.713,
+   "scene": "'Blame the sleep demon': the demon waves at the camera, Sam dozes upright: loops to frame 1."
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 19.55,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 19.55,
+   "end": 23.85,
+   "mood": "sad",
+   "intensity": 0.15
+  },
+  {
+   "start": 23.85,
+   "end": 60.8,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 60.8,
+   "end": 63.713,
+   "mood": "playful",
+   "intensity": 0.3
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "whoosh",
+   "gain": -24,
+   "dur": 0.55,
+   "pitch": 0.8
+  },
+  {
+   "t": 0.5,
+   "name": "impact",
+   "gain": 5
+  },
+  {
+   "t": 0.51,
+   "name": "hit",
+   "gain": -3
+  },
+  {
+   "t": 1.4,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 2.5,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 3.05,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 3.73,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.3,
+   "pitch": 1.2
+  },
+  {
+   "t": 3.98,
+   "name": "hit",
+   "gain": -6
+  },
+  {
+   "t": 3.99,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 4.85,
+   "name": "whoosh",
+   "gain": -26
+  },
+  {
+   "t": 4.93,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 5.05,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 1.05
+  },
+  {
+   "t": 5.17,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 1.1
+  },
+  {
+   "t": 5.28,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 6.3,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 6.76,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 7.7,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 8.15,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 8.7,
+   "name": "whoosh",
+   "gain": -27
+  },
+  {
+   "t": 9.31,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 9.4,
+   "name": "whoosh",
+   "gain": -30,
+   "dur": 0.8,
+   "pitch": 1.3
+  },
+  {
+   "t": 10.64,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 11.56,
+   "name": "hit",
+   "gain": -8
+  },
+  {
+   "t": 11.61,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 12.25,
+   "name": "whoosh",
+   "gain": -26
+  },
+  {
+   "t": 12.8,
+   "name": "pop",
+   "gain": -16
+  },
+  {
+   "t": 12.95,
+   "name": "pop",
+   "gain": -16
+  },
+  {
+   "t": 13.1,
+   "name": "pop",
+   "gain": -16
+  },
+  {
+   "t": 13.3,
+   "name": "pop",
+   "gain": -16
+  },
+  {
+   "t": 13.36,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 14.15,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 14.15,
+   "name": "carpass",
+   "gain": -26,
+   "dur": 0.95
+  },
+  {
+   "t": 14.18,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 15.1,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 15.12,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 15.95,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 16.0,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 17.3,
+   "name": "whoosh",
+   "gain": -28
+  },
+  {
+   "t": 17.68,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 18.86,
+   "name": "pop",
+   "gain": -11,
+   "pitch": 0.9
+  },
+  {
+   "t": 19.55,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.8,
+   "pitch": 0.7
+  },
+  {
+   "t": 19.75,
+   "name": "clock",
+   "gain": -24,
+   "dur": 2.6,
+   "rate": 6
+  },
+  {
+   "t": 22.76,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 22.86,
+   "name": "hit",
+   "gain": -10
+  },
+  {
+   "t": 23.22,
+   "name": "hit",
+   "gain": -12,
+   "pitch": 0.8
+  },
+  {
+   "t": 23.85,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 24.82,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 25.17,
+   "name": "pop",
+   "gain": -12,
+   "pitch": 0.95
+  },
+  {
+   "t": 27.0,
+   "name": "whoosh",
+   "gain": -27
+  },
+  {
+   "t": 27.15,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 28.72,
+   "name": "swish",
+   "gain": -24
+  },
+  {
+   "t": 29.17,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 29.95,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.7
+  },
+  {
+   "t": 31.06,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 31.47,
+   "name": "whoosh",
+   "gain": -24,
+   "dur": 0.35,
+   "pitch": 1.3
+  },
+  {
+   "t": 31.82,
+   "name": "hit",
+   "gain": -4
+  },
+  {
+   "t": 31.83,
+   "name": "impact",
+   "gain": -14
+  },
+  {
+   "t": 31.9,
+   "name": "swish",
+   "gain": -26
+  },
+  {
+   "t": 32.75,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 32.77,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 33.44,
+   "name": "whoosh",
+   "gain": -28,
+   "dur": 0.5
+  },
+  {
+   "t": 33.89,
+   "name": "hit",
+   "gain": -10
+  },
+  {
+   "t": 33.9,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 34.95,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 35.1,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.25,
+   "pitch": 1.4
+  },
+  {
+   "t": 35.3,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 35.65,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 36.7,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 37.22,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 38.02,
+   "name": "hit",
+   "gain": -8
+  },
+  {
+   "t": 38.47,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 39.35,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 39.67,
+   "name": "hit",
+   "gain": -10
+  },
+  {
+   "t": 39.68,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 41.7,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 42.4,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 43.0,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.3
+  },
+  {
+   "t": 43.3,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 43.31,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.3
+  },
+  {
+   "t": 43.56,
+   "name": "hit",
+   "gain": -6
+  },
+  {
+   "t": 44.7,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 45.59,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 46.35,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 47.15,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 47.78,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 48.9,
+   "name": "whoosh",
+   "gain": -27
+  },
+  {
+   "t": 49.1,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 50.68,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 50.7,
+   "name": "pop",
+   "gain": -18,
+   "pitch": 0.9
+  },
+  {
+   "t": 50.88,
+   "name": "pop",
+   "gain": -18,
+   "pitch": 0.93
+  },
+  {
+   "t": 51.06,
+   "name": "pop",
+   "gain": -18,
+   "pitch": 0.96
+  },
+  {
+   "t": 51.24,
+   "name": "pop",
+   "gain": -18,
+   "pitch": 0.9
+  },
+  {
+   "t": 51.42,
+   "name": "pop",
+   "gain": -18,
+   "pitch": 0.93
+  },
+  {
+   "t": 51.6,
+   "name": "pop",
+   "gain": -18,
+   "pitch": 0.96
+  },
+  {
+   "t": 52.35,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 52.37,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 53.1,
+   "name": "whoosh",
+   "gain": -27
+  },
+  {
+   "t": 53.84,
+   "name": "pop",
+   "gain": -18,
+   "pitch": 0.95
+  },
+  {
+   "t": 53.89,
+   "name": "hit",
+   "gain": -10
+  },
+  {
+   "t": 53.9,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 53.96,
+   "name": "pop",
+   "gain": -18,
+   "pitch": 0.98
+  },
+  {
+   "t": 54.08,
+   "name": "pop",
+   "gain": -18,
+   "pitch": 1.01
+  },
+  {
+   "t": 54.2,
+   "name": "pop",
+   "gain": -18,
+   "pitch": 1.04
+  },
+  {
+   "t": 54.32,
+   "name": "pop",
+   "gain": -18,
+   "pitch": 1.0699999999999998
+  },
+  {
+   "t": 54.65,
+   "name": "pop",
+   "gain": -16
+  },
+  {
+   "t": 54.72,
+   "name": "pop",
+   "gain": -16
+  },
+  {
+   "t": 54.79,
+   "name": "pop",
+   "gain": -16
+  },
+  {
+   "t": 55.1,
+   "name": "pop",
+   "gain": -10
+  },
+  {
+   "t": 55.2,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 55.62,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 56.15,
+   "name": "whoosh",
+   "gain": -27
+  },
+  {
+   "t": 57.45,
+   "name": "swish",
+   "gain": -28
+  },
+  {
+   "t": 57.55,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 57.8,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 58.62,
+   "name": "pop",
+   "gain": -12
+  },
+  {
+   "t": 59.37,
+   "name": "pop",
+   "gain": -11
+  },
+  {
+   "t": 59.56,
+   "name": "hit",
+   "gain": -8
+  },
+  {
+   "t": 59.57,
+   "name": "pop",
+   "gain": -9
+  },
+  {
+   "t": 60.16,
+   "name": "hit",
+   "gain": -8
+  },
+  {
+   "t": 60.17,
+   "name": "pop",
+   "gain": -9,
+   "pitch": 0.85
+  },
+  {
+   "t": 60.8,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.6,
+   "pitch": 0.6
+  },
+  {
+   "t": 61.3,
+   "name": "heartbeat",
+   "gain": -18,
+   "dur": 1.1,
+   "bpm": 90
+  },
+  {
+   "t": 62.45,
+   "name": "swish",
+   "gain": -26
+  },
+  {
+   "t": 62.9,
+   "name": "whoosh",
+   "gain": -26,
+   "dur": 0.8
+  }
+ ]
+}

@@ -1,0 +1,770 @@
+{
+ "source": "whisper:small.en+script",
+ "words": [
+  {
+   "word": "You're",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "word": "going",
+   "start": 0.3,
+   "end": 0.44
+  },
+  {
+   "word": "to",
+   "start": 0.44,
+   "end": 0.64
+  },
+  {
+   "word": "yawn",
+   "start": 0.64,
+   "end": 0.9
+  },
+  {
+   "word": "before",
+   "start": 0.9,
+   "end": 1.24
+  },
+  {
+   "word": "this",
+   "start": 1.24,
+   "end": 1.46
+  },
+  {
+   "word": "video",
+   "start": 1.46,
+   "end": 1.7
+  },
+  {
+   "word": "ends.",
+   "start": 1.7,
+   "end": 2.1
+  },
+  {
+   "word": "Don't",
+   "start": 2.42,
+   "end": 2.7
+  },
+  {
+   "word": "fight",
+   "start": 2.7,
+   "end": 2.9
+  },
+  {
+   "word": "it.",
+   "start": 2.9,
+   "end": 3.18
+  },
+  {
+   "word": "Scientists",
+   "start": 3.54,
+   "end": 3.82
+  },
+  {
+   "word": "tested",
+   "start": 3.82,
+   "end": 4.26
+  },
+  {
+   "word": "this.",
+   "start": 4.26,
+   "end": 4.6
+  },
+  {
+   "word": "They",
+   "start": 4.96,
+   "end": 5.06
+  },
+  {
+   "word": "showed",
+   "start": 5.06,
+   "end": 5.28
+  },
+  {
+   "word": "people",
+   "start": 5.28,
+   "end": 5.5
+  },
+  {
+   "word": "a",
+   "start": 5.5,
+   "end": 5.7
+  },
+  {
+   "word": "video",
+   "start": 5.7,
+   "end": 5.92
+  },
+  {
+   "word": "of",
+   "start": 5.92,
+   "end": 6.18
+  },
+  {
+   "word": "someone",
+   "start": 6.18,
+   "end": 6.48
+  },
+  {
+   "word": "yawning,",
+   "start": 6.48,
+   "end": 7.02
+  },
+  {
+   "word": "over",
+   "start": 7.04,
+   "end": 7.42
+  },
+  {
+   "word": "and",
+   "start": 7.42,
+   "end": 7.7
+  },
+  {
+   "word": "over.",
+   "start": 7.7,
+   "end": 8.1
+  },
+  {
+   "word": "More",
+   "start": 8.44,
+   "end": 8.58
+  },
+  {
+   "word": "than",
+   "start": 8.58,
+   "end": 8.8
+  },
+  {
+   "word": "half",
+   "start": 8.8,
+   "end": 9.02
+  },
+  {
+   "word": "of",
+   "start": 9.02,
+   "end": 9.18
+  },
+  {
+   "word": "them",
+   "start": 9.18,
+   "end": 9.34
+  },
+  {
+   "word": "started",
+   "start": 9.34,
+   "end": 9.64
+  },
+  {
+   "word": "yawning",
+   "start": 9.64,
+   "end": 10.1
+  },
+  {
+   "word": "too.",
+   "start": 10.1,
+   "end": 10.28
+  },
+  {
+   "word": "You",
+   "start": 10.64,
+   "end": 10.84
+  },
+  {
+   "word": "don't",
+   "start": 10.84,
+   "end": 10.98
+  },
+  {
+   "word": "even",
+   "start": 10.98,
+   "end": 11.16
+  },
+  {
+   "word": "have",
+   "start": 11.16,
+   "end": 11.34
+  },
+  {
+   "word": "to",
+   "start": 11.34,
+   "end": 11.48
+  },
+  {
+   "word": "see",
+   "start": 11.48,
+   "end": 11.72
+  },
+  {
+   "word": "it.",
+   "start": 11.72,
+   "end": 11.96
+  },
+  {
+   "word": "In",
+   "start": 12.2,
+   "end": 12.34
+  },
+  {
+   "word": "another",
+   "start": 12.34,
+   "end": 12.62
+  },
+  {
+   "word": "test,",
+   "start": 12.62,
+   "end": 12.94
+  },
+  {
+   "word": "people",
+   "start": 13.14,
+   "end": 13.26
+  },
+  {
+   "word": "just",
+   "start": 13.26,
+   "end": 13.52
+  },
+  {
+   "word": "read",
+   "start": 13.52,
+   "end": 13.9
+  },
+  {
+   "word": "about",
+   "start": 13.9,
+   "end": 14.18
+  },
+  {
+   "word": "yawning.",
+   "start": 14.18,
+   "end": 14.68
+  },
+  {
+   "word": "Three",
+   "start": 14.86,
+   "end": 15.2
+  },
+  {
+   "word": "out",
+   "start": 15.2,
+   "end": 15.4
+  },
+  {
+   "word": "of",
+   "start": 15.4,
+   "end": 15.5
+  },
+  {
+   "word": "four",
+   "start": 15.5,
+   "end": 15.88
+  },
+  {
+   "word": "yawned,",
+   "start": 15.88,
+   "end": 16.5
+  },
+  {
+   "word": "or",
+   "start": 16.5,
+   "end": 16.68
+  },
+  {
+   "word": "felt",
+   "start": 16.68,
+   "end": 16.9
+  },
+  {
+   "word": "the",
+   "start": 16.9,
+   "end": 17.06
+  },
+  {
+   "word": "urge.",
+   "start": 17.06,
+   "end": 17.28
+  },
+  {
+   "word": "So",
+   "start": 17.74,
+   "end": 17.94
+  },
+  {
+   "word": "why",
+   "start": 17.94,
+   "end": 18.24
+  },
+  {
+   "word": "is",
+   "start": 18.24,
+   "end": 18.42
+  },
+  {
+   "word": "a",
+   "start": 18.42,
+   "end": 18.54
+  },
+  {
+   "word": "yawn",
+   "start": 18.54,
+   "end": 18.82
+  },
+  {
+   "word": "contagious?",
+   "start": 18.82,
+   "end": 19.4
+  },
+  {
+   "word": "One",
+   "start": 19.98,
+   "end": 20.18
+  },
+  {
+   "word": "leading",
+   "start": 20.18,
+   "end": 20.38
+  },
+  {
+   "word": "theory:",
+   "start": 20.38,
+   "end": 20.7
+  },
+  {
+   "word": "yawning",
+   "start": 21.2,
+   "end": 21.56
+  },
+  {
+   "word": "cools",
+   "start": 21.56,
+   "end": 22.02
+  },
+  {
+   "word": "your",
+   "start": 22.02,
+   "end": 22.14
+  },
+  {
+   "word": "brain.",
+   "start": 22.14,
+   "end": 22.5
+  },
+  {
+   "word": "And",
+   "start": 22.94,
+   "end": 23.06
+  },
+  {
+   "word": "who",
+   "start": 23.06,
+   "end": 23.18
+  },
+  {
+   "word": "you",
+   "start": 23.18,
+   "end": 23.36
+  },
+  {
+   "word": "catch",
+   "start": 23.36,
+   "end": 23.56
+  },
+  {
+   "word": "it",
+   "start": 23.56,
+   "end": 23.76
+  },
+  {
+   "word": "from",
+   "start": 23.76,
+   "end": 23.98
+  },
+  {
+   "word": "says",
+   "start": 23.98,
+   "end": 24.18
+  },
+  {
+   "word": "a",
+   "start": 24.18,
+   "end": 24.36
+  },
+  {
+   "word": "lot.",
+   "start": 24.36,
+   "end": 24.58
+  },
+  {
+   "word": "You",
+   "start": 24.98,
+   "end": 25.12
+  },
+  {
+   "word": "catch",
+   "start": 25.12,
+   "end": 25.32
+  },
+  {
+   "word": "yawns",
+   "start": 25.32,
+   "end": 26.04
+  },
+  {
+   "word": "most",
+   "start": 26.04,
+   "end": 26.04
+  },
+  {
+   "word": "from",
+   "start": 26.04,
+   "end": 26.3
+  },
+  {
+   "word": "family.",
+   "start": 26.3,
+   "end": 26.72
+  },
+  {
+   "word": "Then",
+   "start": 27.08,
+   "end": 27.24
+  },
+  {
+   "word": "friends.",
+   "start": 27.24,
+   "end": 27.62
+  },
+  {
+   "word": "Then",
+   "start": 28.04,
+   "end": 28.18
+  },
+  {
+   "word": "people",
+   "start": 28.18,
+   "end": 28.42
+  },
+  {
+   "word": "you",
+   "start": 28.42,
+   "end": 28.62
+  },
+  {
+   "word": "barely",
+   "start": 28.62,
+   "end": 28.82
+  },
+  {
+   "word": "know.",
+   "start": 28.82,
+   "end": 29.16
+  },
+  {
+   "word": "Strangers",
+   "start": 29.68,
+   "end": 30.02
+  },
+  {
+   "word": "come",
+   "start": 30.02,
+   "end": 30.28
+  },
+  {
+   "word": "last.",
+   "start": 30.28,
+   "end": 30.68
+  },
+  {
+   "word": "Little",
+   "start": 31.28,
+   "end": 31.34
+  },
+  {
+   "word": "kids",
+   "start": 31.34,
+   "end": 31.62
+  },
+  {
+   "word": "don't",
+   "start": 31.62,
+   "end": 31.96
+  },
+  {
+   "word": "catch",
+   "start": 31.96,
+   "end": 32.16
+  },
+  {
+   "word": "yawns",
+   "start": 32.16,
+   "end": 32.5
+  },
+  {
+   "word": "at",
+   "start": 32.5,
+   "end": 32.56
+  },
+  {
+   "word": "all,",
+   "start": 32.56,
+   "end": 32.82
+  },
+  {
+   "word": "until",
+   "start": 33.0,
+   "end": 33.24
+  },
+  {
+   "word": "they're",
+   "start": 33.24,
+   "end": 33.42
+  },
+  {
+   "word": "about",
+   "start": 33.42,
+   "end": 33.62
+  },
+  {
+   "word": "four.",
+   "start": 33.62,
+   "end": 33.98
+  },
+  {
+   "word": "But",
+   "start": 34.38,
+   "end": 34.52
+  },
+  {
+   "word": "in",
+   "start": 34.52,
+   "end": 34.66
+  },
+  {
+   "word": "one",
+   "start": 34.66,
+   "end": 34.86
+  },
+  {
+   "word": "study,",
+   "start": 34.86,
+   "end": 35.2
+  },
+  {
+   "word": "twenty-one",
+   "start": 35.2,
+   "end": 35.94
+  },
+  {
+   "word": "out",
+   "start": 35.94,
+   "end": 36.2
+  },
+  {
+   "word": "of",
+   "start": 36.2,
+   "end": 36.32
+  },
+  {
+   "word": "twenty-nine",
+   "start": 36.32,
+   "end": 36.9
+  },
+  {
+   "word": "dogs",
+   "start": 36.9,
+   "end": 37.38
+  },
+  {
+   "word": "caught",
+   "start": 37.38,
+   "end": 37.72
+  },
+  {
+   "word": "a",
+   "start": 37.72,
+   "end": 37.84
+  },
+  {
+   "word": "human's",
+   "start": 37.84,
+   "end": 38.2
+  },
+  {
+   "word": "yawn.",
+   "start": 38.2,
+   "end": 38.4
+  },
+  {
+   "word": "Here's",
+   "start": 38.96,
+   "end": 39.14
+  },
+  {
+   "word": "a",
+   "start": 39.14,
+   "end": 39.24
+  },
+  {
+   "word": "trick.",
+   "start": 39.24,
+   "end": 39.44
+  },
+  {
+   "word": "Next",
+   "start": 39.82,
+   "end": 39.9
+  },
+  {
+   "word": "time",
+   "start": 39.9,
+   "end": 40.14
+  },
+  {
+   "word": "you",
+   "start": 40.14,
+   "end": 40.32
+  },
+  {
+   "word": "yawn,",
+   "start": 40.32,
+   "end": 40.6
+  },
+  {
+   "word": "clench",
+   "start": 40.96,
+   "end": 41.12
+  },
+  {
+   "word": "your",
+   "start": 41.12,
+   "end": 41.3
+  },
+  {
+   "word": "teeth.",
+   "start": 41.3,
+   "end": 41.6
+  },
+  {
+   "word": "It",
+   "start": 42.04,
+   "end": 42.14
+  },
+  {
+   "word": "feels",
+   "start": 42.14,
+   "end": 42.34
+  },
+  {
+   "word": "like",
+   "start": 42.34,
+   "end": 42.54
+  },
+  {
+   "word": "you're",
+   "start": 42.54,
+   "end": 42.74
+  },
+  {
+   "word": "stuck",
+   "start": 42.74,
+   "end": 43.08
+  },
+  {
+   "word": "mid-yawn.",
+   "start": 43.08,
+   "end": 44.2
+  },
+  {
+   "word": "So",
+   "start": 44.2,
+   "end": 44.32
+  },
+  {
+   "word": "be",
+   "start": 44.32,
+   "end": 44.46
+  },
+  {
+   "word": "honest.",
+   "start": 44.46,
+   "end": 44.72
+  },
+  {
+   "word": "Did",
+   "start": 45.06,
+   "end": 45.16
+  },
+  {
+   "word": "you",
+   "start": 45.16,
+   "end": 45.32
+  },
+  {
+   "word": "yawn?",
+   "start": 45.32,
+   "end": 45.6
+  },
+  {
+   "word": "Comment",
+   "start": 45.98,
+   "end": 46.2
+  },
+  {
+   "word": "yes",
+   "start": 46.2,
+   "end": 46.56
+  },
+  {
+   "word": "if",
+   "start": 46.56,
+   "end": 46.8
+  },
+  {
+   "word": "you",
+   "start": 46.8,
+   "end": 46.92
+  },
+  {
+   "word": "did.",
+   "start": 46.92,
+   "end": 47.12
+  },
+  {
+   "word": "And",
+   "start": 47.46,
+   "end": 47.58
+  },
+  {
+   "word": "if",
+   "start": 47.58,
+   "end": 47.66
+  },
+  {
+   "word": "you",
+   "start": 47.66,
+   "end": 47.8
+  },
+  {
+   "word": "didn't...",
+   "start": 47.8,
+   "end": 48.22
+  },
+  {
+   "word": "watch",
+   "start": 48.46,
+   "end": 48.7
+  },
+  {
+   "word": "it",
+   "start": 48.7,
+   "end": 48.86
+  },
+  {
+   "word": "again.",
+   "start": 48.86,
+   "end": 49.08
+  }
+ ]
+}

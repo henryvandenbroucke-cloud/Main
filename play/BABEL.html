@@ -1,0 +1,1215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BABEL° — Translator · Speak every language</title>
+  <meta name="description" content="BABEL is a free translator for 200+ languages with live translation, voice in & out, auto-detect, history, favourites and a phrasebook. No sign-up.">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjN2NmN2Q0Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iLjQ1IiBzdG9wLWNvbG9yPSIjNmQ3Y2ZmIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmM2VhNSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMwNTA2MGEiLz4KICA8cGF0aCBkPSJNMjAgNDQgTDMyIDE2IEw0NCA0NCBaIiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZykiIHN0cm9rZS13aWR0aD0iMi41IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTMyIDE2IEwzMiA1MiIgc3Ryb2tlPSJ1cmwoI2cpIiBzdHJva2Utd2lkdGg9IjIuNSIvPgogIDxwYXRoIGQ9Ik0yMCA0NCBMNTIgMzAiIHN0cm9rZT0idXJsKCNnKSIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIuNTUiLz4KICA8cGF0aCBkPSJNNDQgNDQgTDEyIDM0IiBzdHJva2U9InVybCgjZykiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iLjU1Ii8+Cjwvc3ZnPgo=" type="image/svg+xml">
+  <style>
+/* BABEL — minimal. Black, white, grey. Nothing else. */
+:root{
+  --bg:#000;
+  --panel:#0a0a0a;
+  --panel-2:#111;
+  --line:#222;
+  --line-2:#333;
+  --text:#f5f5f5;
+  --muted:#888;
+  --faint:#555;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px;
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+}
+::selection{background:#fff;color:#000}
+a{color:var(--text)}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+:focus-visible{outline:1px solid #fff;outline-offset:2px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:.5rem 1rem;z-index:99}
+.skip:focus{left:0}
+
+/* header */
+.top{
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+  max-width:880px;margin:0 auto;
+  padding:1.25rem 1.25rem 0;
+}
+.brand{display:flex;align-items:center;gap:.5rem;text-decoration:none;font-weight:600;letter-spacing:.02em;font-size:1rem}
+.brand__globe{filter:grayscale(1);font-size:1.1rem}
+.brand sup{color:var(--muted);font-weight:400}
+.top__tag{margin:0;color:var(--faint);font-size:.85rem}
+.top__nav{margin-left:auto;display:flex;gap:.25rem}
+.pill{
+  padding:.4rem .75rem;border-radius:6px;
+  text-decoration:none;color:var(--muted);font-size:.875rem;
+}
+.pill:hover{color:#fff;background:var(--panel-2)}
+
+main{max-width:880px;margin:0 auto;padding:0 1.25rem 3rem}
+
+/* hero */
+.hero{padding:3rem 0 1.75rem}
+.hero h1{font-size:2rem;line-height:1.15;margin:0 0 .5rem;font-weight:600;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--muted)}
+.hero__sub{color:var(--muted);margin:0 0 1.25rem;max-width:520px;font-size:.95rem}
+.hero__sub strong{color:var(--text);font-weight:500}
+.hero__chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chip{
+  border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .7rem;font-size:.8rem;color:var(--muted);
+}
+.chip:hover{border-color:var(--line-2);color:#fff}
+
+/* translator */
+.card{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:1rem}
+.langbar{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.picker{position:relative;flex:1;min-width:200px}
+.picker__btn{
+  width:100%;display:flex;align-items:center;gap:.55rem;
+  border:1px solid var(--line);border-radius:8px;background:var(--bg);
+  padding:.6rem .8rem;font-size:.95rem;text-align:left;
+}
+.picker__btn:hover,.picker__btn[aria-expanded="true"]{border-color:var(--line-2)}
+.picker__flag{font-size:1.05rem}
+.picker__name{flex:1;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.picker__caret{color:var(--faint);font-size:.75rem}
+.picker__panel{
+  position:absolute;z-index:30;top:calc(100% + 6px);left:0;right:0;
+  background:#0d0d0d;border:1px solid var(--line-2);border-radius:10px;
+  overflow:hidden;
+}
+.search{display:flex;align-items:center;gap:.5rem;padding:.65rem .8rem;border-bottom:1px solid var(--line)}
+.search span{filter:grayscale(1);opacity:.6;font-size:.85rem}
+.search input{flex:1;background:transparent;border:0;outline:0;color:var(--text);font:inherit;font-size:.9rem;min-width:0}
+.picker__list{max-height:300px;overflow:auto;padding:.3rem}
+.picker__list h4{margin:.6rem .55rem .25rem;color:var(--faint);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500}
+.lang-opt{
+  width:100%;display:flex;gap:.6rem;align-items:center;
+  border-radius:6px;padding:.45rem .55rem;text-align:left;font-size:.9rem;
+}
+.lang-opt:hover,.lang-opt:focus-visible{background:var(--panel-2);outline:none}
+.lang-opt[aria-selected="true"]{background:#1a1a1a}
+.lang-opt small{color:var(--faint);margin-left:auto;font-size:.8rem}
+.swap{
+  flex:0 0 auto;width:36px;height:36px;border-radius:8px;
+  border:1px solid var(--line);background:var(--bg);font-size:1rem;color:var(--muted);
+}
+.swap:hover{color:#fff;border-color:var(--line-2)}
+@media(max-width:760px){.swap{margin:0 auto}}
+.detected{color:var(--muted);font-size:.85rem;margin:.75rem 0 0}
+.detected strong{color:var(--text);font-weight:500}
+.recents{display:flex;gap:.35rem;flex-wrap:wrap;margin:.6rem 0 0;align-items:center}
+.recents:empty{display:none}
+.recents button{border:1px solid var(--line);border-radius:999px;padding:.18rem .6rem;font-size:.75rem;color:var(--muted)}
+.recents button:hover{color:#fff}
+
+.panes{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:.9rem}
+@media(max-width:760px){.panes{grid-template-columns:1fr}}
+.pane{
+  background:var(--bg);border:1px solid var(--line);border-radius:10px;
+  display:flex;flex-direction:column;min-height:210px;
+}
+.pane:focus-within{border-color:var(--line-2)}
+.pane textarea{
+  flex:1;background:transparent;border:0;outline:0;resize:vertical;
+  color:var(--text);font:inherit;font-size:1.05rem;line-height:1.55;
+  padding:1rem 1rem .35rem;min-height:140px;
+}
+.pane textarea::placeholder{color:var(--faint)}
+.pane textarea[dir="rtl"],.output[dir="rtl"]{text-align:right}
+.output{flex:1;padding:1rem 1rem .35rem;font-size:1.05rem;line-height:1.55;white-space:pre-wrap;word-break:break-word;overflow:auto}
+.output__placeholder{color:var(--faint)}
+.thinking{display:flex;align-items:center;gap:.35rem;padding:0 1rem .5rem;color:var(--faint);font-size:.82rem}
+.thinking i{width:5px;height:5px;border-radius:50%;background:var(--faint);animation:fade 1s infinite}
+.thinking i:nth-child(2){animation-delay:.15s}.thinking i:nth-child(3){animation-delay:.3s}
+@keyframes fade{50%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.pane__foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap;
+  padding:.5rem .65rem;border-top:1px solid var(--line);
+}
+.tools{display:flex;gap:.15rem}
+.tool{
+  border-radius:6px;padding:.35rem .45rem;font-size:.95rem;
+  filter:grayscale(1);opacity:.65;
+}
+.tool:hover{background:var(--panel-2);opacity:1}
+.tool.is-live{background:#fff;color:#000;filter:none;opacity:1}
+.tool.is-on{filter:none;opacity:1;color:#fff}
+.count,.engine{color:var(--faint);font-size:.75rem}
+.engine{border:1px solid var(--line);border-radius:999px;padding:.1rem .5rem}
+
+.card__actions{display:flex;align-items:center;gap:1rem;margin-top:.9rem;flex-wrap:wrap}
+.translate-btn{
+  background:#fff;color:#000;font-weight:600;font-size:.95rem;
+  padding:.6rem 1.4rem;border-radius:8px;
+}
+.translate-btn:hover{background:#ddd}
+.translate-btn:active{background:#bbb}
+.translate-btn kbd{font:inherit;font-size:.68rem;opacity:.55;border:1px solid #999;border-radius:4px;padding:.02rem .28rem;margin-left:.3rem}
+.status{color:var(--muted);font-size:.85rem;margin:0}
+.status.err{color:#fff;text-decoration:underline}
+
+.extras{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:.9rem}
+@media(max-width:760px){.extras{grid-template-columns:1fr}}
+.extra{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:.85rem 1rem}
+.extra h3{margin:0 0 .45rem;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.extra p{margin:0;font-size:.9rem;color:var(--muted)}
+.extra p strong{color:var(--text)}
+.alt-chips{display:flex;flex-wrap:wrap;gap:.35rem}
+.alt-chips button{border:1px solid var(--line);border-radius:999px;padding:.28rem .65rem;font-size:.82rem;color:var(--muted)}
+.alt-chips button:hover{color:#fff;border-color:var(--line-2)}
+
+/* sections below */
+.block{margin-top:2.75rem}
+.block__head{display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap;margin-bottom:.9rem}
+.block__head h2{margin:0;font-size:1rem;font-weight:600}
+.block__head p{margin:0;color:var(--faint);font-size:.85rem}
+.mini{margin-left:auto;font-size:.8rem;color:var(--faint);padding:.3rem .5rem;border-radius:6px}
+.mini:hover{color:#fff;background:var(--panel-2)}
+.phrases{display:flex;flex-wrap:wrap;gap:.4rem}
+.phrase{
+  border:1px solid var(--line);border-radius:8px;background:var(--panel);
+  padding:.55rem .8rem;font-size:.88rem;text-align:left;color:var(--muted);
+}
+.phrase:hover{border-color:var(--line-2);color:#fff}
+.phrase small{display:block;color:var(--faint);font-size:.72rem;margin-top:.1rem}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}}
+.cards-list{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.cards-list li{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:.7rem .85rem}
+.cards-list li:not(.empty){cursor:pointer}
+.cards-list li:not(.empty):hover{border-color:var(--line-2)}
+.cards-list .from{color:var(--faint);font-size:.8rem}
+.cards-list .to{font-size:.92rem;margin-top:.1rem}
+.cards-list .meta{display:flex;justify-content:space-between;gap:.5rem;color:var(--faint);font-size:.7rem;margin-top:.35rem}
+.cards-list .del{color:var(--faint);font-size:.85rem;padding:0}
+.cards-list .del:hover{color:#fff}
+.cards-list .empty{color:var(--faint);border-style:dashed;text-align:center;padding:1rem;font-size:.85rem}
+
+.foot{margin-top:3rem;border-top:1px solid var(--line);padding-top:1.25rem;color:var(--faint);font-size:.82rem}
+.foot p{margin:.2rem 0}
+.foot strong{color:var(--muted);font-weight:500}
+.foot__fine{font-size:.75rem}
+
+.toast{
+  position:fixed;left:50%;bottom:1.25rem;transform:translate(-50%,8px);
+  background:#fff;color:#000;font-size:.88rem;font-weight:500;
+  padding:.55rem 1.1rem;border-radius:8px;
+  opacity:0;pointer-events:none;transition:.2s;z-index:80;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+</style>
+</head>
+<body>
+  <a class="skip" href="#translator">Skip to translator</a>
+
+  <header class="top">
+    <a class="brand" href="/" aria-label="BABEL home">
+      <span class="brand__globe" aria-hidden="true">🌐</span>
+      <span class="brand__word">BABEL<sup>°</sup></span>
+    </a>
+    <p class="top__tag"><span id="lang-count">207</span> languages · free · no sign-up</p>
+    <nav class="top__nav" aria-label="Site">
+      <button class="pill" id="nav-history" type="button">History</button>
+      <button class="pill" id="nav-favs" type="button">Saved</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Translator</h1>
+      <p class="hero__sub"><strong>207 languages.</strong> Type or speak — it translates as you go.</p>
+      <div class="hero__chips" id="quick-pairs" aria-label="Popular language pairs"></div>
+    </section>
+
+    <!-- ============ TRANSLATOR CARD ============ -->
+    <section class="card" id="translator" aria-label="Translator">
+      <div class="langbar">
+        <div class="picker" data-picker="from">
+          <button class="picker__btn" type="button" id="from-btn" aria-haspopup="listbox" aria-expanded="false">
+            <span class="picker__flag" id="from-flag">🇬🇧</span>
+            <span class="picker__name" id="from-name">Auto detect</span>
+            <span class="picker__caret" aria-hidden="true">▾</span>
+          </button>
+          <div class="picker__panel" id="from-panel" hidden>
+            <label class="search"><span aria-hidden="true">🔎</span><input type="search" id="from-search" placeholder="Search languages…" autocomplete="off"></label>
+            <div class="picker__list" id="from-list" role="listbox" aria-label="Source language"></div>
+          </div>
+        </div>
+
+        <button class="swap" id="swap" type="button" aria-label="Swap languages" title="Swap languages (Ctrl+Shift+S)">⇄</button>
+
+        <div class="picker" data-picker="to">
+          <button class="picker__btn" type="button" id="to-btn" aria-haspopup="listbox" aria-expanded="false">
+            <span class="picker__flag" id="to-flag">🇪🇸</span>
+            <span class="picker__name" id="to-name">Spanish</span>
+            <span class="picker__caret" aria-hidden="true">▾</span>
+          </button>
+          <div class="picker__panel" id="to-panel" hidden>
+            <label class="search"><span aria-hidden="true">🔎</span><input type="search" id="to-search" placeholder="Search languages…" autocomplete="off"></label>
+            <div class="picker__list" id="to-list" role="listbox" aria-label="Target language"></div>
+          </div>
+        </div>
+      </div>
+
+      <p class="detected" id="detected" hidden>Detected: <strong id="detected-name"></strong></p>
+      <p class="recents" id="recents" aria-label="Recently used languages"></p>
+
+      <div class="panes">
+        <div class="pane pane--in">
+          <textarea id="input" rows="6" maxlength="5000" placeholder="Type or speak something beautiful…" aria-label="Text to translate" dir="auto"></textarea>
+          <div class="pane__foot">
+            <span class="tools">
+              <button class="tool" id="mic" type="button" title="Speak (voice input)" aria-label="Speak your text">🎙️</button>
+              <button class="tool" id="listen-in" type="button" title="Listen" aria-label="Listen to source text">🔊</button>
+              <button class="tool" id="paste" type="button" title="Paste from clipboard" aria-label="Paste">📋</button>
+              <button class="tool" id="upload" type="button" title="Translate a .txt file" aria-label="Upload text file">📄</button>
+              <input type="file" id="file" accept=".txt,.md,.csv,.srt" hidden>
+              <button class="tool" id="clear" type="button" title="Clear" aria-label="Clear text">✕</button>
+            </span>
+            <span class="count"><span id="char-count">0</span> / 5,000 · <span id="word-count">0</span> words</span>
+          </div>
+        </div>
+
+        <div class="pane pane--out">
+          <div class="output" id="output" dir="auto" aria-live="polite" aria-label="Translation">
+            <span class="output__placeholder">Your translation appears here — in any of 200+ languages ✨</span>
+          </div>
+          <div class="thinking" id="thinking" hidden><i></i><i></i><i></i> translating…</div>
+          <div class="pane__foot">
+            <span class="tools">
+              <button class="tool" id="listen-out" type="button" title="Listen" aria-label="Listen to translation">🔊</button>
+              <button class="tool" id="copy" type="button" title="Copy translation" aria-label="Copy translation">⧉</button>
+              <button class="tool" id="star" type="button" title="Save to favourites" aria-label="Save translation">☆</button>
+              <button class="tool" id="download" type="button" title="Download .txt" aria-label="Download translation">⬇</button>
+              <button class="tool" id="share" type="button" title="Copy share link" aria-label="Share">🔗</button>
+            </span>
+            <span class="engine" id="engine-badge"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card__actions">
+        <button class="translate-btn" id="go" type="button">Translate <kbd>Ctrl ↵</kbd></button>
+        <p class="status" id="status" role="status"></p>
+      </div>
+
+      <div class="extras" id="extras" hidden>
+        <div class="extra" id="alternatives-wrap" hidden>
+          <h3>Also possible</h3>
+          <div class="alt-chips" id="alternatives"></div>
+        </div>
+        <div class="extra" id="dict-wrap" hidden>
+          <h3>Dictionary</h3>
+          <p id="dict-body"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PHRASEBOOK ============ -->
+    <section class="block" aria-labelledby="phrase-title">
+      <div class="block__head"><h2 id="phrase-title">Phrasebook</h2><p>Tap a phrase to translate it.</p></div>
+      <div class="phrases" id="phrases"></div>
+    </section>
+
+    <!-- ============ HISTORY / SAVED ============ -->
+    <section class="block grid2">
+      <div aria-labelledby="hist-title">
+        <div class="block__head"><h2 id="hist-title">History</h2><button class="mini" id="clear-history" type="button">Clear</button></div>
+        <ul class="cards-list" id="history-list"><li class="empty">Nothing yet — your translations will live here.</li></ul>
+      </div>
+      <div aria-labelledby="fav-title">
+        <div class="block__head"><h2 id="fav-title">Saved</h2><button class="mini" id="clear-favs" type="button">Clear</button></div>
+        <ul class="cards-list" id="fav-list"><li class="empty">Star a translation to keep it forever.</li></ul>
+      </div>
+    </section>
+
+
+    <footer class="foot">
+      <p><strong>BABEL°</strong> · 200+ languages · free, no sign-up</p>
+      <p class="foot__fine">Translations by Google Translate &amp; MyMemory.</p>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script>
+(() => {
+  // js/translator/languages.js
+  var LANGUAGES = [
+    ["af", "Afrikaans", "Afrikaans", "\u{1F1FF}\u{1F1E6}"],
+    ["sq", "Albanian", "Shqip", "\u{1F1E6}\u{1F1F1}"],
+    ["am", "Amharic", "\u12A0\u121B\u122D\u129B", "\u{1F1EA}\u{1F1F9}"],
+    ["ar", "Arabic", "\u0627\u0644\u0639\u0631\u0628\u064A\u0629", "\u{1F1F8}\u{1F1E6}"],
+    ["hy", "Armenian", "\u0540\u0561\u0575\u0565\u0580\u0565\u0576", "\u{1F1E6}\u{1F1F2}"],
+    ["as", "Assamese", "\u0985\u09B8\u09AE\u09C0\u09AF\u09BC\u09BE", "\u{1F1EE}\u{1F1F3}"],
+    ["ay", "Aymara", "Aymar aru", "\u{1F1E7}\u{1F1F4}"],
+    ["az", "Azerbaijani", "Az\u0259rbaycan", "\u{1F1E6}\u{1F1FF}"],
+    ["bm", "Bambara", "Bamanankan", "\u{1F1F2}\u{1F1F1}"],
+    ["eu", "Basque", "Euskara", "\u{1F1EA}\u{1F1F8}"],
+    ["be", "Belarusian", "\u0411\u0435\u043B\u0430\u0440\u0443\u0441\u043A\u0430\u044F", "\u{1F1E7}\u{1F1FE}"],
+    ["bn", "Bengali", "\u09AC\u09BE\u0982\u09B2\u09BE", "\u{1F1E7}\u{1F1E9}"],
+    ["bho", "Bhojpuri", "\u092D\u094B\u091C\u092A\u0941\u0930\u0940", "\u{1F1EE}\u{1F1F3}"],
+    ["bs", "Bosnian", "Bosanski", "\u{1F1E7}\u{1F1E6}"],
+    ["bg", "Bulgarian", "\u0411\u044A\u043B\u0433\u0430\u0440\u0441\u043A\u0438", "\u{1F1E7}\u{1F1EC}"],
+    ["ca", "Catalan", "Catal\xE0", "\u{1F1EA}\u{1F1F8}"],
+    ["ceb", "Cebuano", "Bisaya", "\u{1F1F5}\u{1F1ED}"],
+    ["zh-CN", "Chinese (Simplified)", "\u4E2D\u6587\u7B80\u4F53", "\u{1F1E8}\u{1F1F3}"],
+    ["zh-TW", "Chinese (Traditional)", "\u4E2D\u6587\u7E41\u9AD4", "\u{1F1F9}\u{1F1FC}"],
+    ["co", "Corsican", "Corsu", "\u{1F1EB}\u{1F1F7}"],
+    ["hr", "Croatian", "Hrvatski", "\u{1F1ED}\u{1F1F7}"],
+    ["cs", "Czech", "\u010Ce\u0161tina", "\u{1F1E8}\u{1F1FF}"],
+    ["da", "Danish", "Dansk", "\u{1F1E9}\u{1F1F0}"],
+    ["dv", "Dhivehi", "\u078B\u07A8\u0788\u07AC\u0780\u07A8", "\u{1F1F2}\u{1F1FB}"],
+    ["doi", "Dogri", "\u0921\u094B\u0917\u0930\u0940", "\u{1F1EE}\u{1F1F3}"],
+    ["nl", "Dutch", "Nederlands", "\u{1F1F3}\u{1F1F1}"],
+    ["en", "English", "English", "\u{1F1EC}\u{1F1E7}"],
+    ["eo", "Esperanto", "Esperanto", "\u{1F30D}"],
+    ["et", "Estonian", "Eesti", "\u{1F1EA}\u{1F1EA}"],
+    ["ee", "Ewe", "E\u028Begbe", "\u{1F1EC}\u{1F1ED}"],
+    ["fil", "Filipino", "Filipino", "\u{1F1F5}\u{1F1ED}"],
+    ["fi", "Finnish", "Suomi", "\u{1F1EB}\u{1F1EE}"],
+    ["fr", "French", "Fran\xE7ais", "\u{1F1EB}\u{1F1F7}"],
+    ["fy", "Frisian", "Frysk", "\u{1F1F3}\u{1F1F1}"],
+    ["gl", "Galician", "Galego", "\u{1F1EA}\u{1F1F8}"],
+    ["ka", "Georgian", "\u10E5\u10D0\u10E0\u10D7\u10E3\u10DA\u10D8", "\u{1F1EC}\u{1F1EA}"],
+    ["de", "German", "Deutsch", "\u{1F1E9}\u{1F1EA}"],
+    ["el", "Greek", "\u0395\u03BB\u03BB\u03B7\u03BD\u03B9\u03BA\u03AC", "\u{1F1EC}\u{1F1F7}"],
+    ["gn", "Guarani", "Guarani", "\u{1F1F5}\u{1F1FE}"],
+    ["gu", "Gujarati", "\u0A97\u0AC1\u0A9C\u0AB0\u0ABE\u0AA4\u0AC0", "\u{1F1EE}\u{1F1F3}"],
+    ["ht", "Haitian Creole", "Krey\xF2l Ayisyen", "\u{1F1ED}\u{1F1F9}"],
+    ["ha", "Hausa", "Hausa", "\u{1F1F3}\u{1F1EC}"],
+    ["haw", "Hawaiian", "\u02BB\u014Clelo Hawai\u02BBi", "\u{1F1FA}\u{1F1F8}"],
+    ["he", "Hebrew", "\u05E2\u05D1\u05E8\u05D9\u05EA", "\u{1F1EE}\u{1F1F1}"],
+    ["hi", "Hindi", "\u0939\u093F\u0928\u094D\u0926\u0940", "\u{1F1EE}\u{1F1F3}"],
+    ["hmn", "Hmong", "Hmong", "\u{1F1E8}\u{1F1F3}"],
+    ["hu", "Hungarian", "Magyar", "\u{1F1ED}\u{1F1FA}"],
+    ["is", "Icelandic", "\xCDslenska", "\u{1F1EE}\u{1F1F8}"],
+    ["ig", "Igbo", "Igbo", "\u{1F1F3}\u{1F1EC}"],
+    ["id", "Indonesian", "Bahasa Indonesia", "\u{1F1EE}\u{1F1E9}"],
+    ["ga", "Irish", "Gaeilge", "\u{1F1EE}\u{1F1EA}"],
+    ["it", "Italian", "Italiano", "\u{1F1EE}\u{1F1F9}"],
+    ["ja", "Japanese", "\u65E5\u672C\u8A9E", "\u{1F1EF}\u{1F1F5}"],
+    ["jv", "Javanese", "Basa Jawa", "\u{1F1EE}\u{1F1E9}"],
+    ["kn", "Kannada", "\u0C95\u0CA8\u0CCD\u0CA8\u0CA1", "\u{1F1EE}\u{1F1F3}"],
+    ["kk", "Kazakh", "\u049A\u0430\u0437\u0430\u049B\u0448\u0430", "\u{1F1F0}\u{1F1FF}"],
+    ["km", "Khmer", "\u1797\u17B6\u179F\u17B6\u1781\u17D2\u1798\u17C2\u179A", "\u{1F1F0}\u{1F1ED}"],
+    ["rw", "Kinyarwanda", "Kinyarwanda", "\u{1F1F7}\u{1F1FC}"],
+    ["gom", "Konkani", "\u0915\u094B\u0902\u0915\u0923\u0940", "\u{1F1EE}\u{1F1F3}"],
+    ["ko", "Korean", "\uD55C\uAD6D\uC5B4", "\u{1F1F0}\u{1F1F7}"],
+    ["kri", "Krio", "Krio", "\u{1F1F8}\u{1F1F1}"],
+    ["ku", "Kurdish (Kurmanji)", "Kurmanc\xEE", "\u{1F1EE}\u{1F1F6}"],
+    ["ckb", "Kurdish (Sorani)", "\u06A9\u0648\u0631\u062F\u06CC", "\u{1F1EE}\u{1F1F6}"],
+    ["ky", "Kyrgyz", "\u041A\u044B\u0440\u0433\u044B\u0437\u0447\u0430", "\u{1F1F0}\u{1F1EC}"],
+    ["lo", "Lao", "\u0EA5\u0EB2\u0EA7", "\u{1F1F1}\u{1F1E6}"],
+    ["la", "Latin", "Latina", "\u{1F3DB}\uFE0F"],
+    ["lv", "Latvian", "Latvie\u0161u", "\u{1F1F1}\u{1F1FB}"],
+    ["ln", "Lingala", "Ling\xE1la", "\u{1F1E8}\u{1F1E9}"],
+    ["lt", "Lithuanian", "Lietuvi\u0173", "\u{1F1F1}\u{1F1F9}"],
+    ["lb", "Luxembourgish", "L\xEBtzebuergesch", "\u{1F1F1}\u{1F1FA}"],
+    ["mk", "Macedonian", "\u041C\u0430\u043A\u0435\u0434\u043E\u043D\u0441\u043A\u0438", "\u{1F1F2}\u{1F1F0}"],
+    ["mai", "Maithili", "\u092E\u0948\u0925\u093F\u0932\u0940", "\u{1F1EE}\u{1F1F3}"],
+    ["mg", "Malagasy", "Malagasy", "\u{1F1F2}\u{1F1EC}"],
+    ["ms", "Malay", "Bahasa Melayu", "\u{1F1F2}\u{1F1FE}"],
+    ["ml", "Malayalam", "\u0D2E\u0D32\u0D2F\u0D3E\u0D33\u0D02", "\u{1F1EE}\u{1F1F3}"],
+    ["mt", "Maltese", "Malti", "\u{1F1F2}\u{1F1F9}"],
+    ["mi", "Maori", "Te Reo M\u0101ori", "\u{1F1F3}\u{1F1FF}"],
+    ["mr", "Marathi", "\u092E\u0930\u093E\u0920\u0940", "\u{1F1EE}\u{1F1F3}"],
+    ["mni-Mtei", "Meiteilon", "\uABC3\uABE9\uABC7\uABE9\uABC2\uABE3\uABDF", "\u{1F1EE}\u{1F1F3}"],
+    ["lus", "Mizo", "Mizo \u1E6Dawng", "\u{1F1EE}\u{1F1F3}"],
+    ["mn", "Mongolian", "\u041C\u043E\u043D\u0433\u043E\u043B", "\u{1F1F2}\u{1F1F3}"],
+    ["my", "Myanmar (Burmese)", "\u1019\u103C\u1014\u103A\u1019\u102C", "\u{1F1F2}\u{1F1F2}"],
+    ["ne", "Nepali", "\u0928\u0947\u092A\u093E\u0932\u0940", "\u{1F1F3}\u{1F1F5}"],
+    ["no", "Norwegian", "Norsk", "\u{1F1F3}\u{1F1F4}"],
+    ["ny", "Nyanja (Chichewa)", "ChiChe\u0175a", "\u{1F1F2}\u{1F1FC}"],
+    ["or", "Odia (Oriya)", "\u0B13\u0B21\u0B3C\u0B3F\u0B06", "\u{1F1EE}\u{1F1F3}"],
+    ["om", "Oromo", "Afaan Oromoo", "\u{1F1EA}\u{1F1F9}"],
+    ["ps", "Pashto", "\u067E\u069A\u062A\u0648", "\u{1F1E6}\u{1F1EB}"],
+    ["fa", "Persian", "\u0641\u0627\u0631\u0633\u06CC", "\u{1F1EE}\u{1F1F7}"],
+    ["pl", "Polish", "Polski", "\u{1F1F5}\u{1F1F1}"],
+    ["pt", "Portuguese", "Portugu\xEAs", "\u{1F1F5}\u{1F1F9}"],
+    ["pa", "Punjabi", "\u0A2A\u0A70\u0A1C\u0A3E\u0A2C\u0A40", "\u{1F1EE}\u{1F1F3}"],
+    ["qu", "Quechua", "Runasimi", "\u{1F1F5}\u{1F1EA}"],
+    ["ro", "Romanian", "Rom\xE2n\u0103", "\u{1F1F7}\u{1F1F4}"],
+    ["ru", "Russian", "\u0420\u0443\u0441\u0441\u043A\u0438\u0439", "\u{1F1F7}\u{1F1FA}"],
+    ["sm", "Samoan", "Gagana Samoa", "\u{1F1FC}\u{1F1F8}"],
+    ["sa", "Sanskrit", "\u0938\u0902\u0938\u094D\u0915\u0943\u0924\u092E\u094D", "\u{1F1EE}\u{1F1F3}"],
+    ["gd", "Scots Gaelic", "G\xE0idhlig", "\u{1F3F4}\u{D0067}\u{D0062}\u{D0073}\u{D0063}\u{D0074}\u{D007F}"],
+    ["nso", "Sepedi", "Sepedi", "\u{1F1FF}\u{1F1E6}"],
+    ["sr", "Serbian", "\u0421\u0440\u043F\u0441\u043A\u0438", "\u{1F1F7}\u{1F1F8}"],
+    ["st", "Sesotho", "Sesotho", "\u{1F1F1}\u{1F1F8}"],
+    ["sn", "Shona", "ChiShona", "\u{1F1FF}\u{1F1FC}"],
+    ["sd", "Sindhi", "\u0633\u0646\u068C\u064A", "\u{1F1F5}\u{1F1F0}"],
+    ["si", "Sinhala", "\u0DC3\u0DD2\u0D82\u0DC4\u0DBD", "\u{1F1F1}\u{1F1F0}"],
+    ["sk", "Slovak", "Sloven\u010Dina", "\u{1F1F8}\u{1F1F0}"],
+    ["sl", "Slovenian", "Sloven\u0161\u010Dina", "\u{1F1F8}\u{1F1EE}"],
+    ["so", "Somali", "Soomaali", "\u{1F1F8}\u{1F1F4}"],
+    ["es", "Spanish", "Espa\xF1ol", "\u{1F1EA}\u{1F1F8}"],
+    ["su", "Sundanese", "Basa Sunda", "\u{1F1EE}\u{1F1E9}"],
+    ["sw", "Swahili", "Kiswahili", "\u{1F1F0}\u{1F1EA}"],
+    ["sv", "Swedish", "Svenska", "\u{1F1F8}\u{1F1EA}"],
+    ["tl", "Tagalog", "Tagalog", "\u{1F1F5}\u{1F1ED}"],
+    ["tg", "Tajik", "\u0422\u043E\u04B7\u0438\u043A\u04E3", "\u{1F1F9}\u{1F1EF}"],
+    ["ta", "Tamil", "\u0BA4\u0BAE\u0BBF\u0BB4\u0BCD", "\u{1F1EE}\u{1F1F3}"],
+    ["tt", "Tatar", "\u0422\u0430\u0442\u0430\u0440", "\u{1F1F7}\u{1F1FA}"],
+    ["te", "Telugu", "\u0C24\u0C46\u0C32\u0C41\u0C17\u0C41", "\u{1F1EE}\u{1F1F3}"],
+    ["th", "Thai", "\u0E44\u0E17\u0E22", "\u{1F1F9}\u{1F1ED}"],
+    ["ti", "Tigrinya", "\u1275\u130D\u122D\u129B", "\u{1F1EA}\u{1F1F7}"],
+    ["ts", "Tsonga", "Xitsonga", "\u{1F1FF}\u{1F1E6}"],
+    ["tr", "Turkish", "T\xFCrk\xE7e", "\u{1F1F9}\u{1F1F7}"],
+    ["tk", "Turkmen", "T\xFCrkmen", "\u{1F1F9}\u{1F1F2}"],
+    ["ak", "Twi (Akan)", "Twi", "\u{1F1EC}\u{1F1ED}"],
+    ["uk", "Ukrainian", "\u0423\u043A\u0440\u0430\u0457\u043D\u0441\u044C\u043A\u0430", "\u{1F1FA}\u{1F1E6}"],
+    ["ur", "Urdu", "\u0627\u0631\u062F\u0648", "\u{1F1F5}\u{1F1F0}"],
+    ["ug", "Uyghur", "\u0626\u06C7\u064A\u063A\u06C7\u0631\u0686\u06D5", "\u{1F1E8}\u{1F1F3}"],
+    ["uz", "Uzbek", "O\u02BBzbek", "\u{1F1FA}\u{1F1FF}"],
+    ["vi", "Vietnamese", "Ti\u1EBFng Vi\u1EC7t", "\u{1F1FB}\u{1F1F3}"],
+    ["cy", "Welsh", "Cymraeg", "\u{1F3F4}\u{D0067}\u{D0062}\u{D0077}\u{D006C}\u{D0073}\u{D007F}"],
+    ["xh", "Xhosa", "isiXhosa", "\u{1F1FF}\u{1F1E6}"],
+    ["yi", "Yiddish", "\u05D9\u05D9\u05B4\u05D3\u05D9\u05E9", "\u2721\uFE0F"],
+    ["yo", "Yoruba", "Yor\xF9b\xE1", "\u{1F1F3}\u{1F1EC}"],
+    ["zu", "Zulu", "isiZulu", "\u{1F1FF}\u{1F1E6}"],
+    // — 2024 expansion languages —
+    ["ab", "Abkhaz", "\u0410\u0525\u0441\u0448\u04D9\u0430", "\u{1F1EC}\u{1F1EA}"],
+    ["ace", "Acehnese", "Bahsa Ac\xE8h", "\u{1F1EE}\u{1F1E9}"],
+    ["ach", "Acholi", "Lwo", "\u{1F1FA}\u{1F1EC}"],
+    ["aa", "Afar", "Qafar af", "\u{1F1EA}\u{1F1F9}"],
+    ["awa", "Awadhi", "\u0905\u0935\u0927\u0940", "\u{1F1EE}\u{1F1F3}"],
+    ["bal", "Balinese", "Basa Bali", "\u{1F1EE}\u{1F1E9}"],
+    ["bew", "Betawi", "Betawi", "\u{1F1EE}\u{1F1E9}"],
+    ["bik", "Bikol", "Bikol", "\u{1F1F5}\u{1F1ED}"],
+    ["br", "Breton", "Brezhoneg", "\u{1F1EB}\u{1F1F7}"],
+    ["yue", "Cantonese", "\u7CB5\u8A9E", "\u{1F1ED}\u{1F1F0}"],
+    ["chr", "Chechen", "\u041D\u043E\u0445\u0447\u0438\u0439\u043D", "\u{1F1F7}\u{1F1FA}"],
+    ["chk", "Chuukese", "Chuuk", "\u{1F1EB}\u{1F1F2}"],
+    ["crh", "Crimean Tatar", "Q\u0131r\u0131mtatar", "\u{1F1FA}\u{1F1E6}"],
+    ["fa-AF", "Dari", "\u062F\u0631\u06CC", "\u{1F1E6}\u{1F1EB}"],
+    ["din", "Dinka", "Thu\u0254\u014Bj\xE4\u014B", "\u{1F1F8}\u{1F1F8}"],
+    ["dov", "Dombe", "Dombe", "\u{1F1FF}\u{1F1FC}"],
+    ["dyu", "Dyula", "Julakan", "\u{1F1E8}\u{1F1EE}"],
+    ["dz", "Dzongkha", "\u0F62\u0FAB\u0F7C\u0F44\u0F0B\u0F41", "\u{1F1E7}\u{1F1F9}"],
+    ["fo", "Faroese", "F\xF8royskt", "\u{1F1EB}\u{1F1F4}"],
+    ["fj", "Fijian", "Vosa VakaViti", "\u{1F1EB}\u{1F1EF}"],
+    ["fon", "Fon", "F\u0254\u0300ngb\xE8", "\u{1F1E7}\u{1F1EF}"],
+    ["fur", "Friulian", "Furlan", "\u{1F1EE}\u{1F1F9}"],
+    ["ff", "Fulani", "Fulfulde", "\u{1F1F3}\u{1F1EC}"],
+    ["gaa", "Ga", "G\xE3", "\u{1F1EC}\u{1F1ED}"],
+    ["hil", "Hiligaynon", "Ilonggo", "\u{1F1F5}\u{1F1ED}"],
+    ["ilo", "Ilocano", "Iloko", "\u{1F1F5}\u{1F1ED}"],
+    ["jam", "Jamaican Patois", "Patwah", "\u{1F1EF}\u{1F1F2}"],
+    ["kac", "Jingpo", "Jingpho", "\u{1F1F2}\u{1F1F2}"],
+    ["kha", "Khasi", "Khasi", "\u{1F1EE}\u{1F1F3}"],
+    ["cgg", "Kiga", "Rukiga", "\u{1F1FA}\u{1F1EC}"],
+    ["kg", "Kikongo", "Kikongo", "\u{1F1E8}\u{1F1E9}"],
+    ["ktu", "Kituba", "Kituba", "\u{1F1E8}\u{1F1E9}"],
+    ["trp", "Kokborok", "Kokborok", "\u{1F1EE}\u{1F1F3}"],
+    ["kv", "Komi", "\u041A\u043E\u043C\u0438", "\u{1F1F7}\u{1F1FA}"],
+    ["ltg", "Latgalian", "Latgal\u012B\u0161u", "\u{1F1F1}\u{1F1FB}"],
+    ["lij", "Ligurian", "L\xECgure", "\u{1F1EE}\u{1F1F9}"],
+    ["li", "Limburgish", "L\xE8mburgs", "\u{1F1F3}\u{1F1F1}"],
+    ["lmo", "Lombard", "Lombard", "\u{1F1EE}\u{1F1F9}"],
+    ["luo", "Luo", "Dholuo", "\u{1F1F0}\u{1F1EA}"],
+    ["mad", "Madurese", "Madhur\xE2", "\u{1F1EE}\u{1F1E9}"],
+    ["mak", "Makassar", "Makassar", "\u{1F1EE}\u{1F1E9}"],
+    ["mam", "Mam", "Mam", "\u{1F1EC}\u{1F1F9}"],
+    ["gv", "Manx", "Gaelg", "\u{1F1EE}\u{1F1F2}"],
+    ["mh", "Marshallese", "Kajin M\u0327aje\u013C", "\u{1F1F2}\u{1F1ED}"],
+    ["mwr", "Marwadi", "\u092E\u093E\u0930\u0935\u093E\u0921\u093C\u0940", "\u{1F1EE}\u{1F1F3}"],
+    ["mfe", "Mauritian Creole", "Morisien", "\u{1F1F2}\u{1F1FA}"],
+    ["min", "Minangkabau", "Minangkabau", "\u{1F1EE}\u{1F1E9}"],
+    ["ndc-ZW", "Ndau", "Ndau", "\u{1F1FF}\u{1F1FC}"],
+    ["nr", "Ndebele", "isiNdebele", "\u{1F1FF}\u{1F1E6}"],
+    ["new", "Nepalbhasa", "\u0928\u0947\u092A\u093E\u0932 \u092D\u093E\u0937\u093E", "\u{1F1F3}\u{1F1F5}"],
+    ["nus", "Nuer", "Nuer", "\u{1F1F8}\u{1F1F8}"],
+    ["oc", "Occitan", "Occitan", "\u{1F1EB}\u{1F1F7}"],
+    ["os", "Ossetian", "\u0418\u0440\u043E\u043D", "\u{1F1F7}\u{1F1FA}"],
+    ["pag", "Pangasinan", "Pangasinan", "\u{1F1F5}\u{1F1ED}"],
+    ["pap", "Papiamento", "Papiamento", "\u{1F1E8}\u{1F1FC}"],
+    ["rom", "Romani", "Romani", "\u{1F30D}"],
+    ["run", "Rundi", "Kirundi", "\u{1F1E7}\u{1F1EE}"],
+    ["scn", "Sicilian", "Sicilianu", "\u{1F1EE}\u{1F1F9}"],
+    ["shn", "Shan", "\u101B\u103E\u1019\u103A\u1038", "\u{1F1F2}\u{1F1F2}"],
+    ["szl", "Silesian", "\u015Al\u014Dnski", "\u{1F1F5}\u{1F1F1}"],
+    ["sus", "Susu", "Sosoxui", "\u{1F1EC}\u{1F1F3}"],
+    ["ss", "Swati", "siSwati", "\u{1F1F8}\u{1F1FF}"],
+    ["to", "Tongan", "Lea FakaTonga", "\u{1F1F9}\u{1F1F4}"],
+    ["tiv", "Tiv", "Tiv", "\u{1F1F3}\u{1F1EC}"],
+    ["tpi", "Tok Pisin", "Tok Pisin", "\u{1F1F5}\u{1F1EC}"],
+    ["tum", "Tumbuka", "ChiTumbuka", "\u{1F1F2}\u{1F1FC}"],
+    ["tyv", "Tuvan", "\u0422\u044B\u0432\u0430", "\u{1F1F7}\u{1F1FA}"],
+    ["udm", "Udmurt", "\u0423\u0434\u043C\u0443\u0440\u0442", "\u{1F1F7}\u{1F1FA}"],
+    ["ve", "Venda", "Tshiven\u1E13a", "\u{1F1FF}\u{1F1E6}"],
+    ["vec", "Venetian", "Veneto", "\u{1F1EE}\u{1F1F9}"],
+    ["war", "Waray", "Waray", "\u{1F1F5}\u{1F1ED}"],
+    ["wo", "Wolof", "Wolof", "\u{1F1F8}\u{1F1F3}"],
+    ["sah", "Yakut", "\u0421\u0430\u0445\u0430", "\u{1F1F7}\u{1F1FA}"],
+    ["yua", "Yucatec Maya", "Maya", "\u{1F1F2}\u{1F1FD}"],
+    ["zap", "Zapotec", "Zapotec", "\u{1F1F2}\u{1F1FD}"]
+  ];
+  var BY_CODE = new Map(LANGUAGES.map(([code, name, native, flag]) => [code, { code, name, native, flag }]));
+  var POPULAR = ["en", "es", "fr", "de", "it", "pt", "nl", "ja", "ko", "zh-CN", "ar", "hi", "ru", "uk", "pl", "tr", "sv", "id", "vi", "th"];
+  var RTL = /* @__PURE__ */ new Set(["ar", "fa", "fa-AF", "he", "ur", "ps", "sd", "ckb", "ug", "yi", "dv"]);
+  var getLang = (code) => BY_CODE.get(code) || { code, name: code, native: code, flag: "\u{1F310}" };
+  var isRTL = (code) => RTL.has(code);
+
+  // js/translator/engine.js
+  function chunkText(text, max = 420) {
+    if (text.length <= max) return [text];
+    const chunks = [];
+    let rest = text;
+    while (rest.length > max) {
+      let cut = rest.lastIndexOf("\n", max);
+      if (cut < max * 0.4) cut = Math.max(
+        rest.lastIndexOf(". ", max),
+        rest.lastIndexOf("! ", max),
+        rest.lastIndexOf("? ", max),
+        rest.lastIndexOf("\u0964 ", max)
+      );
+      if (cut < max * 0.4) cut = rest.lastIndexOf(" ", max);
+      if (cut <= 0) cut = max;
+      else cut += 1;
+      chunks.push(rest.slice(0, cut));
+      rest = rest.slice(cut);
+    }
+    if (rest) chunks.push(rest);
+    return chunks;
+  }
+  function parseGoogle(json) {
+    if (!json || !Array.isArray(json[0])) throw new Error("Bad Google response");
+    return {
+      text: json[0].map((seg) => Array.isArray(seg) ? seg[0] || "" : "").join(""),
+      detected: json[2] || null
+    };
+  }
+  var myMemoryCode = (c) => c === "he" ? "iw" : c === "zh-CN" ? "zh-CN" : c === "zh-TW" ? "zh-TW" : c.split("-")[0] === "mni" ? "en" : c;
+  async function viaProxy(text, sl, tl, fetchFn) {
+    const r = await fetchFn(`/api/translate?sl=${encodeURIComponent(sl)}&tl=${encodeURIComponent(tl)}&q=${encodeURIComponent(text)}`);
+    if (!r.ok) throw new Error(`proxy ${r.status}`);
+    const j = await r.json();
+    if (!j.translated && j.translated !== "") throw new Error("proxy empty");
+    return { text: j.translated, detected: j.detected || null, engine: "BABEL Cloud" };
+  }
+  async function viaGoogle(text, sl, tl, fetchFn) {
+    const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=${encodeURIComponent(sl)}&tl=${encodeURIComponent(tl)}&dt=t&q=${encodeURIComponent(text)}`;
+    const r = await fetchFn(url);
+    if (!r.ok) throw new Error(`google ${r.status}`);
+    const parsed = parseGoogle(await r.json());
+    return { ...parsed, engine: "Google Translate" };
+  }
+  async function viaMyMemory(text, sl, tl, fetchFn) {
+    const from = sl === "auto" ? "autodetect" : myMemoryCode(sl);
+    const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(text)}&langpair=${encodeURIComponent(from + "|" + myMemoryCode(tl))}`;
+    const r = await fetchFn(url);
+    if (!r.ok) throw new Error(`mymemory ${r.status}`);
+    const j = await r.json();
+    const translated = j?.responseData?.translatedText;
+    if (!translated) throw new Error("mymemory empty");
+    const alternatives = [...new Set((j.matches || []).map((m) => m.translation).filter((t) => t && t.toLowerCase() !== translated.toLowerCase()))].slice(0, 4);
+    return { text: translated, detected: j.responseData.detectedLanguage || null, engine: "MyMemory", alternatives };
+  }
+  var OFFLINE = {
+    "hello": { es: "Hola", fr: "Bonjour", de: "Hallo", it: "Ciao", pt: "Ol\xE1", nl: "Hallo", ru: "\u041F\u0440\u0438\u0432\u0435\u0442", ja: "\u3053\u3093\u306B\u3061\u306F", ko: "\uC548\uB155\uD558\uC138\uC694", "zh-CN": "\u4F60\u597D", ar: "\u0645\u0631\u062D\u0628\u0627", hi: "\u0928\u092E\u0938\u094D\u0924\u0947", uk: "\u041F\u0440\u0438\u0432\u0456\u0442", pl: "Cze\u015B\u0107", tr: "Merhaba", sv: "Hej", el: "\u0393\u03B5\u03B9\u03B1 \u03C3\u03B1\u03C2", he: "\u05E9\u05DC\u05D5\u05DD", th: "\u0E2A\u0E27\u0E31\u0E2A\u0E14\u0E35", vi: "Xin ch\xE0o", id: "Halo", sw: "Jambe" },
+    "thank you": { es: "Gracias", fr: "Merci", de: "Danke", it: "Grazie", pt: "Obrigado", nl: "Dank je", ru: "\u0421\u043F\u0430\u0441\u0438\u0431\u043E", ja: "\u3042\u308A\u304C\u3068\u3046", ko: "\uAC10\uC0AC\uD569\uB2C8\uB2E4", "zh-CN": "\u8C22\u8C22", ar: "\u0634\u0643\u0631\u0627 \u0644\u0643", hi: "\u0927\u0928\u094D\u092F\u0935\u093E\u0926", uk: "\u0414\u044F\u043A\u0443\u044E", pl: "Dzi\u0119kuj\u0119", tr: "Te\u015Fekk\xFCr ederim", sv: "Tack", el: "\u0395\u03C5\u03C7\u03B1\u03C1\u03B9\u03C3\u03C4\u03CE", he: "\u05EA\u05D5\u05D3\u05D4", th: "\u0E02\u0E2D\u0E1A\u0E04\u0E38\u0E13", vi: "C\u1EA3m \u01A1n", id: "Terima kasih", sw: "Asante" },
+    "thank you very much": { es: "Muchas gracias", fr: "Merci beaucoup", de: "Vielen Dank", it: "Grazie mille", pt: "Muito obrigado", nl: "Hartelijk dank", ru: "\u0411\u043E\u043B\u044C\u0448\u043E\u0435 \u0441\u043F\u0430\u0441\u0438\u0431\u043E", ja: "\u3069\u3046\u3082\u3042\u308A\u304C\u3068\u3046\u3054\u3056\u3044\u307E\u3059", ko: "\uB300\uB2E8\uD788 \uAC10\uC0AC\uD569\uB2C8\uB2E4", "zh-CN": "\u975E\u5E38\u611F\u8C22", ar: "\u0634\u0643\u0631\u0627 \u062C\u0632\u064A\u0644\u0627", hi: "\u092C\u0939\u0941\u0924-\u092C\u0939\u0941\u0924 \u0927\u0928\u094D\u092F\u0935\u093E\u0926", uk: "\u0414\u0443\u0436\u0435 \u0434\u044F\u043A\u0443\u044E", pl: "Dzi\u0119kuj\u0119 bardzo", tr: "\xC7ok te\u015Fekk\xFCr ederim", sv: "Tack s\xE5 mycket", el: "\u0395\u03C5\u03C7\u03B1\u03C1\u03B9\u03C3\u03C4\u03CE \u03C0\u03BF\u03BB\u03CD", he: "\u05EA\u05D5\u05D3\u05D4 \u05E8\u05D1\u05D4", th: "\u0E02\u0E2D\u0E1A\u0E04\u0E38\u0E13\u0E21\u0E32\u0E01", vi: "C\u1EA3m \u01A1n r\u1EA5t nhi\u1EC1u", id: "Terima kasih banyak", sw: "Asante sana" },
+    "please": { es: "Por favor", fr: "S\u2019il vous pla\xEEt", de: "Bitte", it: "Per favore", pt: "Por favor", nl: "Alsjeblieft", ru: "\u041F\u043E\u0436\u0430\u043B\u0443\u0439\u0441\u0442\u0430", ja: "\u304A\u9858\u3044\u3057\u307E\u3059", ko: "\uC81C\uBC1C", "zh-CN": "\u8BF7", ar: "\u0645\u0646 \u0641\u0636\u0644\u0643", hi: "\u0915\u0943\u092A\u092F\u093E", uk: "\u0411\u0443\u0434\u044C \u043B\u0430\u0441\u043A\u0430", pl: "Prosz\u0119", tr: "L\xFCtfen", sv: "Sn\xE4lla", el: "\u03A0\u03B1\u03C1\u03B1\u03BA\u03B1\u03BB\u03CE", he: "\u05D1\u05D1\u05E7\u05E9\u05D4", th: "\u0E01\u0E23\u0E38\u0E13\u0E32", vi: "L\xE0m \u01A1n", id: "Silakan", sw: "Tafadhali" },
+    "goodbye": { es: "Adi\xF3s", fr: "Au revoir", de: "Auf Wiedersehen", it: "Arrivederci", pt: "Adeus", nl: "Tot ziens", ru: "\u0414\u043E \u0441\u0432\u0438\u0434\u0430\u043D\u0438\u044F", ja: "\u3055\u3088\u3046\u306A\u3089", ko: "\uC548\uB155\uD788 \uAC00\uC138\uC694", "zh-CN": "\u518D\u89C1", ar: "\u0648\u062F\u0627\u0639\u0627", hi: "\u0905\u0932\u0935\u093F\u0926\u093E", uk: "\u0414\u043E \u043F\u043E\u0431\u0430\u0447\u0435\u043D\u043D\u044F", pl: "Do widzenia", tr: "Ho\u015F\xE7a kal", sv: "Hej d\xE5", el: "\u0391\u03BD\u03C4\u03AF\u03BF", he: "\u05DC\u05D4\u05EA\u05E8\u05D0\u05D5\u05EA", th: "\u0E25\u0E32\u0E01\u0E48\u0E2D\u0E19", vi: "T\u1EA1m bi\u1EC7t", id: "Selamat tinggal", sw: "Kwaheri" },
+    "yes": { es: "S\xED", fr: "Oui", de: "Ja", it: "S\xEC", pt: "Sim", nl: "Ja", ru: "\u0414\u0430", ja: "\u306F\u3044", ko: "\uB124", "zh-CN": "\u662F", ar: "\u0646\u0639\u0645", hi: "\u0939\u093E\u0901", uk: "\u0422\u0430\u043A", pl: "Tak", tr: "Evet", sv: "Ja", el: "\u039D\u03B1\u03B9", he: "\u05DB\u05DF", th: "\u0E43\u0E0A\u0E48", vi: "V\xE2ng", id: "Ya", sw: "Ndiyo" },
+    "no": { es: "No", fr: "Non", de: "Nein", it: "No", pt: "N\xE3o", nl: "Nee", ru: "\u041D\u0435\u0442", ja: "\u3044\u3044\u3048", ko: "\uC544\uB2C8\uC694", "zh-CN": "\u4E0D", ar: "\u0644\u0627", hi: "\u0928\u0939\u0940\u0902", uk: "\u041D\u0456", pl: "Nie", tr: "Hay\u0131r", sv: "Nej", el: "\u038C\u03C7\u03B9", he: "\u05DC\u05D0", th: "\u0E44\u0E21\u0E48", vi: "Kh\xF4ng", id: "Tidak", sw: "Hapana" },
+    "i love you": { es: "Te quiero", fr: "Je t\u2019aime", de: "Ich liebe dich", it: "Ti amo", pt: "Eu te amo", nl: "Ik hou van je", ru: "\u042F \u0442\u0435\u0431\u044F \u043B\u044E\u0431\u043B\u044E", ja: "\u611B\u3057\u3066\u308B", ko: "\uC0AC\uB791\uD574", "zh-CN": "\u6211\u7231\u4F60", ar: "\u0623\u062D\u0628\u0643", hi: "\u092E\u0948\u0902 \u0924\u0941\u092E\u0938\u0947 \u092A\u094D\u092F\u093E\u0930 \u0915\u0930\u0924\u093E \u0939\u0942\u0901", uk: "\u042F \u0442\u0435\u0431\u0435 \u043A\u043E\u0445\u0430\u044E", pl: "Kocham ci\u0119", tr: "Seni seviyorum", sv: "Jag \xE4lskar dig", el: "\u03A3\u2019 \u03B1\u03B3\u03B1\u03C0\u03CE", he: "\u05D0\u05E0\u05D9 \u05D0\u05D5\u05D4\u05D1 \u05D0\u05D5\u05EA\u05DA", th: "\u0E09\u0E31\u0E19\u0E23\u0E31\u0E01\u0E04\u0E38\u0E13", vi: "Anh y\xEAu em", id: "Aku cinta kamu", sw: "Ninakupenda" },
+    "good morning": { es: "Buenos d\xEDas", fr: "Bonjour", de: "Guten Morgen", it: "Buongiorno", pt: "Bom dia", nl: "Goedemorgen", ru: "\u0414\u043E\u0431\u0440\u043E\u0435 \u0443\u0442\u0440\u043E", ja: "\u304A\u306F\u3088\u3046\u3054\u3056\u3044\u307E\u3059", ko: "\uC88B\uC740 \uC544\uCE68", "zh-CN": "\u65E9\u4E0A\u597D", ar: "\u0635\u0628\u0627\u062D \u0627\u0644\u062E\u064A\u0631", hi: "\u0938\u0941\u092A\u094D\u0930\u092D\u093E\u0924", uk: "\u0414\u043E\u0431\u0440\u043E\u0433\u043E \u0440\u0430\u043D\u043A\u0443", pl: "Dzie\u0144 dobry", tr: "G\xFCnayd\u0131n", sv: "God morgon", el: "\u039A\u03B1\u03BB\u03B7\u03BC\u03AD\u03C1\u03B1", he: "\u05D1\u05D5\u05E7\u05E8 \u05D8\u05D5\u05D1", th: "\u0E2D\u0E23\u0E38\u0E13\u0E2A\u0E27\u0E31\u0E2A\u0E14\u0E34\u0E4C", vi: "Ch\xE0o bu\u1ED5i s\xE1ng", id: "Selamat pagi", sw: "Habari za asubuhi" },
+    "good night": { es: "Buenas noches", fr: "Bonne nuit", de: "Gute Nacht", it: "Buonanotte", pt: "Boa noite", nl: "Goedenacht", ru: "\u0421\u043F\u043E\u043A\u043E\u0439\u043D\u043E\u0439 \u043D\u043E\u0447\u0438", ja: "\u304A\u3084\u3059\u307F", ko: "\uC548\uB155\uD788 \uC8FC\uBB34\uC138\uC694", "zh-CN": "\u665A\u5B89", ar: "\u062A\u0635\u0628\u062D \u0639\u0644\u0649 \u062E\u064A\u0631", hi: "\u0936\u0941\u092D \u0930\u093E\u0924\u094D\u0930\u093F", uk: "\u041D\u0430 \u0434\u043E\u0431\u0440\u0430\u043D\u0456\u0447", pl: "Dobranoc", tr: "\u0130yi geceler", sv: "God natt", el: "\u039A\u03B1\u03BB\u03B7\u03BD\u03CD\u03C7\u03C4\u03B1", he: "\u05DC\u05D9\u05DC\u05D4 \u05D8\u05D5\u05D1", th: "\u0E23\u0E32\u0E15\u0E23\u0E35\u0E2A\u0E27\u0E31\u0E2A\u0E14\u0E34\u0E4C", vi: "Ch\xFAc ng\u1EE7 ngon", id: "Selamat malam", sw: "Usiku mwema" },
+    "welcome": { es: "Bienvenido", fr: "Bienvenue", de: "Willkommen", it: "Benvenuto", pt: "Bem-vindo", nl: "Welkom", ru: "\u0414\u043E\u0431\u0440\u043E \u043F\u043E\u0436\u0430\u043B\u043E\u0432\u0430\u0442\u044C", ja: "\u3088\u3046\u3053\u305D", ko: "\uD658\uC601\uD569\uB2C8\uB2E4", "zh-CN": "\u6B22\u8FCE", ar: "\u0623\u0647\u0644\u0627 \u0628\u0643", hi: "\u0938\u094D\u0935\u093E\u0917\u0924 \u0939\u0948", uk: "\u041B\u0430\u0441\u043A\u0430\u0432\u043E \u043F\u0440\u043E\u0441\u0438\u043C\u043E", pl: "Witaj", tr: "Ho\u015F geldiniz", sv: "V\xE4lkommen", el: "\u039A\u03B1\u03BB\u03CE\u03C2 \u03AE\u03C1\u03B8\u03B1\u03C4\u03B5", he: "\u05D1\u05E8\u05D5\u05DA \u05D4\u05D1\u05D0", th: "\u0E22\u0E34\u0E19\u0E14\u0E35\u0E15\u0E49\u0E2D\u0E19\u0E23\u0E31\u0E1A", vi: "Ch\xE0o m\u1EEBng", id: "Selamat datang", sw: "Karibu" },
+    "happy birthday": { es: "Feliz cumplea\xF1os", fr: "Joyeux anniversaire", de: "Alles Gute zum Geburtstag", it: "Buon compleanno", pt: "Feliz anivers\xE1rio", nl: "Gefeliciteerd", ru: "\u0421 \u0434\u043D\u0451\u043C \u0440\u043E\u0436\u0434\u0435\u043D\u0438\u044F", ja: "\u304A\u8A95\u751F\u65E5\u304A\u3081\u3067\u3068\u3046", ko: "\uC0DD\uC77C \uCD95\uD558\uD574", "zh-CN": "\u751F\u65E5\u5FEB\u4E50", ar: "\u0639\u064A\u062F \u0645\u064A\u0644\u0627\u062F \u0633\u0639\u064A\u062F", hi: "\u091C\u0928\u094D\u092E\u0926\u093F\u0928 \u092E\u0941\u092C\u093E\u0930\u0915", uk: "\u0417 \u0434\u043D\u0435\u043C \u043D\u0430\u0440\u043E\u0434\u0436\u0435\u043D\u043D\u044F", pl: "Wszystkiego najlepszego", tr: "Do\u011Fum g\xFCn\xFCn kutlu olsun", sv: "Grattis p\xE5 f\xF6delsedagen", el: "\u03A7\u03C1\u03CC\u03BD\u03B9\u03B1 \u03C0\u03BF\u03BB\u03BB\u03AC", he: "\u05D9\u05D5\u05DD \u05D4\u05D5\u05DC\u05D3\u05EA \u05E9\u05DE\u05D7", th: "\u0E2A\u0E38\u0E02\u0E2A\u0E31\u0E19\u0E15\u0E4C\u0E27\u0E31\u0E19\u0E40\u0E01\u0E34\u0E14", vi: "Ch\xFAc m\u1EEBng sinh nh\u1EADt", id: "Selamat ulang tahun", sw: "Heri ya kuzaliwa" },
+    "cheers": { es: "Salud", fr: "Sant\xE9", de: "Prost", it: "Salute", pt: "Sa\xFAde", nl: "Proost", ru: "\u0411\u0443\u0434\u0435\u043C", ja: "\u4E7E\u676F", ko: "\uAC74\uBC30", "zh-CN": "\u5E72\u676F", ar: "\u0641\u064A \u0635\u062D\u062A\u0643", hi: "\u091A\u093F\u092F\u0930\u094D\u0938", uk: "\u0411\u0443\u0434\u044C\u043C\u043E", pl: "Na zdrowie", tr: "\u015Eerefe", sv: "Sk\xE5l", el: "\u03A3\u03C4\u03B7\u03BD \u03C5\u03B3\u03B5\u03B9\u03AC \u03C3\u03B1\u03C2", he: "\u05DC\u05D7\u05D9\u05D9\u05DD", th: "\u0E44\u0E0A\u0E42\u0E22", vi: "C\u1EA1n ly", id: "Pro", sw: "Maisha marefu" },
+    "excuse me": { es: "Disculpe", fr: "Excusez-moi", de: "Entschuldigung", it: "Mi scusi", pt: "Com licen\xE7a", nl: "Pardon", ru: "\u0418\u0437\u0432\u0438\u043D\u0438\u0442\u0435", ja: "\u3059\u307F\u307E\u305B\u3093", ko: "\uC2E4\uB840\uD569\uB2C8\uB2E4", "zh-CN": "\u6253\u6270\u4E00\u4E0B", ar: "\u0639\u0630\u0631\u0627", hi: "\u0915\u094D\u0937\u092E\u093E \u0915\u0930\u0947\u0902", uk: "\u0412\u0438\u0431\u0430\u0447\u0442\u0435", pl: "Przepraszam", tr: "Affedersiniz", sv: "Urs\xE4kta", el: "\u03A3\u03C5\u03B3\u03B3\u03BD\u03CE\u03BC\u03B7", he: "\u05E1\u05DC\u05D9\u05D7\u05D4", th: "\u0E02\u0E2D\u0E42\u0E17\u0E29", vi: "Xin l\u1ED7i", id: "Permisi", sw: "Samahani" }
+  };
+  function offlineLookup(text, tl) {
+    const key = text.trim().toLowerCase().replace(/[!！.。…]+$/u, "");
+    const hit = OFFLINE[key]?.[tl] || OFFLINE[key]?.[tl.split("-")[0]];
+    return hit ? { text: hit, detected: "en", engine: "Offline essentials \u26A1" } : null;
+  }
+  async function translateText(text, sl, tl, fetchFn = fetch) {
+    if (sl === "en" || sl === "auto") {
+      const off = offlineLookup(text, tl);
+      if (off && chunkText(text).length === 1 && text.length <= 40) return off;
+    }
+    const chunks = chunkText(text);
+    const parts = [];
+    let detected = null, engine = "", alternatives = [];
+    for (const chunk of chunks) {
+      const chain = [viaGoogle, viaProxy, viaMyMemory];
+      let lastErr;
+      let done = null;
+      for (const attempt of chain) {
+        try {
+          done = await attempt(chunk, sl, tl, fetchFn);
+          break;
+        } catch (e) {
+          lastErr = e;
+        }
+      }
+      if (!done) {
+        const off = offlineLookup(chunk, tl);
+        if (off) done = off;
+        else throw lastErr || new Error("All translation engines failed");
+      }
+      parts.push(done.text);
+      detected = detected || done.detected;
+      engine = done.engine;
+      if (done.alternatives?.length && !alternatives.length) alternatives = done.alternatives;
+    }
+    return { text: parts.join(""), detected, engine, alternatives };
+  }
+  async function lookupWord(word, fetchFn = fetch) {
+    const r = await fetchFn(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(word)}`);
+    if (!r.ok) return null;
+    const j = await r.json();
+    const entry = Array.isArray(j) ? j[0] : null;
+    if (!entry) return null;
+    const meaning = entry.meanings?.[0];
+    return {
+      phonetic: entry.phonetic || entry.phonetics?.find((p) => p.text)?.text || "",
+      partOfSpeech: meaning?.partOfSpeech || "",
+      definition: meaning?.definitions?.[0]?.definition || "",
+      example: meaning?.definitions?.[0]?.example || ""
+    };
+  }
+
+  // js/translator/app.js
+  var $ = (s) => document.querySelector(s);
+  var els = {
+    input: $("#input"),
+    output: $("#output"),
+    go: $("#go"),
+    swap: $("#swap"),
+    status: $("#status"),
+    chars: $("#char-count"),
+    words: $("#word-count"),
+    detected: $("#detected"),
+    detectedName: $("#detected-name"),
+    engine: $("#engine-badge"),
+    thinking: $("#thinking"),
+    toast: $("#toast"),
+    recents: $("#recents"),
+    extras: $("#extras"),
+    altWrap: $("#alternatives-wrap"),
+    alternatives: $("#alternatives"),
+    dictWrap: $("#dict-wrap"),
+    dictBody: $("#dict-body"),
+    star: $("#star"),
+    historyList: $("#history-list"),
+    favList: $("#fav-list")
+  };
+  var state = { from: "auto", to: "es", lastResult: "", lastDetected: null, timer: null, seq: 0, speaking: false };
+  var store = {
+    get(k, d) {
+      try {
+        return JSON.parse(localStorage.getItem("babel:" + k)) ?? d;
+      } catch {
+        return d;
+      }
+    },
+    set(k, v) {
+      try {
+        localStorage.setItem("babel:" + k, JSON.stringify(v));
+      } catch {
+      }
+    }
+  };
+  var history = store.get("history", []);
+  var favourites = store.get("favs", []);
+  var recents = store.get("recents", ["en", "es", "fr", "de"]);
+  var toastTimer;
+  function toast(msg) {
+    els.toast.textContent = msg;
+    els.toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => els.toast.classList.remove("show"), 2400);
+  }
+  function langItem(code, current) {
+    const l = getLang(code);
+    return `<button class="lang-opt" role="option" data-code="${code}" aria-selected="${code === current}">
+    <span aria-hidden="true">${l.flag}</span><span>${l.name}</span><small>${l.native}</small></button>`;
+  }
+  function renderList(side, filter = "") {
+    const list = $(`#${side}-list`);
+    const current = side === "from" ? state.from : state.to;
+    const q = filter.trim().toLowerCase();
+    const match = (l) => !q || l.name.toLowerCase().includes(q) || l.native.toLowerCase().includes(q) || l.code.toLowerCase().includes(q);
+    const all = LANGUAGES.map(([code, name, native, flag]) => ({ code, name, native, flag })).filter(match);
+    let html = "";
+    if (side === "from" && (!q || "auto detect".includes(q))) {
+      html += `<h4>Detect</h4><button class="lang-opt" role="option" data-code="auto" aria-selected="${current === "auto"}"><span>\u2728</span><span>Auto detect</span><small>magic</small></button>`;
+    }
+    if (!q) {
+      html += `<h4>Popular</h4>` + POPULAR.map((c) => langItem(c, current)).join("");
+      html += `<h4>All languages \xB7 ${LANGUAGES.length}</h4>`;
+    }
+    html += all.map((l) => langItem(l.code, current)).join("") || `<p style="padding:.8rem;color:var(--muted)">No language matches \u201C${filter}\u201D \u{1F30D}</p>`;
+    list.innerHTML = html;
+    list.querySelectorAll(".lang-opt").forEach((btn) => btn.addEventListener("click", () => {
+      selectLang(side, btn.dataset.code);
+      closePickers();
+    }));
+  }
+  function paintPickers() {
+    const f = state.from === "auto" ? { flag: "\u2728", name: "Auto detect" } : getLang(state.from);
+    const t = getLang(state.to);
+    $("#from-flag").textContent = f.flag;
+    $("#from-name").textContent = f.name;
+    $("#to-flag").textContent = t.flag;
+    $("#to-name").textContent = t.name;
+    els.input.dir = state.from !== "auto" && isRTL(state.from) ? "rtl" : "auto";
+    els.output.dir = isRTL(state.to) ? "rtl" : "auto";
+    renderRecents();
+  }
+  function selectLang(side, code) {
+    state[side] = code;
+    recents = [code, ...recents.filter((c) => c !== code && c !== "auto")].slice(0, 6);
+    store.set("recents", recents);
+    paintPickers();
+    syncURL();
+    schedule();
+  }
+  function renderRecents() {
+    const chips = recents.filter((c) => c !== state.from && c !== state.to).slice(0, 4);
+    els.recents.innerHTML = chips.length ? `<span style="color:var(--muted);font-size:.78rem;align-self:center">Recent:</span>` + chips.map((c) => {
+      const l = getLang(c);
+      return `<button type="button" data-code="${c}">${l.flag} ${l.name}</button>`;
+    }).join("") : "";
+    els.recents.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => selectLang("to", b.dataset.code)));
+  }
+  function closePickers() {
+    document.querySelectorAll(".picker__panel").forEach((p) => p.hidden = true);
+    document.querySelectorAll(".picker__btn").forEach((b) => b.setAttribute("aria-expanded", "false"));
+  }
+  for (const side of ["from", "to"]) {
+    const btn = $(`#${side}-btn`), panel = $(`#${side}-panel`), search = $(`#${side}-search`);
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const open = panel.hidden;
+      closePickers();
+      if (open) {
+        panel.hidden = false;
+        btn.setAttribute("aria-expanded", "true");
+        renderList(side, search.value);
+        setTimeout(() => search.focus(), 30);
+      }
+    });
+    panel.addEventListener("click", (e) => e.stopPropagation());
+    search.addEventListener("input", () => renderList(side, search.value));
+  }
+  document.addEventListener("click", closePickers);
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closePickers();
+  });
+  els.swap.addEventListener("click", swap);
+  function swap() {
+    if (state.from === "auto") {
+      if (!state.lastDetected) {
+        toast("Translate something first, then I can swap \u2728");
+        return;
+      }
+      state.from = state.to;
+      state.to = state.lastDetected;
+    } else {
+      [state.from, state.to] = [state.to, state.from];
+    }
+    const current = els.input.value;
+    if (state.lastResult) {
+      els.input.value = state.lastResult;
+    }
+    paintPickers();
+    updateCounts();
+    syncURL();
+    schedule();
+    toast(`Swapped ${getLang(state.from).flag} \u2192 ${getLang(state.to).flag}`);
+  }
+  var PAIRS = [["en", "es"], ["en", "fr"], ["en", "ja"], ["en", "de"], ["es", "en"], ["en", "ar"], ["en", "hi"], ["en", "zh-CN"], ["en", "ko"], ["uk", "en"]];
+  $("#quick-pairs").innerHTML = PAIRS.map(([a, b]) => `<button class="chip" data-a="${a}" data-b="${b}">${getLang(a).flag} ${getLang(a).name} \u2192 ${getLang(b).flag} ${getLang(b).name}</button>`).join("");
+  $("#quick-pairs").querySelectorAll(".chip").forEach((c) => c.addEventListener("click", () => {
+    state.from = c.dataset.a;
+    state.to = c.dataset.b;
+    paintPickers();
+    syncURL();
+    schedule();
+    els.input.focus();
+    if (!els.input.value) {
+      els.input.value = "Hello! How are you today?";
+      updateCounts();
+      schedule();
+    }
+  }));
+  var PHRASES = [
+    ["Hello", "Hello"],
+    ["Thank you", "Thank you very much"],
+    ["Please", "Please"],
+    ["Excuse me", "Excuse me"],
+    ["Where is\u2026?", "Where is the nearest station?"],
+    ["How much?", "How much does this cost?"],
+    ["Help!", "Help! I need help"],
+    ["I love you", "I love you"],
+    ["Good morning", "Good morning"],
+    ["Good night", "Good night"],
+    ["See you later", "See you later"],
+    ["I don\u2019t understand", "I don\u2019t understand"],
+    ["Do you speak English?", "Do you speak English?"],
+    ["Cheers!", "Cheers!"],
+    ["Happy birthday", "Happy birthday!"],
+    ["Welcome", "Welcome!"]
+  ];
+  $("#phrases").innerHTML = PHRASES.map(([label, text]) => `<button class="phrase" data-text="${text.replace(/"/g, "&quot;")}">${label}<small>${text}</small></button>`).join("");
+  $("#phrases").querySelectorAll(".phrase").forEach((b) => b.addEventListener("click", () => {
+    els.input.value = b.dataset.text;
+    updateCounts();
+    schedule();
+    document.getElementById("translator").scrollIntoView({ behavior: "smooth", block: "center" });
+  }));
+  function updateCounts() {
+    const v = els.input.value;
+    els.chars.textContent = v.length.toLocaleString();
+    els.words.textContent = (v.trim() ? v.trim().split(/\s+/).length : 0).toLocaleString();
+  }
+  function setStatus(msg, err = false) {
+    els.status.textContent = msg;
+    els.status.classList.toggle("err", err);
+  }
+  function schedule() {
+    clearTimeout(state.timer);
+    state.timer = setTimeout(run, 450);
+  }
+  els.input.addEventListener("input", () => {
+    updateCounts();
+    schedule();
+  });
+  els.input.addEventListener("keydown", (e) => {
+    if ((e.ctrlKey || e.metaKey) && e.key === "Enter") run();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === "s") {
+      e.preventDefault();
+      swap();
+    }
+  });
+  els.go.addEventListener("click", run);
+  async function run() {
+    const text = els.input.value.trim();
+    const seq = ++state.seq;
+    if (!text) {
+      state.lastResult = "";
+      els.output.innerHTML = '<span class="output__placeholder">Your translation appears here \u2014 in any of 200+ languages \u2728</span>';
+      els.engine.textContent = "";
+      els.extras.hidden = true;
+      els.detected.hidden = true;
+      setStatus("");
+      return;
+    }
+    if (state.from !== "auto" && state.from === state.to) {
+      state.lastResult = text;
+      els.output.textContent = text;
+      els.engine.textContent = "Same language \u{1F4A1}";
+      setStatus("Source and target are the same \u2014 try another language!");
+      return;
+    }
+    els.thinking.hidden = false;
+    setStatus("");
+    try {
+      const res = await translateText(text, state.from, state.to);
+      if (seq !== state.seq) return;
+      state.lastResult = res.text;
+      state.lastDetected = res.detected ? normaliseDetected(res.detected) : state.from !== "auto" ? state.from : null;
+      els.output.textContent = res.text;
+      els.output.dir = isRTL(state.to) ? "rtl" : "auto";
+      els.engine.textContent = `via ${res.engine}`;
+      els.star.textContent = isFavourited(text, res.text) ? "\u2605" : "\u2606";
+      els.star.classList.toggle("is-on", isFavourited(text, res.text));
+      if (state.lastDetected && state.from === "auto") {
+        els.detected.hidden = false;
+        els.detectedName.textContent = `${getLang(state.lastDetected).flag} ${getLang(state.lastDetected).name}`;
+      } else els.detected.hidden = state.from !== "auto";
+      if (state.from !== "auto") {
+        els.detected.hidden = false;
+        els.detectedName.textContent = `${getLang(state.from).flag} ${getLang(state.from).name}`;
+      }
+      const hasAlt = res.alternatives?.length > 0;
+      els.altWrap.hidden = !hasAlt;
+      if (hasAlt) els.alternatives.innerHTML = res.alternatives.map((a) => `<button type="button">${escapeHtml(a)}</button>`).join("");
+      els.alternatives.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
+        state.lastResult = b.textContent;
+        els.output.textContent = b.textContent;
+      }));
+      els.dictWrap.hidden = true;
+      const single = text.match(/^[A-Za-z][A-Za-z'-]{1,30}$/);
+      const dictLang = state.lastDetected || state.from;
+      if (single && (dictLang === "en" || dictLang === "auto")) {
+        lookupWord(single[0].toLowerCase()).then((d) => {
+          if (!d || seq !== state.seq) return;
+          els.dictWrap.hidden = false;
+          els.extras.hidden = false;
+          els.dictBody.innerHTML = `<strong>${escapeHtml(text)}</strong> ${escapeHtml(d.phonetic)} <em>${escapeHtml(d.partOfSpeech)}</em> \u2014 ${escapeHtml(d.definition)}${d.example ? `<br><span style="color:var(--muted)">\u201C${escapeHtml(d.example)}\u201D</span>` : ""}`;
+        }).catch(() => {
+        });
+      }
+      els.extras.hidden = !(hasAlt || !els.dictWrap.hidden);
+      pushHistory(text, res.text);
+      setStatus(`${getLang(state.from === "auto" ? state.lastDetected || "en" : state.from).name} \u2192 ${getLang(state.to).name} \xB7 ${res.text.length} characters`);
+    } catch (err) {
+      if (seq !== state.seq) return;
+      els.output.innerHTML = '<span class="output__placeholder">Hmm \u2014 all engines are unreachable right now. Check your connection and try again \u{1F30D}</span>';
+      setStatus("Translation failed \u2014 engines unreachable. Retrying usually fixes it.", true);
+    } finally {
+      if (seq === state.seq) els.thinking.hidden = true;
+    }
+  }
+  function normaliseDetected(code) {
+    if (!code) return null;
+    const exact = LANGUAGES.find(([c]) => c.toLowerCase() === String(code).toLowerCase());
+    if (exact) return exact[0];
+    const base = LANGUAGES.find(([c]) => c.split("-")[0] === String(code).split("-")[0]);
+    return base ? base[0] : code;
+  }
+  function escapeHtml(s) {
+    const d = document.createElement("div");
+    d.textContent = s ?? "";
+    return d.innerHTML;
+  }
+  function isFavourited(from, to) {
+    return favourites.some((f) => f.fromText === from && f.toText === to);
+  }
+  function pushHistory(fromText, toText) {
+    const entry = { fromText, toText, from: state.from, to: state.to, detected: state.lastDetected, at: Date.now() };
+    if (history[0] && history[0].fromText === fromText && history[0].toText === toText) return;
+    history = [entry, ...history.filter((h) => h.fromText !== fromText || h.toText !== toText)].slice(0, 30);
+    store.set("history", history);
+    renderLists();
+  }
+  function entryHtml(h, kind) {
+    const f = getLang(h.from === "auto" ? h.detected || "en" : h.from), t = getLang(h.to);
+    return `<div class="from">${f.flag} ${escapeHtml(h.fromText)}</div><div class="to">${t.flag} ${escapeHtml(h.toText)}</div>
+    <div class="meta"><span>${f.name} \u2192 ${t.name}</span><span>${new Date(h.at).toLocaleDateString([], { month: "short", day: "numeric" })} ${new Date(h.at).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}</span>
+    <button class="del" data-kind="${kind}" data-at="${h.at}" aria-label="Delete entry" title="Delete">\u2715</button></div>`;
+  }
+  function renderLists() {
+    els.historyList.innerHTML = history.length ? history.map((h) => `<li data-kind="history" data-at="${h.at}">${entryHtml(h, "history")}</li>`).join("") : '<li class="empty">Nothing yet \u2014 your translations will live here.</li>';
+    els.favList.innerHTML = favourites.length ? favourites.map((h) => `<li data-kind="favs" data-at="${h.at}">${entryHtml(h, "favs")}</li>`).join("") : '<li class="empty">Star a translation to keep it forever.</li>';
+    document.querySelectorAll(".cards-list li[data-at]").forEach((li) => li.addEventListener("click", (e) => {
+      const kind = li.dataset.kind, at = Number(li.dataset.at);
+      if (e.target.closest(".del")) {
+        if (kind === "history") {
+          history = history.filter((h) => h.at !== at);
+          store.set("history", history);
+        } else {
+          favourites = favourites.filter((h) => h.at !== at);
+          store.set("favs", favourites);
+        }
+        renderLists();
+        toast("Removed");
+        return;
+      }
+      const item = (kind === "history" ? history : favourites).find((h) => h.at === at);
+      if (!item) return;
+      state.from = item.from;
+      state.to = item.to;
+      els.input.value = item.fromText;
+      paintPickers();
+      updateCounts();
+      run();
+      document.getElementById("translator").scrollIntoView({ behavior: "smooth", block: "center" });
+    }));
+  }
+  $("#clear-history").addEventListener("click", () => {
+    history = [];
+    store.set("history", history);
+    renderLists();
+    toast("History cleared");
+  });
+  $("#clear-favs").addEventListener("click", () => {
+    favourites = [];
+    store.set("favs", favourites);
+    renderLists();
+    toast("Saved cleared");
+  });
+  $("#nav-history").addEventListener("click", () => document.getElementById("hist-title").scrollIntoView({ behavior: "smooth" }));
+  $("#nav-favs").addEventListener("click", () => document.getElementById("fav-title").scrollIntoView({ behavior: "smooth" }));
+  els.star.addEventListener("click", () => {
+    const fromText = els.input.value.trim();
+    if (!fromText || !state.lastResult) {
+      toast("Translate something first \u2606");
+      return;
+    }
+    if (isFavourited(fromText, state.lastResult)) {
+      favourites = favourites.filter((f) => !(f.fromText === fromText && f.toText === state.lastResult));
+      toast("Removed from Saved");
+    } else {
+      favourites = [{ fromText, toText: state.lastResult, from: state.from, to: state.to, detected: state.lastDetected, at: Date.now() }, ...favourites].slice(0, 50);
+      toast("Saved \u2605 Find it below any time");
+    }
+    store.set("favs", favourites);
+    renderLists();
+    const on = isFavourited(fromText, state.lastResult);
+    els.star.textContent = on ? "\u2605" : "\u2606";
+    els.star.classList.toggle("is-on", on);
+  });
+  async function copyText(text, msg) {
+    if (!text) {
+      toast("Nothing to copy yet");
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(text);
+      toast(msg);
+    } catch {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+      toast(msg);
+    }
+  }
+  $("#copy").addEventListener("click", () => copyText(state.lastResult, "Translation copied \u29C9"));
+  $("#paste").addEventListener("click", async () => {
+    try {
+      const t = await navigator.clipboard.readText();
+      if (t) {
+        els.input.value = t.slice(0, 5e3);
+        updateCounts();
+        schedule();
+        toast("Pasted \u{1F4CB}");
+      }
+    } catch {
+      toast("Clipboard blocked \u2014 press Ctrl+V instead");
+      els.input.focus();
+    }
+  });
+  $("#clear").addEventListener("click", () => {
+    els.input.value = "";
+    state.lastResult = "";
+    updateCounts();
+    run();
+    els.input.focus();
+  });
+  $("#download").addEventListener("click", () => {
+    if (!state.lastResult) {
+      toast("Nothing to download yet");
+      return;
+    }
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([state.lastResult], { type: "text/plain;charset=utf-8" }));
+    a.download = `babel-${state.to}.txt`;
+    a.click();
+    URL.revokeObjectURL(a.href);
+    toast("Downloaded \u2B07");
+  });
+  $("#share").addEventListener("click", async () => {
+    syncURL();
+    await copyText(location.href, "Share link copied \u{1F517} Anyone opening it sees this translation");
+  });
+  $("#upload").addEventListener("click", () => $("#file").click());
+  $("#file").addEventListener("change", (e) => {
+    const f = e.target.files[0];
+    if (!f) return;
+    f.text().then((t) => {
+      els.input.value = t.slice(0, 5e3);
+      updateCounts();
+      schedule();
+      toast(`Loaded ${f.name} \u{1F4C4}`);
+    });
+  });
+  function speak(text, langCode) {
+    if (!text) {
+      toast("Nothing to listen to yet");
+      return;
+    }
+    if (!("speechSynthesis" in window)) {
+      toast("Your browser has no voice \u{1F97A}");
+      return;
+    }
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = langCode === "auto" ? "en" : langCode;
+    const voices = speechSynthesis.getVoices();
+    u.voice = voices.find((v) => v.lang === u.lang) || voices.find((v) => v.lang.startsWith(u.lang.split("-")[0])) || null;
+    u.rate = 0.96;
+    speechSynthesis.speak(u);
+  }
+  $("#listen-in").addEventListener("click", () => speak(els.input.value.trim(), state.from === "auto" ? state.lastDetected || "en" : state.from));
+  $("#listen-out").addEventListener("click", () => speak(state.lastResult, state.to));
+  if ("speechSynthesis" in window) speechSynthesis.getVoices();
+  var micBtn = $("#mic");
+  var Recog = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!Recog) micBtn.style.display = "none";
+  else {
+    const rec = new Recog();
+    rec.interimResults = true;
+    micBtn.addEventListener("click", () => {
+      rec.lang = state.from === "auto" ? navigator.language || "en" : state.from;
+      try {
+        rec.start();
+        micBtn.classList.add("is-live");
+        micBtn.textContent = "\u{1F534}";
+        toast("Listening\u2026 speak now \u{1F399}\uFE0F");
+      } catch {
+      }
+    });
+    rec.addEventListener("result", (e) => {
+      const txt = [...e.results].map((r) => r[0].transcript).join("");
+      els.input.value = txt.slice(0, 5e3);
+      updateCounts();
+      schedule();
+    });
+    const stopMic = () => {
+      micBtn.classList.remove("is-live");
+      micBtn.textContent = "\u{1F399}\uFE0F";
+    };
+    rec.addEventListener("end", stopMic);
+    rec.addEventListener("error", () => {
+      stopMic();
+      toast("Mic unavailable \u2014 check permission \u{1F399}\uFE0F");
+    });
+  }
+  function syncURL() {
+    const p = new URLSearchParams();
+    if (els.input.value) p.set("q", els.input.value);
+    p.set("sl", state.from);
+    p.set("tl", state.to);
+    window.history.replaceState(null, "", `${location.pathname}?${p}`);
+  }
+  els.input.addEventListener("change", syncURL);
+  function boot() {
+    const p = new URLSearchParams(location.search);
+    if (p.get("sl") && (p.get("sl") === "auto" || getLang(p.get("sl")).code === p.get("sl"))) state.from = p.get("sl");
+    if (p.get("tl") && LANGUAGES.some(([c]) => c === p.get("tl"))) state.to = p.get("tl");
+    if (!p.get("sl")) {
+      const nav = (navigator.language || "en").split("-")[0];
+      if (nav !== "en") state.to = nav === "zh" ? "zh-CN" : nav;
+    }
+    $("#lang-count").textContent = LANGUAGES.length;
+    document.title = `BABEL\xB0 \u2014 Speak every language \xB7 ${LANGUAGES.length} languages`;
+    paintPickers();
+    renderLists();
+    updateCounts();
+    if (p.get("q")) {
+      els.input.value = p.get("q").slice(0, 5e3);
+      updateCounts();
+      run();
+    }
+  }
+  boot();
+})();
+
+</script>
+</body>
+</html>
